@@ -38,6 +38,7 @@ website:
         aria-label: Email
   page-footer:
     left: "© 2026 Ali Berhan Palabıyık"
+    center: "<span class=\"qed\">∎</span>"
     right: "Built with [Quarto](https://quarto.org)"
 
 format:

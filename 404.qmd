@@ -1,0 +1,11 @@
+---
+title: "Page not found"
+---
+
+::: {.fourohfour}
+[⊭]{.big}
+
+This page is not satisfied in any model of this website.
+
+[Back to the home page](index.qmd)
+:::

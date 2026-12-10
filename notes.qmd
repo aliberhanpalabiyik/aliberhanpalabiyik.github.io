@@ -1,6 +1,7 @@
 ---
 title: "Notes"
 listing:
+  id: notes-list
   contents: notes
   sort: "date desc"
   type: table
@@ -15,3 +16,8 @@ Short articles, lecture notes, homework solutions and things I wrote for fun.
 ::: {.empty-note}
 Nothing here yet. The first notes are on their way.
 :::
+
+::: {#notes-list}
+:::
+
+{{< include figures/_polygons.md >}}

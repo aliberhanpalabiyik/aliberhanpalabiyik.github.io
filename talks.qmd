@@ -8,6 +8,8 @@ title: "Talks"
 [Seminar on the representation theory of quivers (Prof. Jan Schröer) · University of Bonn · winter 2026/27]{.meta}
 
 Coxeter functors, the properties of preprojective and preinjective representations, and examples.
+
+{{< include figures/_dynkin.md >}}
 :::
 
 ::: {.entry}
