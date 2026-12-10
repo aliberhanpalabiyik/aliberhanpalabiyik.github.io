@@ -65,14 +65,15 @@
   const STEPS = 480;
   const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  function fmt(v) { return (v < 0 ? '−' : '') + Math.abs(v).toFixed(3); }
+  function fmt(v) { return (v <= -0.0005 ? '−' : '') + Math.abs(v).toFixed(3); }
+  function complex(c) { return fmt(c.re) + (c.im <= -0.0005 ? ' − ' : ' + ') + Math.abs(c.im).toFixed(3) + 'i'; }
   function table() {
     if (!tables) return;
     tables.innerHTML = shapes.map(function (s) {
-      let rows = '<tr><td>0</td><td>' + fmt(s.F.centre.re) + (s.F.centre.im < 0 ? ' − ' : ' + ') + Math.abs(s.F.centre.im).toFixed(3) + 'i</td><td>centre</td></tr>';
+      let rows = '<tr><td>0</td><td>' + complex(s.F.centre) + '</td><td>centre</td></tr>';
       for (let i = 0; i < 6; i++) {
         const c = s.F.rest[i];
-        rows += '<tr class="' + (i < N ? '' : 'off') + '"><td>' + (c.n < 0 ? '−' + (-c.n) : c.n) + '</td><td>' + fmt(c.re) + (c.im < 0 ? ' − ' : ' + ') + Math.abs(c.im).toFixed(3) + 'i</td><td>' + c.r.toFixed(3) + '</td></tr>';
+        rows += '<tr class="' + (i < N ? '' : 'off') + '"><td>' + (c.n < 0 ? '−' + (-c.n) : c.n) + '</td><td>' + complex(c) + '</td><td>' + c.r.toFixed(3) + '</td></tr>';
       }
       return '<table><caption>' + s.name + '</caption><thead><tr><th>n</th><th>c<sub>n</sub></th><th>radius |c<sub>n</sub>|</th></tr></thead><tbody>' + rows + '</tbody></table>';
     }).join('');
