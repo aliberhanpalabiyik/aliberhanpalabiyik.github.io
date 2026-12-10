@@ -1,33 +1,5 @@
 [
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Ali Berhan Palabıyık",
-    "section": "",
-    "text": "BSc student in Mathematics · University of Bonn\nI am a fifth-semester mathematics student at the University of Bonn. My main interests are model theory and mathematical logic. Recently I have also been working on automated theorem proving and formalisation.\nAt Bonn I have taken the logic sequence from Introduction to Mathematical Logic through Mathematical Logic. I have given seminar talks on continuous logic and on homotopy theory. I am currently working on a practical project on AI-assisted formalisation in first-order logic with Prof. Peter Koepke. I plan to continue towards a master’s degree and a PhD in logic.\n\nCV Research Email GitHub"
-  },
-  {
-    "objectID": "index.html#current-work",
-    "href": "index.html#current-work",
-    "title": "Ali Berhan Palabıyık",
-    "section": "Current work",
-    "text": "Current work\nThis semester (winter 2026/27) I am taking Measure Theory and Probability Theory and a seminar on the representation theory of quivers. I am also working on the Practical Project in Mathematical Logic on autoformalisation into first-order logic."
-  },
-  {
-    "objectID": "index.html#selected-work",
-    "href": "index.html#selected-work",
-    "title": "Ali Berhan Palabıyık",
-    "section": "Selected work",
-    "text": "Selected work\n\n  ProjectAutoformalisation in first-order logicWith Prof. Peter Koepke · ongoing\n  TalkQuantifier elimination and Hilbert spacesContinuous logic seminar · 2025/26\n  TalkFinitely dominated spacesHomotopy theory seminar · Dec 2026"
-  },
-  {
-    "objectID": "projects.html",
-    "href": "projects.html",
-    "title": "Projects",
-    "section": "",
-    "text": "Autoformalisation in first-order logic\nPractical Project in Mathematical Logic · Prof. Peter Koepke · University of Bonn · winter 2026/27, ongoing\nLean-based autoformalisation has changed parts of mathematics. This project studies the same idea in the simpler setting of first-order logic. Mathematical texts are autoformalised into TPTP, proved with the automated provers E and Vampire, and the resulting proof objects are checked by a trusted re-checker.\nI am helping to build an interactive proof system in which an AI writes formalisations and repairs them in an error-correction loop. Two trust questions guide the work:\n\nHow can a human check that axioms and definitions are right, for example through automatic paraphrases of formulas or pictures of proof graphs?\nAre the generated proofs correct, and could HOL Light or Lean re-check them?"
-  },
-  {
     "objectID": "cv.html",
     "href": "cv.html",
     "title": "Curriculum Vitae",
@@ -84,6 +56,13 @@
     "text": "Languages\nTurkish (native) · English and German (C1) · learning French and Russian"
   },
   {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Autoformalisation in first-order logic\nPractical Project in Mathematical Logic · Prof. Peter Koepke · University of Bonn · winter 2026/27, ongoing\nLean-based autoformalisation has changed parts of mathematics. This project studies the same idea in the simpler setting of first-order logic. Mathematical texts are autoformalised into TPTP, proved with the automated provers E and Vampire, and the resulting proof objects are checked by a trusted re-checker.\nI am helping to build an interactive proof system in which an AI writes formalisations and repairs them in an error-correction loop. Two trust questions guide the work:\n\nHow can a human check that axioms and definitions are right, for example through automatic paraphrases of formulas or pictures of proof graphs?\nAre the generated proofs correct, and could HOL Light or Lean re-check them?"
+  },
+  {
     "objectID": "research.html",
     "href": "research.html",
     "title": "Research",
@@ -110,6 +89,27 @@
     "title": "Research",
     "section": "Current project",
     "text": "Current project\nAutoformalisation in first-order logic, a practical project with Prof. Peter Koepke."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Ali Berhan Palabıyık",
+    "section": "",
+    "text": "BSc student in Mathematics · University of Bonn\nI am a fifth-semester mathematics student at the University of Bonn. My main interests are model theory and mathematical logic. Recently I have also been working on automated theorem proving and formalisation.\nAt Bonn I have taken the logic sequence from Introduction to Mathematical Logic through Mathematical Logic. I have given seminar talks on continuous logic and on homotopy theory. I am currently working on a practical project on AI-assisted formalisation in first-order logic with Prof. Peter Koepke. I plan to continue towards a master’s degree and a PhD in logic.\n\nCV Research Email GitHub"
+  },
+  {
+    "objectID": "index.html#current-work",
+    "href": "index.html#current-work",
+    "title": "Ali Berhan Palabıyık",
+    "section": "Current work",
+    "text": "Current work\nThis semester (winter 2026/27) I am taking Measure Theory and Probability Theory and a seminar on the representation theory of quivers. I am also working on the Practical Project in Mathematical Logic on autoformalisation into first-order logic."
+  },
+  {
+    "objectID": "index.html#selected-work",
+    "href": "index.html#selected-work",
+    "title": "Ali Berhan Palabıyık",
+    "section": "Selected work",
+    "text": "Selected work\n\n  ProjectAutoformalisation in first-order logicWith Prof. Peter Koepke · ongoing\n  TalkQuantifier elimination and Hilbert spacesContinuous logic seminar · 2025/26\n  TalkFinitely dominated spacesHomotopy theory seminar · Dec 2026"
   },
   {
     "objectID": "talks.html",
