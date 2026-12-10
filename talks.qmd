@@ -43,5 +43,16 @@ Quantifier elimination in continuous logic, and Hilbert spaces as continuous $L$
 
 The opening talk of the seminar. It derives the wave equation and solves it in two ways, with travelling waves and as a superposition of standing waves. This leads to the question of when a function can be written as $f(x) = \sum_{m=1}^{\infty} A_m \sin(mx)$. The talk ends by showing that both approaches agree for a plucked string.
 
-![A plucked string and the partial sums of its sine series with 1, 2, 4 and 16 terms.](figures/fourier.svg){.mathfig fig-alt="A triangular plucked-string shape approximated more and more closely by sums of sine waves."}
+```{=html}
+<figure class="fourier-fig">
+  <canvas id="fourier-flag" role="img" aria-label="The crescent and star of the Turkish flag, each being drawn by a chain of rotating circles."></canvas>
+  <div class="controls">
+    <label for="fourier-n">Circles per shape</label>
+    <input type="range" id="fourier-n" min="1" max="60" value="16">
+    <output id="fourier-n-out" for="fourier-n">16</output>
+  </div>
+  <figcaption>The crescent and star of the Turkish flag, each traced by a sum of rotating circles, which is a Fourier series. Move the slider to add or remove circles.</figcaption>
+</figure>
+<script src="scripts/fourier-flag.js" defer></script>
+```
 :::

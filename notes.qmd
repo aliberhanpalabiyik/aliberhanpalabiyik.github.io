@@ -20,4 +20,6 @@ Nothing here yet. The first notes are on their way.
 ::: {#notes-list}
 :::
 
-{{< include figures/_polygons.md >}}
+{{< include figures/_cover.md >}}
+
+{{< include figures/_collapse.md >}}
