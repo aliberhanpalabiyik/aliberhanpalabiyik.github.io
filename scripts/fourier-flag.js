@@ -4,7 +4,7 @@
   const canvas = document.getElementById('fourier-flag');
   if (!canvas) return;
   const slider = document.getElementById('fourier-n'), out = document.getElementById('fourier-n-out');
-  const play = document.getElementById('fourier-play'), tables = document.getElementById('fourier-coeffs');
+  const tables = document.getElementById('fourier-coeffs');
   const ctx = canvas.getContext('2d');
   const TAU = 2 * Math.PI, K = 600, MAXN = 100, PERIOD = 16000;
 
@@ -61,7 +61,7 @@
   }
 
   const shapes = [['Crescent', crescent()], ['Star', star()]].map(function (s) { return { name: s[0], pts: s[1], F: coefficients(s[1]), curve: [] }; });
-  let N = 10, W = 0, H = 0, visible = true, t = 0, then = 0, building = null;
+  let N = 10, W = 0, H = 0, visible = true, t = 0, then = 0;
   const STEPS = 480;
   const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -133,14 +133,7 @@
     then = now;
     requestAnimationFrame(tick);
   }
-  function stopBuilding() { if (building) { clearInterval(building); building = null; if (play) play.textContent = '▶ Build it up'; } }
-  if (slider) slider.addEventListener('input', function () { stopBuilding(); setN(+slider.value); });
-  if (play) play.addEventListener('click', function () {
-    if (building) { stopBuilding(); return; }
-    play.textContent = '❚❚ Pause';
-    setN(1);
-    building = setInterval(function () { if (N >= MAXN) stopBuilding(); else setN(N + 1); }, 320);
-  });
+  if (slider) slider.addEventListener('input', function () { setN(+slider.value); });
   new ResizeObserver(resize).observe(canvas);
   new IntersectionObserver(function (en) { visible = en[0].isIntersecting; }).observe(canvas);
   setN(slider ? +slider.value : N);
