@@ -70,4 +70,6 @@ where $n_1, n_2, \dots$ are the frequencies ordered by the size of $|c_n|$. Each
 <div id="fourier-coeffs" class="fourier-coeffs"></div>
 <script src="scripts/fourier-flag.js" defer></script>
 ```
+
+The star only uses frequencies $n \equiv -1 \pmod 5$, because turning it by a fifth of a full turn gives the same star.
 :::
