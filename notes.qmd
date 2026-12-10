@@ -22,4 +22,4 @@ Nothing here yet. The first notes are on their way.
 
 {{< include figures/_cover.md >}}
 
-{{< include figures/_collapse.md >}}
+{{< include figures/_lens.md >}}

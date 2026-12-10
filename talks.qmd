@@ -47,12 +47,27 @@ The opening talk of the seminar. It derives the wave equation and solves it in t
 <figure class="fourier-fig">
   <canvas id="fourier-flag" role="img" aria-label="The crescent and star of the Turkish flag, each being drawn by a chain of rotating circles."></canvas>
   <div class="controls">
+    <button type="button" id="fourier-play">▶ Build it up</button>
     <label for="fourier-n">Circles per shape</label>
-    <input type="range" id="fourier-n" min="1" max="60" value="16">
-    <output id="fourier-n-out" for="fourier-n">16</output>
+    <input type="range" id="fourier-n" min="1" max="100" value="10">
+    <output id="fourier-n-out" for="fourier-n">10</output>
   </div>
   <figcaption>The crescent and star of the Turkish flag, each traced by a sum of rotating circles, which is a Fourier series. Move the slider to add or remove circles.</figcaption>
 </figure>
+```
+
+Each shape is a closed curve $z(t) = x(t) + i\,y(t)$ for $0 \le t \le 1$. The drawing shows the partial sum
+
+$$
+z_N(t) = c_0 + \sum_{k=1}^{N} c_{n_k}\, e^{2\pi i\, n_k t},
+\qquad
+c_n = \int_0^1 z(t)\, e^{-2\pi i\, n t}\, dt ,
+$$
+
+where $n_1, n_2, \dots$ are the frequencies ordered by the size of $|c_n|$. Each term $c_n e^{2\pi i n t}$ is a circle of radius $|c_n|$ that turns $|n|$ times per loop, in the opposite direction when $n$ is negative. The largest coefficients, with the height of the flag as the unit of length:
+
+```{=html}
+<div id="fourier-coeffs" class="fourier-coeffs"></div>
 <script src="scripts/fourier-flag.js" defer></script>
 ```
 :::
