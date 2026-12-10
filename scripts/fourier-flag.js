@@ -4,8 +4,9 @@
   const canvas = document.getElementById('fourier-flag');
   if (!canvas) return;
   const slider = document.getElementById('fourier-n'), out = document.getElementById('fourier-n-out');
+  const play = document.getElementById('fourier-play'), tables = document.getElementById('fourier-coeffs');
   const ctx = canvas.getContext('2d');
-  const TAU = 2 * Math.PI, K = 480, MAXN = 60, PERIOD = 14000;
+  const TAU = 2 * Math.PI, K = 600, MAXN = 100, PERIOD = 16000;
 
   function crescent() {
     const R1 = 0.25, c1 = 0.5, R2 = 0.2, c2 = 0.5625;
@@ -59,14 +60,29 @@
     return [x, y];
   }
 
-  const shapes = [crescent(), star()].map(function (pts) { return { pts: pts, F: coefficients(pts), curve: [] }; });
-  let N = 16, W = 0, H = 0, visible = true, t = 0, then = 0;
+  const shapes = [['Crescent', crescent()], ['Star', star()]].map(function (s) { return { name: s[0], pts: s[1], F: coefficients(s[1]), curve: [] }; });
+  let N = 10, W = 0, H = 0, visible = true, t = 0, then = 0, building = null;
+  const STEPS = 480;
   const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  function fmt(v) { return (v < 0 ? '−' : '') + Math.abs(v).toFixed(3); }
+  function table() {
+    if (!tables) return;
+    tables.innerHTML = shapes.map(function (s) {
+      let rows = '<tr><td>0</td><td>' + fmt(s.F.centre.re) + (s.F.centre.im < 0 ? ' − ' : ' + ') + Math.abs(s.F.centre.im).toFixed(3) + 'i</td><td>centre</td></tr>';
+      for (let i = 0; i < 6; i++) {
+        const c = s.F.rest[i];
+        rows += '<tr class="' + (i < N ? '' : 'off') + '"><td>' + (c.n < 0 ? '−' + (-c.n) : c.n) + '</td><td>' + fmt(c.re) + (c.im < 0 ? ' − ' : ' + ') + Math.abs(c.im).toFixed(3) + 'i</td><td>' + c.r.toFixed(3) + '</td></tr>';
+      }
+      return '<table><caption>' + s.name + '</caption><thead><tr><th>n</th><th>c<sub>n</sub></th><th>radius |c<sub>n</sub>|</th></tr></thead><tbody>' + rows + '</tbody></table>';
+    }).join('');
+  }
   function setN(n) {
     N = n;
     if (out) out.textContent = n;
-    shapes.forEach(function (s) { s.curve = []; for (let k = 0; k <= 400; k++) s.curve.push(point(s.F, N, k / 400)); });
+    if (slider && +slider.value !== n) slider.value = n;
+    shapes.forEach(function (s) { s.curve = []; for (let k = 0; k <= STEPS; k++) s.curve.push(point(s.F, N, k / STEPS)); });
+    table();
     draw();
   }
   function path(pts, u) {
@@ -79,14 +95,27 @@
     ctx.fillStyle = '#E30A17'; ctx.fillRect(0, 0, W, H);
     ctx.lineJoin = 'round'; ctx.lineCap = 'round';
     shapes.forEach(function (s) {
-      path(s.pts, u); ctx.closePath(); ctx.fillStyle = 'rgba(255,255,255,.2)'; ctx.fill();
+      path(s.pts, u); ctx.closePath(); ctx.fillStyle = 'rgba(255,255,255,.16)'; ctx.fill();
     });
     shapes.forEach(function (s) {
       const chain = []; point(s.F, N, t, chain);
-      ctx.lineWidth = 1; ctx.strokeStyle = 'rgba(255,255,255,.3)';
+      ctx.lineWidth = 1; ctx.strokeStyle = 'rgba(255,255,255,.34)';
       chain.forEach(function (c) { if (c[2] * u > 1.5) { ctx.beginPath(); ctx.arc(c[0] * u, c[1] * u, c[2] * u, 0, TAU); ctx.stroke(); } });
       ctx.strokeStyle = 'rgba(255,255,255,.65)'; path(chain, u); ctx.stroke();
-      ctx.lineWidth = 2.4; ctx.strokeStyle = '#fff'; path(s.curve, u); ctx.stroke();
+      ctx.lineWidth = 1.4; ctx.strokeStyle = 'rgba(255,255,255,.38)'; path(s.curve, u); ctx.stroke();
+      // the freshly drawn part of the curve, brightest at the pen
+      const head = Math.round(t * STEPS), TRAIL = Math.round(STEPS * 0.6), PARTS = 24;
+      ctx.lineWidth = 2.6;
+      for (let p = 0; p < PARTS; p++) {
+        ctx.strokeStyle = 'rgba(255,255,255,' + (0.15 + 0.85 * (p + 1) / PARTS).toFixed(2) + ')';
+        ctx.beginPath();
+        const from = head - TRAIL + Math.floor(TRAIL * p / PARTS), to = head - TRAIL + Math.floor(TRAIL * (p + 1) / PARTS);
+        for (let k = from; k <= to; k++) {
+          const q = s.curve[((k % STEPS) + STEPS) % STEPS];
+          if (k === from) ctx.moveTo(q[0] * u, q[1] * u); else ctx.lineTo(q[0] * u, q[1] * u);
+        }
+        ctx.stroke();
+      }
       const pen = chain[chain.length - 1];
       ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.arc(pen[0] * u, pen[1] * u, 3.5, 0, TAU); ctx.fill();
     });
@@ -103,7 +132,14 @@
     then = now;
     requestAnimationFrame(tick);
   }
-  if (slider) slider.addEventListener('input', function () { setN(+slider.value); });
+  function stopBuilding() { if (building) { clearInterval(building); building = null; if (play) play.textContent = '▶ Build it up'; } }
+  if (slider) slider.addEventListener('input', function () { stopBuilding(); setN(+slider.value); });
+  if (play) play.addEventListener('click', function () {
+    if (building) { stopBuilding(); return; }
+    play.textContent = '❚❚ Pause';
+    setN(1);
+    building = setInterval(function () { if (N >= MAXN) stopBuilding(); else setN(N + 1); }, 320);
+  });
   new ResizeObserver(resize).observe(canvas);
   new IntersectionObserver(function (en) { visible = en[0].isIntersecting; }).observe(canvas);
   setN(slider ? +slider.value : N);
