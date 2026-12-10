@@ -1,0 +1,23 @@
+---
+title: "Research"
+---
+
+## Interests
+
+- **Model theory:** including continuous logic and model theory of metric structures, quantifier elimination and stability.
+- **Mathematical logic** more broadly.
+- **Automated reasoning and formalisation:** first-order theorem provers (E, Vampire), the TPTP format, checking proof objects, and Lean.
+
+## Seminar talks
+
+| Date | Talk | Seminar |
+|---|---|---|
+| Winter 2026/27 | [Coxeter functors and preprojective and preinjective representations](talks.qmd#coxeter-functors-and-preprojective-and-preinjective-representations) | Representation theory of quivers |
+| 1 Dec 2026 | [Finitely dominated spaces](talks.qmd#finitely-dominated-spaces) | Homotopy theory (Prof. Stefan Schwede) |
+| Winter 2026/27 | [Whitehead torsion for CW complexes](talks.qmd#whitehead-torsion-for-cw-complexes) | Homotopy theory (Prof. Stefan Schwede) |
+| Winter 2025/26 | [Quantifier elimination and Hilbert spaces](talks.qmd#quantifier-elimination-and-hilbert-spaces) | Continuous logic (Tingxiang Zou) |
+| Summer 2025 | [The wave equation and Fourier series](talks.qmd#the-wave-equation-and-fourier-series) | Introductory seminar: Fourier series |
+
+## Current project
+
+[Autoformalisation in first-order logic](projects.qmd), a practical project with Prof. Peter Koepke.

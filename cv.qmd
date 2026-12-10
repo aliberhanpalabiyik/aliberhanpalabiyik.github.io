@@ -1,0 +1,62 @@
+---
+title: "Curriculum Vitae"
+---
+
+[Last updated December 2026]{.meta}
+
+## Education
+
+::: {.cv-row}
+[Oct 2024 – summer 2027 (expected)]{.when}
+[**BSc Mathematics**, University of Bonn. Focus: mathematical logic and model theory.]{}
+:::
+
+## Coursework
+
+**Logic:** Introduction to Mathematical Logic, Mathematical Logic  
+**Algebra:** Introduction to Algebra  
+**Analysis:** Analysis I and II · *in progress:* Measure Theory, Probability Theory  
+**Linear algebra:** Linear Algebra I and II  
+**Computing:** Algorithmic Mathematics I and II
+
+## Seminars and talks
+
+::: {.cv-row}
+[Winter 2026/27]{.when}
+[Homotopy theory (Prof. Stefan Schwede): talks "Whitehead torsion for CW complexes" and "Finitely dominated spaces"]{}
+:::
+::: {.cv-row}
+[Winter 2026/27]{.when}
+[Representation theory of quivers: talk "Coxeter functors and preprojective and preinjective representations"]{}
+:::
+::: {.cv-row}
+[Winter 2025/26]{.when}
+[Continuous logic (Tingxiang Zou): talk "Quantifier elimination and Hilbert spaces"]{}
+:::
+::: {.cv-row}
+[Summer 2025]{.when}
+[Introductory seminar on Fourier series: talk "The wave equation and Fourier series"]{}
+:::
+
+## Projects
+
+::: {.cv-row}
+[Winter 2026/27]{.when}
+[Practical Project in Mathematical Logic: autoformalisation in first-order logic (Prof. Peter Koepke), ongoing]{}
+:::
+
+## Teaching
+
+::: {.cv-row}
+[Earlier]{.when}
+[Private tutor, IB Mathematics and Physics (high school)]{}
+:::
+
+## Skills
+
+**Programming:** Python, C++  
+**Formalisation and proving:** Lean, E, Vampire, TPTP
+
+## Languages
+
+Turkish (native) · English and German (C1) · learning French and Russian

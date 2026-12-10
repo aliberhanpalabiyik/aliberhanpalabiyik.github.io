@@ -1,0 +1,37 @@
+---
+pagetitle: "Ali Berhan Palabıyık"
+page-layout: article
+title-block-banner: false
+---
+
+::: {.hero}
+::: {}
+# Ali Berhan Palabıyık {.unnumbered .unlisted}
+
+[BSc student in Mathematics · University of Bonn]{.status}
+
+I am a fifth-semester mathematics student at the University of Bonn. My main interests are **model theory** and **mathematical logic**. Recently I have also been working on automated theorem proving and formalisation.
+
+At Bonn I have taken the logic sequence from Introduction to Mathematical Logic through Mathematical Logic. I have given seminar talks on continuous logic and on homotopy theory. I am currently working on a practical project on AI-assisted formalisation in first-order logic with Prof. Peter Koepke. I plan to continue towards a master's degree and a PhD in logic.
+
+::: {.quick-links}
+[CV](cv.qmd) [Research](research.qmd) [Email](mailto:s57apala@uni-bonn.de) [GitHub](https://github.com/aliberhanpalabiyik)
+:::
+:::
+
+![](images/ali.jpg){.portrait fig-alt="Ali Berhan Palabıyık in front of a blackboard"}
+:::
+
+## Current work
+
+This semester (winter 2026/27) I am taking Measure Theory and Probability Theory and a seminar on the representation theory of quivers. I am also working on the Practical Project in Mathematical Logic on autoformalisation into first-order logic.
+
+## Selected work
+
+```{=html}
+<div class="cards">
+  <a class="card-item" href="projects.html"><span class="kicker">Project</span><span class="ctitle">Autoformalisation in first-order logic</span><span class="meta">With Prof. Peter Koepke · ongoing</span></a>
+  <a class="card-item" href="talks.html#quantifier-elimination-and-hilbert-spaces"><span class="kicker">Talk</span><span class="ctitle">Quantifier elimination and Hilbert spaces</span><span class="meta">Continuous logic seminar · 2025/26</span></a>
+  <a class="card-item" href="talks.html#finitely-dominated-spaces"><span class="kicker">Talk</span><span class="ctitle">Finitely dominated spaces</span><span class="meta">Homotopy theory seminar · Dec 2026</span></a>
+</div>
+```

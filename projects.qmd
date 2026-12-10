@@ -1,0 +1,16 @@
+---
+title: "Projects"
+---
+
+::: {.entry}
+### Autoformalisation in first-order logic
+
+[Practical Project in Mathematical Logic · Prof. Peter Koepke · University of Bonn · winter 2026/27, ongoing]{.meta}
+
+Lean-based autoformalisation has changed parts of mathematics. This project studies the same idea in the simpler setting of first-order logic. Mathematical texts are autoformalised into [TPTP](https://www.tptp.org), proved with the automated provers E and Vampire, and the resulting proof objects are checked by a trusted re-checker.
+
+I am helping to build an interactive proof system in which an AI writes formalisations and repairs them in an error-correction loop. Two trust questions guide the work:
+
+1. How can a human check that axioms and definitions are right, for example through automatic paraphrases of formulas or pictures of proof graphs?
+2. Are the generated proofs correct, and could HOL Light or Lean re-check them?
+:::

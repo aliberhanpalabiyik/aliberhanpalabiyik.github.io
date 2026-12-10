@@ -1,0 +1,46 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - files/
+
+website:
+  title: "Ali Berhan Palabıyık"
+  description: "Mathematics student at the University of Bonn. Model theory and mathematical logic."
+  site-url: "https://aliberhanpalabiyik.github.io"
+  favicon: images/favicon.svg
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: research.qmd
+        text: Research
+      - href: projects.qmd
+        text: Projects
+      - href: talks.qmd
+        text: Talks
+      - href: cv.qmd
+        text: CV
+    right:
+      - icon: github
+        href: https://github.com/aliberhanpalabiyik
+        aria-label: GitHub
+      - icon: twitter-x
+        href: https://x.com/aliberhann
+        aria-label: X
+      - icon: envelope
+        href: mailto:s57apala@uni-bonn.de
+        aria-label: Email
+  page-footer:
+    left: "© 2026 Ali Berhan Palabıyık"
+    right: "Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme:
+      light: [cosmo, styles/light.scss]
+      dark: [cosmo, styles/dark.scss]
+    css: styles/site.css
+    toc: false
+    smooth-scroll: true
+    html-math-method: katex

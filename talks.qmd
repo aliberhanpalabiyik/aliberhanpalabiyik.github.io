@@ -1,0 +1,41 @@
+---
+title: "Talks"
+---
+
+::: {.entry}
+### Coxeter functors and preprojective and preinjective representations
+
+[Seminar on the representation theory of quivers · University of Bonn · winter 2026/27]{.meta}
+
+Coxeter functors, the properties of preprojective and preinjective representations, and examples.
+:::
+
+::: {.entry}
+### Finitely dominated spaces
+
+[Homotopy theory seminar (Prof. Stefan Schwede) · University of Bonn · 1 December 2026]{.meta}
+
+Finitely dominated spaces and the finiteness question that Wall's finiteness obstruction answers. The talk covers geometric realisation and the first half of the proof of a theorem of Pedersen (2017).
+:::
+
+::: {.entry}
+### Whitehead torsion for CW complexes
+
+[Homotopy theory seminar (Prof. Stefan Schwede) · University of Bonn · winter 2026/27]{.meta}
+:::
+
+::: {.entry}
+### Quantifier elimination and Hilbert spaces
+
+[Continuous logic seminar (Tingxiang Zou) · University of Bonn · winter 2025/26]{.meta}
+
+Quantifier elimination in continuous logic, and Hilbert spaces as continuous $L$-structures. The talk proves that the theory of infinite-dimensional Hilbert spaces has quantifier elimination, describes definable closure in it, and shows that it is $\omega$-stable. It follows *Model theory for metric structures* by Ben Yaacov, Berenstein, Henson and Usvyatsov.
+:::
+
+::: {.entry}
+### The wave equation and Fourier series
+
+[Introductory seminar on Fourier series · University of Bonn · summer 2025]{.meta}
+
+The opening talk of the seminar. It derives the wave equation and solves it in two ways, with travelling waves and as a superposition of standing waves. This leads to the question of when a function can be written as $f(x) = \sum_{m=1}^{\infty} A_m \sin(mx)$. The talk ends by showing that both approaches agree for a plucked string.
+:::
