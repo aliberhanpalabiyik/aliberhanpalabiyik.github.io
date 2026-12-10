@@ -1,5 +1,33 @@
 [
   {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Autoformalisation in first-order logic\nPractical Project in Mathematical Logic · Prof. Peter Koepke · University of Bonn · winter 2026/27, ongoing\nLean-based autoformalisation has changed parts of mathematics. This project studies the same idea in the simpler setting of first-order logic. Mathematical texts are autoformalised into TPTP, proved with the automated provers E and Vampire, and the resulting proof objects are checked by a trusted re-checker.\nI am helping to build an interactive proof system in which an AI writes formalisations and repairs them in an error-correction loop. Two trust questions guide the work:\n\nHow can a human check that axioms and definitions are right, for example through automatic paraphrases of formulas or pictures of proof graphs?\nAre the generated proofs correct, and could HOL Light or Lean re-check them?"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Ali Berhan Palabıyık",
+    "section": "",
+    "text": "BSc student in Mathematics · University of Bonn\nI am a fifth-semester mathematics student at the University of Bonn. My main interests are model theory and mathematical logic. Recently I have also been working on automated theorem proving and formalisation.\nAt Bonn I have taken the logic sequence from Introduction to Mathematical Logic through Mathematical Logic. I have given seminar talks on continuous logic and on homotopy theory. I am currently working on a practical project on AI-assisted formalisation in first-order logic with Prof. Peter Koepke. I plan to continue towards a master’s degree and a PhD in logic.\n\nCV Research Email GitHub"
+  },
+  {
+    "objectID": "index.html#current-work",
+    "href": "index.html#current-work",
+    "title": "Ali Berhan Palabıyık",
+    "section": "Current work",
+    "text": "Current work\nThis semester (winter 2026/27) I am taking Measure Theory and Probability Theory, along with two seminars: one on homotopy theory and one on the representation theory of quivers. I am also working on the Practical Project in Mathematical Logic on autoformalisation into first-order logic."
+  },
+  {
+    "objectID": "index.html#selected-work",
+    "href": "index.html#selected-work",
+    "title": "Ali Berhan Palabıyık",
+    "section": "Selected work",
+    "text": "Selected work\n\n  ProjectAutoformalisation in first-order logicWith Prof. Peter Koepke · ongoing\n  TalkQuantifier elimination and Hilbert spacesContinuous logic seminar · 2025/26\n  TalkFinitely dominated spacesHomotopy theory seminar · Dec 2026"
+  },
+  {
     "objectID": "cv.html",
     "href": "cv.html",
     "title": "Curriculum Vitae",
@@ -14,18 +42,11 @@
     "text": "Education\n\nOct 2024 – summer 2027 (expected) BSc Mathematics, University of Bonn. Focus: mathematical logic and model theory."
   },
   {
-    "objectID": "cv.html#coursework",
-    "href": "cv.html#coursework",
-    "title": "Curriculum Vitae",
-    "section": "Coursework",
-    "text": "Coursework\nLogic: Introduction to Mathematical Logic, Mathematical Logic\nAlgebra: Introduction to Algebra\nAnalysis: Analysis I and II · in progress: Measure Theory, Probability Theory\nLinear algebra: Linear Algebra I and II\nComputing: Algorithmic Mathematics I and II"
-  },
-  {
     "objectID": "cv.html#seminars-and-talks",
     "href": "cv.html#seminars-and-talks",
     "title": "Curriculum Vitae",
     "section": "Seminars and talks",
-    "text": "Seminars and talks\n\nWinter 2026/27 Homotopy theory (Prof. Stefan Schwede): talks “Whitehead torsion for CW complexes” and “Finitely dominated spaces”\n\n\nWinter 2026/27 Representation theory of quivers: talk “Coxeter functors and preprojective and preinjective representations”\n\n\nWinter 2025/26 Continuous logic (Tingxiang Zou): talk “Quantifier elimination and Hilbert spaces”\n\n\nSummer 2025 Introductory seminar on Fourier series: talk “The wave equation and Fourier series”"
+    "text": "Seminars and talks\n\nWinter 2026/27 Homotopy theory: talks “Whitehead torsion for CW complexes” and “Finitely dominated spaces”\n\n\nWinter 2026/27 Representation theory of quivers: talk “Coxeter functors and preprojective and preinjective representations”\n\n\nWinter 2025/26 Continuous logic: talk “Quantifier elimination and Hilbert spaces”\n\n\nSummer 2025 Fourier series: talk “The wave equation and Fourier series”"
   },
   {
     "objectID": "cv.html#projects",
@@ -56,32 +77,32 @@
     "text": "Languages\nTurkish (native) · English and German (C1) · learning French and Russian"
   },
   {
-    "objectID": "projects.html",
-    "href": "projects.html",
-    "title": "Projects",
+    "objectID": "notes.html",
+    "href": "notes.html",
+    "title": "Notes",
     "section": "",
-    "text": "Autoformalisation in first-order logic\nPractical Project in Mathematical Logic · Prof. Peter Koepke · University of Bonn · winter 2026/27, ongoing\nLean-based autoformalisation has changed parts of mathematics. This project studies the same idea in the simpler setting of first-order logic. Mathematical texts are autoformalised into TPTP, proved with the automated provers E and Vampire, and the resulting proof objects are checked by a trusted re-checker.\nI am helping to build an interactive proof system in which an AI writes formalisations and repairs them in an error-correction loop. Two trust questions guide the work:\n\nHow can a human check that axioms and definitions are right, for example through automatic paraphrases of formulas or pictures of proof graphs?\nAre the generated proofs correct, and could HOL Light or Lean re-check them?"
+    "text": "Short articles, lecture notes, homework solutions and things I wrote for fun.\n\nNothing here yet. The first notes are on their way.\n\n\n\n\n\n\n\n\n\nDate\nTitle\nCategories\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "research.html",
     "href": "research.html",
     "title": "Research",
     "section": "",
-    "text": "Model theory: including continuous logic and model theory of metric structures, quantifier elimination and stability.\nMathematical logic more broadly.\nAutomated reasoning and formalisation: first-order theorem provers (E, Vampire), the TPTP format, checking proof objects, and Lean."
+    "text": "Model theory, in particular its applications to algebra and (algebraic) geometry.\nContinuous logic and the model theory of metric structures.\nMathematical logic more broadly.\nAutomated reasoning and formalisation: first-order theorem provers (E, Vampire), the TPTP format, checking proof objects, and Lean.\n\n\n\n\nThree definable sets, for fun: the cubic curves y^2 = x^3 - x, y^2 = x^2(x+1) and y^2 = x^3."
   },
   {
     "objectID": "research.html#interests",
     "href": "research.html#interests",
     "title": "Research",
     "section": "",
-    "text": "Model theory: including continuous logic and model theory of metric structures, quantifier elimination and stability.\nMathematical logic more broadly.\nAutomated reasoning and formalisation: first-order theorem provers (E, Vampire), the TPTP format, checking proof objects, and Lean."
+    "text": "Model theory, in particular its applications to algebra and (algebraic) geometry.\nContinuous logic and the model theory of metric structures.\nMathematical logic more broadly.\nAutomated reasoning and formalisation: first-order theorem provers (E, Vampire), the TPTP format, checking proof objects, and Lean.\n\n\n\n\nThree definable sets, for fun: the cubic curves y^2 = x^3 - x, y^2 = x^2(x+1) and y^2 = x^3."
   },
   {
     "objectID": "research.html#seminar-talks",
     "href": "research.html#seminar-talks",
     "title": "Research",
     "section": "Seminar talks",
-    "text": "Seminar talks\n\n\n\nDate\nTalk\nSeminar\n\n\n\n\nWinter 2026/27\nCoxeter functors and preprojective and preinjective representations\nRepresentation theory of quivers\n\n\n1 Dec 2026\nFinitely dominated spaces\nHomotopy theory (Prof. Stefan Schwede)\n\n\nWinter 2026/27\nWhitehead torsion for CW complexes\nHomotopy theory (Prof. Stefan Schwede)\n\n\nWinter 2025/26\nQuantifier elimination and Hilbert spaces\nContinuous logic (Tingxiang Zou)\n\n\nSummer 2025\nThe wave equation and Fourier series\nIntroductory seminar: Fourier series"
+    "text": "Seminar talks\n\n\n\nSemester\nTalk\nSeminar\n\n\n\n\nWinter 2026/27\nCoxeter functors and preprojective and preinjective representations\nRepresentation theory of quivers\n\n\nWinter 2026/27\nFinitely dominated spaces\nHomotopy theory\n\n\nWinter 2026/27\nWhitehead torsion for CW complexes\nHomotopy theory\n\n\nWinter 2025/26\nQuantifier elimination and Hilbert spaces\nContinuous logic\n\n\nSummer 2025\nThe wave equation and Fourier series\nFourier series"
   },
   {
     "objectID": "research.html#current-project",
@@ -91,31 +112,17 @@
     "text": "Current project\nAutoformalisation in first-order logic, a practical project with Prof. Peter Koepke."
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Ali Berhan Palabıyık",
+    "objectID": "blog.html",
+    "href": "blog.html",
+    "title": "Blog",
     "section": "",
-    "text": "BSc student in Mathematics · University of Bonn\nI am a fifth-semester mathematics student at the University of Bonn. My main interests are model theory and mathematical logic. Recently I have also been working on automated theorem proving and formalisation.\nAt Bonn I have taken the logic sequence from Introduction to Mathematical Logic through Mathematical Logic. I have given seminar talks on continuous logic and on homotopy theory. I am currently working on a practical project on AI-assisted formalisation in first-order logic with Prof. Peter Koepke. I plan to continue towards a master’s degree and a PhD in logic.\n\nCV Research Email GitHub"
-  },
-  {
-    "objectID": "index.html#current-work",
-    "href": "index.html#current-work",
-    "title": "Ali Berhan Palabıyık",
-    "section": "Current work",
-    "text": "Current work\nThis semester (winter 2026/27) I am taking Measure Theory and Probability Theory and a seminar on the representation theory of quivers. I am also working on the Practical Project in Mathematical Logic on autoformalisation into first-order logic."
-  },
-  {
-    "objectID": "index.html#selected-work",
-    "href": "index.html#selected-work",
-    "title": "Ali Berhan Palabıyık",
-    "section": "Selected work",
-    "text": "Selected work\n\n  ProjectAutoformalisation in first-order logicWith Prof. Peter Koepke · ongoing\n  TalkQuantifier elimination and Hilbert spacesContinuous logic seminar · 2025/26\n  TalkFinitely dominated spacesHomotopy theory seminar · Dec 2026"
+    "text": "Nothing here yet. The first post is on its way.\n\n\n\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "talks.html",
     "href": "talks.html",
     "title": "Talks",
     "section": "",
-    "text": "Coxeter functors and preprojective and preinjective representations\nSeminar on the representation theory of quivers · University of Bonn · winter 2026/27\nCoxeter functors, the properties of preprojective and preinjective representations, and examples.\n\n\nFinitely dominated spaces\nHomotopy theory seminar (Prof. Stefan Schwede) · University of Bonn · 1 December 2026\nFinitely dominated spaces and the finiteness question that Wall’s finiteness obstruction answers. The talk covers geometric realisation and the first half of the proof of a theorem of Pedersen (2017).\n\n\nWhitehead torsion for CW complexes\nHomotopy theory seminar (Prof. Stefan Schwede) · University of Bonn · winter 2026/27\n\n\nQuantifier elimination and Hilbert spaces\nContinuous logic seminar (Tingxiang Zou) · University of Bonn · winter 2025/26\nQuantifier elimination in continuous logic, and Hilbert spaces as continuous L-structures. The talk proves that the theory of infinite-dimensional Hilbert spaces has quantifier elimination, describes definable closure in it, and shows that it is \\omega-stable. It follows Model theory for metric structures by Ben Yaacov, Berenstein, Henson and Usvyatsov.\n\n\nThe wave equation and Fourier series\nIntroductory seminar on Fourier series · University of Bonn · summer 2025\nThe opening talk of the seminar. It derives the wave equation and solves it in two ways, with travelling waves and as a superposition of standing waves. This leads to the question of when a function can be written as f(x) = \\sum_{m=1}^{\\infty} A_m \\sin(mx). The talk ends by showing that both approaches agree for a plucked string."
+    "text": "Coxeter functors and preprojective and preinjective representations\nSeminar on the representation theory of quivers · University of Bonn · winter 2026/27\nCoxeter functors, the properties of preprojective and preinjective representations, and examples.\n\n\nFinitely dominated spaces\nHomotopy theory seminar (Prof. Stefan Schwede) · University of Bonn · 1 December 2026\nThe talk introduces finitely dominated spaces, gives examples and proves a classification theorem for connected spaces.\n\n\nWhitehead torsion for CW complexes\nHomotopy theory seminar (Prof. Stefan Schwede) · University of Bonn · winter 2026/27\nThe talk covers the basic properties of Whitehead torsion and defines it for homotopy equivalences of finite connected CW complexes. It then proves that such a homotopy equivalence is simple if and only if its Whitehead torsion vanishes.\n\n\nQuantifier elimination and Hilbert spaces\nContinuous logic seminar (Tingxiang Zou) · University of Bonn · winter 2025/26\nQuantifier elimination in continuous logic, and Hilbert spaces as continuous L-structures. The talk proves that the theory of infinite-dimensional Hilbert spaces has quantifier elimination, describes definable closure in it, and shows that it is \\omega-stable.\n\n\nThe wave equation and Fourier series\nSeminar on Fourier series · University of Bonn · summer 2025\nThe opening talk of the seminar. It derives the wave equation and solves it in two ways, with travelling waves and as a superposition of standing waves. This leads to the question of when a function can be written as f(x) = \\sum_{m=1}^{\\infty} A_m \\sin(mx). The talk ends by showing that both approaches agree for a plucked string.\n\n\n\nA plucked string and the partial sums of its sine series with 1, 2, 4 and 16 terms."
   }
 ]
