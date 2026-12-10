@@ -5,6 +5,7 @@
   if (!canvas) return;
   const slider = document.getElementById('fourier-n'), out = document.getElementById('fourier-n-out');
   const tables = document.getElementById('fourier-coeffs');
+  const toggle = document.getElementById('fourier-circles');
   const ctx = canvas.getContext('2d');
   const TAU = 2 * Math.PI, K = 600, MAXN = 100, PERIOD = 16000;
 
@@ -61,7 +62,7 @@
   }
 
   const shapes = [['Crescent', crescent()], ['Star', star()]].map(function (s) { return { name: s[0], pts: s[1], F: coefficients(s[1]), curve: [] }; });
-  let N = 10, W = 0, H = 0, visible = true, t = 0, then = 0;
+  let N = 10, W = 0, H = 0, visible = true, t = 0, then = 0, circles = false;
   const STEPS = 480;
   const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -95,9 +96,11 @@
     const u = H;                                   // one flag unit = the height of the flag
     ctx.fillStyle = '#E30A17'; ctx.fillRect(0, 0, W, H);
     ctx.lineJoin = 'round'; ctx.lineCap = 'round';
-    shapes.forEach(function (s) {
-      path(s.pts, u); ctx.closePath(); ctx.fillStyle = 'rgba(255,255,255,.16)'; ctx.fill();
-    });
+    if (!circles) {                                // only the shapes that the partial sums trace
+      ctx.fillStyle = '#fff';
+      shapes.forEach(function (s) { path(s.curve, u); ctx.closePath(); ctx.fill(); });
+      return;
+    }
     shapes.forEach(function (s) {
       const chain = []; point(s.F, N, t, chain);
       ctx.lineWidth = 1; ctx.strokeStyle = 'rgba(255,255,255,.34)';
@@ -129,11 +132,12 @@
     draw();
   }
   function tick(now) {
-    if (visible && !still) { t = (t + Math.min(50, now - then) / PERIOD) % 1; draw(); }
+    if (visible && !still && circles) { t = (t + Math.min(50, now - then) / PERIOD) % 1; draw(); }
     then = now;
     requestAnimationFrame(tick);
   }
   if (slider) slider.addEventListener('input', function () { setN(+slider.value); });
+  if (toggle) { circles = toggle.checked; toggle.addEventListener('change', function () { circles = toggle.checked; draw(); }); }
   new ResizeObserver(resize).observe(canvas);
   new IntersectionObserver(function (en) { visible = en[0].isIntersecting; }).observe(canvas);
   setN(slider ? +slider.value : N);

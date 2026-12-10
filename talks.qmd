@@ -51,11 +51,12 @@ The opening talk of the seminar. It derives the wave equation and solves it in t
     <input type="range" id="fourier-n" min="1" max="100" value="10">
     <output id="fourier-n-out" for="fourier-n">10</output>
   </div>
+  <label class="check"><input type="checkbox" id="fourier-circles"> Show the rotating circles</label>
   <figcaption>The crescent and star of the Turkish flag, each traced by a sum of rotating circles, which is a Fourier series. Move the slider to add or remove circles.</figcaption>
 </figure>
 ```
 
-Each shape is a closed curve $z(t) = x(t) + i\,y(t)$ for $0 \le t \le 1$. The drawing shows the partial sum
+Each shape is a closed curve $z(t)$, $0 \le t \le 1$, in the complex plane, and the drawing shows its partial sum
 
 $$
 z_N(t) = c_0 + \sum_{k=1}^{N} c_{n_k}\, e^{2\pi i\, n_k t},
@@ -63,12 +64,13 @@ z_N(t) = c_0 + \sum_{k=1}^{N} c_{n_k}\, e^{2\pi i\, n_k t},
 c_n = \int_0^1 z(t)\, e^{-2\pi i\, n t}\, dt ,
 $$
 
-where $n_1, n_2, \dots$ are the frequencies ordered by the size of $|c_n|$. Each term $c_n e^{2\pi i n t}$ is a circle of radius $|c_n|$ that turns $|n|$ times per loop, in the opposite direction when $n$ is negative. The largest coefficients, with the height of the flag as the unit of length:
+where $n_1, n_2, \dots$ are the nonzero frequencies ordered by decreasing $|c_n|$.
 
 ```{=html}
-<div id="fourier-coeffs" class="fourier-coeffs"></div>
+<details class="fourier-details">
+  <summary>The largest coefficients</summary>
+  <div id="fourier-coeffs" class="fourier-coeffs"></div>
+</details>
 <script src="scripts/fourier-flag.js" defer></script>
 ```
-
-The star only uses frequencies $n \equiv -1 \pmod 5$, because turning it by a fifth of a full turn gives the same star.
 :::
