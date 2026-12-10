@@ -9,6 +9,17 @@ title: "Projects"
 
 Lean-based autoformalisation has changed parts of mathematics. This project studies the same idea in the simpler setting of first-order logic. Mathematical texts are autoformalised into [TPTP](https://www.tptp.org), proved with the automated provers E and Vampire, and the resulting proof objects are checked by a trusted re-checker.
 
+```{=html}
+<div class="pipeline" role="img" aria-label="Pipeline: mathematical text, then TPTP formalisation, then the provers E and Vampire, then a proof object, then a trusted checker.">
+  <span class="step">Mathematical text</span><span class="arr">→</span>
+  <span class="step">TPTP file</span><span class="arr">→</span>
+  <span class="step">E / Vampire</span><span class="arr">→</span>
+  <span class="step">Proof object</span><span class="arr">→</span>
+  <span class="step">Trusted checker</span>
+</div>
+<p class="pipeline-note">An AI writes the formalisation and repairs it using the provers' error messages.</p>
+```
+
 I am helping to build an interactive proof system in which an AI writes formalisations and repairs them in an error-correction loop. Two trust questions guide the work:
 
 1. How can a human check that axioms and definitions are right, for example through automatic paraphrases of formulas or pictures of proof graphs?

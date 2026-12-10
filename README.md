@@ -18,6 +18,7 @@ All pages are plain text files. Edit them directly on github.com (open the file,
 | Menu, links, site title | `_quarto.yml` |
 | Colours and fonts | `styles/light.scss`, `styles/dark.scss` |
 | The Hopf fibration animation | `scripts/hopf.js` |
+| The map of first-order theories (regions, texts, examples) | `scripts/theory-map.js` |
 
 Math works anywhere with LaTeX: `$\omega$-stable` inline, `$$ ... $$` for displayed formulas.
 

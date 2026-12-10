@@ -50,3 +50,22 @@ main:not(:has(.quarto-listing .list > *)) .empty-note { display: block; }
 main:not(:has(.quarto-listing .list > *)) .quarto-listing table { display: none; }
 body:not(:has(.quarto-listing .list > *)) .quarto-listing-category-title,
 body:not(:has(.quarto-listing .list > *)) .quarto-listing-category { display: none; }
+
+/* Map of first-order theories */
+#theory-map { margin: 1.2rem 0 .4rem; }
+.tm-scroll { overflow-x: auto; }
+#theory-map svg { display: block; width: 100%; min-width: 620px; height: auto; font-family: "Inter", system-ui, sans-serif; }
+.tm-universe { fill: transparent; stroke: var(--bs-border-color); stroke-dasharray: 5 6; }
+.tm-region rect { fill: var(--bs-primary); fill-opacity: .07; stroke: var(--bs-primary); stroke-opacity: .45; stroke-width: 1.2; transition: fill-opacity .15s, stroke-opacity .15s; cursor: pointer; }
+.tm-region.active rect { fill-opacity: .16; stroke-opacity: 1; stroke-width: 2; }
+.tm-region:focus { outline: none; }
+.tm-label { font-family: "EB Garamond", Georgia, serif; font-size: 21px; font-weight: 600; fill: var(--bs-body-color); pointer-events: none; }
+.tm-ex { font-size: 13.5px; fill: var(--bs-body-color); fill-opacity: .72; pointer-events: none; }
+.tm-info { min-height: 5.2rem; margin-top: .8rem; padding: .8rem 1rem; border: 1px solid var(--bs-border-color); border-radius: 8px; font-size: .92rem; }
+.tm-info strong { display: block; font-family: "EB Garamond", Georgia, serif; font-size: 1.2rem; font-weight: 600; }
+
+/* Project pipeline */
+.pipeline { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin: 1.4rem 0 .4rem; }
+.pipeline .step { border: 1px solid var(--bs-primary); border-radius: 8px; padding: .45rem .8rem; font-size: .9rem; background: color-mix(in srgb, var(--bs-primary) 7%, transparent); }
+.pipeline .arr { color: var(--bs-primary); font-size: 1.1rem; }
+.pipeline-note { font-size: .85rem; color: var(--bs-secondary-color); }

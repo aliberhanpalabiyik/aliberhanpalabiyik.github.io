@@ -11,6 +11,17 @@ title: "Research"
 
 ![Three definable sets, for fun: the cubic curves $y^2 = x^3 - x$, $y^2 = x^2(x+1)$ and $y^2 = x^3$.](figures/cubics.svg){.mathfig fig-alt="Three real cubic curves: a smooth elliptic curve, a nodal cubic and a cuspidal cubic."}
 
+## A map of first-order theories
+
+Classification theory sorts first-order theories by the combinatorial patterns their formulas can or cannot encode. This map shows some of the main dividing lines, with a few theories in each region.
+
+```{=html}
+<div id="theory-map"></div>
+<script src="scripts/theory-map.js" defer></script>
+```
+
+[The regions overlap exactly as the classes do: stable = NIP ∩ simple, and simple = NTP₂ ∩ NSOP₁. Inspired by Gabriel Conant's much more detailed map at [forkinganddividing.com](https://www.forkinganddividing.com).]{.meta}
+
 ## Seminar talks
 
 | Semester | Talk | Seminar |
