@@ -119,3 +119,8 @@ svg.mathsvg { display: block; margin: 0 auto .4rem; max-width: 100%; height: aut
 .mathsvg text.flabel { font-size: 20px; fill: var(--bs-primary); font-weight: 600; }
 .mathsvg text.halo { paint-order: stroke; stroke: var(--bs-body-bg); stroke-width: 4px; stroke-linejoin: round; }
 .mathsvg text.num { fill-opacity: 1; font-size: 15px; }
+
+.fourier-fig label.check { display: inline-flex; align-items: center; gap: .4rem; font-size: .85rem; margin: .1rem 0 .4rem; cursor: pointer; }
+.fourier-fig label.check input { accent-color: var(--bs-primary); }
+.fourier-details { max-width: 600px; margin: .6rem auto 1rem; font-size: .9rem; }
+.fourier-details summary { cursor: pointer; color: var(--bs-primary); text-align: center; }

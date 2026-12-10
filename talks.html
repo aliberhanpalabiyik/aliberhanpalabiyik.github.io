@@ -49,9 +49,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-3db0d85202dc20f6f7bedf2fddbcccd3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-41cfdcc704b803dd3bd8f347d81a5763.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-3db0d85202dc20f6f7bedf2fddbcccd3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-ad062bf0bfaae67382f4aabb222bdae3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-595b00d1dddbe01188dd732b9c839264.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-ad062bf0bfaae67382f4aabb222bdae3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -502,18 +502,21 @@ window.Quarto = {
     <input type="range" id="fourier-n" min="1" max="100" value="10">
     <output id="fourier-n-out" for="fourier-n">10</output>
   </div>
+  <label class="check"><input type="checkbox" id="fourier-circles"> Show the rotating circles</label>
   <figcaption>The crescent and star of the Turkish flag, each traced by a sum of rotating circles, which is a Fourier series. Move the slider to add or remove circles.</figcaption>
 </figure>
-<p>Each shape is a closed curve <span class="math inline">z(t) = x(t) + i\,y(t)</span> for <span class="math inline">0 \le t \le 1</span>. The drawing shows the partial sum</p>
+<p>Each shape is a closed curve <span class="math inline">z(t)</span>, <span class="math inline">0 \le t \le 1</span>, in the complex plane, and the drawing shows its partial sum</p>
 <p><span class="math display">
 z_N(t) = c_0 + \sum_{k=1}^{N} c_{n_k}\, e^{2\pi i\, n_k t},
 \qquad
 c_n = \int_0^1 z(t)\, e^{-2\pi i\, n t}\, dt ,
 </span></p>
-<p>where <span class="math inline">n_1, n_2, \dots</span> are the frequencies ordered by the size of <span class="math inline">|c_n|</span>. Each term <span class="math inline">c_n e^{2\pi i n t}</span> is a circle of radius <span class="math inline">|c_n|</span> that turns <span class="math inline">|n|</span> times per loop, in the opposite direction when <span class="math inline">n</span> is negative. The largest coefficients, with the height of the flag as the unit of length:</p>
-<div id="fourier-coeffs" class="fourier-coeffs"></div>
+<p>where <span class="math inline">n_1, n_2, \dots</span> are the nonzero frequencies ordered by decreasing <span class="math inline">|c_n|</span>.</p>
+<details class="fourier-details">
+  <summary>The largest coefficients</summary>
+  <div id="fourier-coeffs" class="fourier-coeffs"></div>
+</details>
 <script src="scripts/fourier-flag.js" defer=""></script>
-<p>The star only uses frequencies <span class="math inline">n \equiv -1 \pmod 5</span>, because turning it by a fifth of a full turn gives the same star.</p>
 </section>
 
 
