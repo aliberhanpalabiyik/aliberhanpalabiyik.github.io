@@ -1,33 +1,5 @@
 [
   {
-    "objectID": "projects.html",
-    "href": "projects.html",
-    "title": "Projects",
-    "section": "",
-    "text": "Autoformalisation in first-order logic\nPractical Project in Mathematical Logic · Prof. Peter Koepke · University of Bonn · winter 2026/27, ongoing\nLean-based autoformalisation has changed parts of mathematics. This project studies the same idea in the simpler setting of first-order logic. Mathematical texts are autoformalised into TPTP, proved with the automated provers E and Vampire, and the resulting proof objects are checked by a trusted re-checker.\n\n  Mathematical text→\n  TPTP file→\n  E / Vampire→\n  Proof object→\n  Trusted checker\n\nAn AI writes the formalisation and repairs it using the provers' error messages.\nI am helping to build an interactive proof system in which an AI writes formalisations and repairs them in an error-correction loop. Two trust questions guide the work:\n\nHow can a human check that axioms and definitions are right, for example through automatic paraphrases of formulas or pictures of proof graphs?\nAre the generated proofs correct, and could HOL Light or Lean re-check them?"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Ali Berhan Palabıyık",
-    "section": "",
-    "text": "BSc student in Mathematics · University of Bonn\nI am a fifth-semester mathematics student at the University of Bonn. My main interests are model theory and mathematical logic. Recently I have also been working on automated theorem proving and formalisation.\nAt Bonn I have taken the logic sequence from Introduction to Mathematical Logic through Mathematical Logic. I have given seminar talks on continuous logic and on homotopy theory. I am currently working on a practical project on AI-assisted formalisation in first-order logic with Prof. Peter Koepke. I plan to continue towards a master’s degree and a PhD in logic.\n\nCV Research Email GitHub"
-  },
-  {
-    "objectID": "index.html#current-work",
-    "href": "index.html#current-work",
-    "title": "Ali Berhan Palabıyık",
-    "section": "Current work",
-    "text": "Current work\nThis semester (winter 2026/27) I am taking Measure Theory and Probability Theory, along with two seminars: one on homotopy theory and one on the representation theory of quivers. I am also working on the Practical Project in Mathematical Logic on autoformalisation into first-order logic."
-  },
-  {
-    "objectID": "index.html#selected-work",
-    "href": "index.html#selected-work",
-    "title": "Ali Berhan Palabıyık",
-    "section": "Selected work",
-    "text": "Selected work\n\n  ProjectAutoformalisation in first-order logicWith Prof. Peter Koepke · ongoing\n  TalkQuantifier elimination and Hilbert spacesContinuous logic seminar · 2025/26\n  TalkFinitely dominated spacesHomotopy theory seminar · Dec 2026"
-  },
-  {
     "objectID": "cv.html",
     "href": "cv.html",
     "title": "Curriculum Vitae",
@@ -74,28 +46,28 @@
     "href": "cv.html#languages",
     "title": "Curriculum Vitae",
     "section": "Languages",
-    "text": "Languages\nTurkish (native) · English and German (C1) · learning French and Russian"
+    "text": "Languages\nTurkish (native) · English and German (C1) · learning French and Russian\n\n\n\nThe full binary tree. A countable theory is ω-stable exactly when its formulas cannot be split into a tree like this one."
   },
   {
-    "objectID": "notes.html",
-    "href": "notes.html",
-    "title": "Notes",
+    "objectID": "blog.html",
+    "href": "blog.html",
+    "title": "Blog",
     "section": "",
-    "text": "Short articles, lecture notes, homework solutions and things I wrote for fun.\n\nNothing here yet. The first notes are on their way.\n\n\n\n\n\n\n\n\n\nDate\nTitle\nCategories\n\n\n\n\n\nNo matching items"
+    "text": "Nothing here yet. The first post is on its way.\n\n\n\n\n\nNo matching items\n\n\n\n\nker f\n\n\nker g\n\n\nker h\n\nA\n\n\nB\n\n\nC\n\nA′\n\n\nB′\n\n\nC′\n\ncoker f\n\ncoker g\n\ncoker h\n0\n\n0\n\nf\ng\nh\n\n\nThe snake lemma. A map between two exact rows gives an exact sequence running from the kernels to the cokernels, joined by the snake."
   },
   {
     "objectID": "research.html",
     "href": "research.html",
     "title": "Research",
     "section": "",
-    "text": "Model theory, in particular its applications to algebra and (algebraic) geometry.\nContinuous logic and the model theory of metric structures.\nMathematical logic more broadly.\nAutomated reasoning and formalisation: first-order theorem provers (E, Vampire), the TPTP format, checking proof objects, and Lean.\n\n\n\n\nThree definable sets, for fun: the cubic curves y^2 = x^3 - x, y^2 = x^2(x+1) and y^2 = x^3."
+    "text": "Model theory, in particular its applications to algebra and (algebraic) geometry.\nContinuous logic and the model theory of metric structures.\nMathematical logic more broadly.\nAutomated reasoning and formalisation: first-order theorem provers (E, Vampire), the TPTP format, checking proof objects, and Lean.\n\n\n\n\nTame and wild. The first three sets are definable in the real field: the heart curve (x^2+y^2-1)^3 = x^2y^3, the three-leaved rose (x^2+y^2)^2 = x^3 - 3xy^2, and a region cut out by two polynomial inequalities. The fourth, the graph of \\sin(1/x), crosses the axis infinitely often, so it is not definable in any o-minimal structure."
   },
   {
     "objectID": "research.html#interests",
     "href": "research.html#interests",
     "title": "Research",
     "section": "",
-    "text": "Model theory, in particular its applications to algebra and (algebraic) geometry.\nContinuous logic and the model theory of metric structures.\nMathematical logic more broadly.\nAutomated reasoning and formalisation: first-order theorem provers (E, Vampire), the TPTP format, checking proof objects, and Lean.\n\n\n\n\nThree definable sets, for fun: the cubic curves y^2 = x^3 - x, y^2 = x^2(x+1) and y^2 = x^3."
+    "text": "Model theory, in particular its applications to algebra and (algebraic) geometry.\nContinuous logic and the model theory of metric structures.\nMathematical logic more broadly.\nAutomated reasoning and formalisation: first-order theorem provers (E, Vampire), the TPTP format, checking proof objects, and Lean.\n\n\n\n\nTame and wild. The first three sets are definable in the real field: the heart curve (x^2+y^2-1)^3 = x^2y^3, the three-leaved rose (x^2+y^2)^2 = x^3 - 3xy^2, and a region cut out by two polynomial inequalities. The fourth, the graph of \\sin(1/x), crosses the axis infinitely often, so it is not definable in any o-minimal structure."
   },
   {
     "objectID": "research.html#a-map-of-first-order-theories",
@@ -119,17 +91,45 @@
     "text": "Current project\nAutoformalisation in first-order logic, a practical project with Prof. Peter Koepke."
   },
   {
-    "objectID": "blog.html",
-    "href": "blog.html",
-    "title": "Blog",
+    "objectID": "notes.html",
+    "href": "notes.html",
+    "title": "Notes",
     "section": "",
-    "text": "Nothing here yet. The first post is on its way.\n\n\n\n\n\n\n\n\n\nNo matching items"
+    "text": "Short articles, lecture notes, homework solutions and things I wrote for fun.\n\nNothing here yet. The first notes are on their way.\n\n\n\n\n\nDate\nTitle\nCategories\n\n\n\n\n\nNo matching items\n\n\n\n\n\n\n\n\n\n\n\n\n\naa\nbb\ntorus\n\n\n\n\n\n\n\n\n\naa\nbb\nKlein bottle\n\n\n\n\n\n\n\n\n\naa\nbb\nprojective plane\n\nGlue the sides of a square as the arrows say, and you get a torus, a Klein bottle or a real projective plane."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Ali Berhan Palabıyık",
+    "section": "",
+    "text": "BSc student in Mathematics · University of Bonn\nI am a fifth-semester mathematics student at the University of Bonn. My main interests are model theory and mathematical logic. Recently I have also been working on automated theorem proving and formalisation.\nAt Bonn I have taken the logic sequence from Introduction to Mathematical Logic through Mathematical Logic. I have given seminar talks on continuous logic and on homotopy theory. I am currently working on a practical project on AI-assisted formalisation in first-order logic with Prof. Peter Koepke. I plan to continue towards a master’s degree and a PhD in logic.\n\nCV Research Email GitHub"
+  },
+  {
+    "objectID": "index.html#current-work",
+    "href": "index.html#current-work",
+    "title": "Ali Berhan Palabıyık",
+    "section": "Current work",
+    "text": "Current work\nThis semester (winter 2026/27) I am taking Measure Theory and Probability Theory, along with two seminars: one on homotopy theory and one on the representation theory of quivers. I am also working on the Practical Project in Mathematical Logic on autoformalisation into first-order logic."
+  },
+  {
+    "objectID": "index.html#selected-work",
+    "href": "index.html#selected-work",
+    "title": "Ali Berhan Palabıyık",
+    "section": "Selected work",
+    "text": "Selected work\n\n  ProjectAutoformalisation in first-order logicWith Prof. Peter Koepke · ongoing\n  TalkQuantifier elimination and Hilbert spacesContinuous logic seminar · 2025/26\n  TalkFinitely dominated spacesHomotopy theory seminar · Dec 2026"
   },
   {
     "objectID": "talks.html",
     "href": "talks.html",
     "title": "Talks",
     "section": "",
-    "text": "Coxeter functors and preprojective and preinjective representations\nSeminar on the representation theory of quivers (Prof. Jan Schröer) · University of Bonn · winter 2026/27\nCoxeter functors, the properties of preprojective and preinjective representations, and examples.\n\n\nFinitely dominated spaces\nHomotopy theory seminar (Prof. Stefan Schwede) · University of Bonn · 1 December 2026\nThe talk introduces finitely dominated spaces, gives examples and proves a classification theorem for connected spaces.\n\n\nWhitehead torsion for CW complexes\nHomotopy theory seminar (Prof. Stefan Schwede) · University of Bonn · winter 2026/27\nThe talk covers the basic properties of Whitehead torsion and defines it for homotopy equivalences of finite connected CW complexes. It then proves that such a homotopy equivalence is simple if and only if its Whitehead torsion vanishes.\n\n\nQuantifier elimination and Hilbert spaces\nContinuous logic seminar (Tingxiang Zou) · University of Bonn · winter 2025/26\nQuantifier elimination in continuous logic, and Hilbert spaces as continuous L-structures. The talk proves that the theory of infinite-dimensional Hilbert spaces has quantifier elimination, describes definable closure in it, and shows that it is \\omega-stable.\n\n\nThe wave equation and Fourier series\nSeminar on Fourier series · University of Bonn · summer 2025\nThe opening talk of the seminar. It derives the wave equation and solves it in two ways, with travelling waves and as a superposition of standing waves. This leads to the question of when a function can be written as f(x) = \\sum_{m=1}^{\\infty} A_m \\sin(mx). The talk ends by showing that both approaches agree for a plucked string.\n\n\n\nA plucked string and the partial sums of its sine series with 1, 2, 4 and 16 terms."
+    "text": "Coxeter functors and preprojective and preinjective representations\nSeminar on the representation theory of quivers (Prof. Jan Schröer) · University of Bonn · winter 2026/27\nCoxeter functors, the properties of preprojective and preinjective representations, and examples.\n\n\n\nAn\n\n\n\n\n\n\n\n\n\n\n\nDn\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nE6\n\n\n\n\n\n\n\n\n\n\n\nE7\n\n\n\n\n\n\n\n\n\n\n\n\n\nE8\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nThe Dynkin diagrams of types A, D and E. By Gabriel’s theorem, a connected quiver has only finitely many indecomposable representations exactly when its underlying graph is one of these.\n\n\n\nFinitely dominated spaces\nHomotopy theory seminar (Prof. Stefan Schwede) · University of Bonn · 1 December 2026\nThe talk introduces finitely dominated spaces, gives examples and proves a classification theorem for connected spaces.\n\n\nWhitehead torsion for CW complexes\nHomotopy theory seminar (Prof. Stefan Schwede) · University of Bonn · winter 2026/27\nThe talk covers the basic properties of Whitehead torsion and defines it for homotopy equivalences of finite connected CW complexes. It then proves that such a homotopy equivalence is simple if and only if its Whitehead torsion vanishes.\n\n\nQuantifier elimination and Hilbert spaces\nContinuous logic seminar (Tingxiang Zou) · University of Bonn · winter 2025/26\nQuantifier elimination in continuous logic, and Hilbert spaces as continuous L-structures. The talk proves that the theory of infinite-dimensional Hilbert spaces has quantifier elimination, describes definable closure in it, and shows that it is \\omega-stable.\n\n\nThe wave equation and Fourier series\nSeminar on Fourier series · University of Bonn · summer 2025\nThe opening talk of the seminar. It derives the wave equation and solves it in two ways, with travelling waves and as a superposition of standing waves. This leads to the question of when a function can be written as f(x) = \\sum_{m=1}^{\\infty} A_m \\sin(mx). The talk ends by showing that both approaches agree for a plucked string.\n\n\n\nA plucked string and the partial sums of its sine series with 1, 2, 4 and 16 terms."
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Autoformalisation in first-order logic\nPractical Project in Mathematical Logic · Prof. Peter Koepke · University of Bonn · winter 2026/27, ongoing\nLean-based autoformalisation has changed parts of mathematics. This project studies the same idea in the simpler setting of first-order logic. Mathematical texts are autoformalised into TPTP, proved with the automated provers E and Vampire, and the resulting proof objects are checked by a trusted re-checker.\n\n  Mathematical text→\n  TPTP file→\n  E / Vampire→\n  Proof object→\n  Trusted checker\n\nAn AI writes the formalisation and repairs it using the provers' error messages.\nI am helping to build an interactive proof system in which an AI writes formalisations and repairs them in an error-correction loop. Two trust questions guide the work:\n\nHow can a human check that axioms and definitions are right, for example through automatic paraphrases of formulas or pictures of proof graphs?\nAre the generated proofs correct, and could HOL Light or Lean re-check them?"
   }
 ]

@@ -1,31 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://aliberhanpalabiyik.github.io/projects.html</loc>
-    <lastmod>2026-12-10T12:02:21.956Z</lastmod>
-  </url>
-  <url>
-    <loc>https://aliberhanpalabiyik.github.io/index.html</loc>
-    <lastmod>2026-12-10T12:02:21.956Z</lastmod>
-  </url>
-  <url>
     <loc>https://aliberhanpalabiyik.github.io/cv.html</loc>
-    <lastmod>2026-12-10T12:02:21.954Z</lastmod>
-  </url>
-  <url>
-    <loc>https://aliberhanpalabiyik.github.io/notes.html</loc>
-    <lastmod>2026-12-10T12:02:21.956Z</lastmod>
-  </url>
-  <url>
-    <loc>https://aliberhanpalabiyik.github.io/research.html</loc>
-    <lastmod>2026-12-10T12:02:21.956Z</lastmod>
+    <lastmod>2026-12-10T12:16:43.240Z</lastmod>
   </url>
   <url>
     <loc>https://aliberhanpalabiyik.github.io/blog.html</loc>
-    <lastmod>2026-12-10T12:02:21.954Z</lastmod>
+    <lastmod>2026-12-10T12:16:43.240Z</lastmod>
+  </url>
+  <url>
+    <loc>https://aliberhanpalabiyik.github.io/research.html</loc>
+    <lastmod>2026-12-10T12:16:43.241Z</lastmod>
+  </url>
+  <url>
+    <loc>https://aliberhanpalabiyik.github.io/notes.html</loc>
+    <lastmod>2026-12-10T12:16:43.241Z</lastmod>
+  </url>
+  <url>
+    <loc>https://aliberhanpalabiyik.github.io/index.html</loc>
+    <lastmod>2026-12-10T12:16:43.241Z</lastmod>
   </url>
   <url>
     <loc>https://aliberhanpalabiyik.github.io/talks.html</loc>
-    <lastmod>2026-12-10T12:02:21.956Z</lastmod>
+    <lastmod>2026-12-10T12:16:43.241Z</lastmod>
+  </url>
+  <url>
+    <loc>https://aliberhanpalabiyik.github.io/projects.html</loc>
+    <lastmod>2026-12-10T12:16:43.241Z</lastmod>
   </url>
 </urlset>

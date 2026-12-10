@@ -55,10 +55,14 @@ body:not(:has(.quarto-listing .list > *)) .quarto-listing-category { display: no
 #theory-map { margin: 1.2rem 0 .4rem; }
 .tm-scroll { overflow-x: auto; }
 #theory-map svg { display: block; width: 100%; min-width: 620px; height: auto; font-family: "Inter", system-ui, sans-serif; }
-.tm-universe { fill: transparent; stroke: var(--bs-border-color); stroke-dasharray: 5 6; }
-.tm-region rect { fill: var(--bs-primary); fill-opacity: .07; stroke: var(--bs-primary); stroke-opacity: .45; stroke-width: 1.2; transition: fill-opacity .15s, stroke-opacity .15s; cursor: pointer; }
-.tm-region.active rect { fill-opacity: .16; stroke-opacity: 1; stroke-width: 2; }
-.tm-region:focus { outline: none; }
+.tm-universe { fill: transparent; stroke: var(--bs-border-color); stroke-dasharray: 4 6; }
+.tm-tile, .tm-box { fill: var(--bs-primary); stroke: var(--bs-primary); stroke-opacity: 0; stroke-width: 2; cursor: pointer; transition: fill-opacity .15s, stroke-opacity .15s; }
+.tm-tile:focus, .tm-box:focus { outline: none; }
+.tm-s1 { fill-opacity: .06; } .tm-s2 { fill-opacity: .12; } .tm-s3 { fill-opacity: .18; }
+.tm-box { fill-opacity: .09; }
+.tm-tile.on, .tm-box.on { stroke-opacity: .9; }
+.tm-s1.on { fill-opacity: .12; } .tm-s2.on { fill-opacity: .18; } .tm-s3.on { fill-opacity: .24; }
+.tm-box.on { fill-opacity: .16; }
 .tm-label { font-family: "EB Garamond", Georgia, serif; font-size: 21px; font-weight: 600; fill: var(--bs-body-color); pointer-events: none; }
 .tm-ex { font-size: 13.5px; fill: var(--bs-body-color); fill-opacity: .72; pointer-events: none; }
 .tm-info { min-height: 5.2rem; margin-top: .8rem; padding: .8rem 1rem; border: 1px solid var(--bs-border-color); border-radius: 8px; font-size: .92rem; }
@@ -69,3 +73,21 @@ body:not(:has(.quarto-listing .list > *)) .quarto-listing-category { display: no
 .pipeline .step { border: 1px solid var(--bs-primary); border-radius: 8px; padding: .45rem .8rem; font-size: .9rem; background: color-mix(in srgb, var(--bs-primary) 7%, transparent); }
 .pipeline .arr { color: var(--bs-primary); font-size: 1.1rem; }
 .pipeline-note { font-size: .85rem; color: var(--bs-secondary-color); }
+
+/* Inline math figures */
+figure.mathsvg-fig { margin: 2rem 0 1rem; text-align: center; }
+svg.mathsvg { display: block; margin: 0 auto .4rem; max-width: 100%; height: auto; overflow: visible; }
+.mathsvg .ink { stroke: var(--bs-body-color); stroke-width: 1.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.mathsvg .acc { stroke: var(--bs-primary); stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.mathsvg .dots { stroke-dasharray: 1 6; }
+.mathsvg .mk-ink { fill: var(--bs-body-color); } .mathsvg .mk-acc { fill: var(--bs-primary); }
+.mathsvg .node { fill: var(--bs-primary); }
+.mathsvg .tile { fill: var(--bs-primary); fill-opacity: .07; }
+.mathsvg text { fill: var(--bs-body-color); font-family: "EB Garamond", Georgia, serif; font-style: italic; font-size: 21px; }
+.mathsvg text.sm { font-size: 17px; }
+.mathsvg .rm { font-style: normal; }
+.mathsvg text.cap { font-size: 17px; }
+.mathsvg .sub { font-size: 14px; font-style: normal; }
+.fourohfour { text-align: center; margin: 4rem 0; }
+.fourohfour .big { font-family: "EB Garamond", Georgia, serif; font-size: 5rem; line-height: 1; color: var(--bs-primary); }
+.qed { font-size: 1.5rem; line-height: 1; opacity: .5; }
