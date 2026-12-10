@@ -91,3 +91,14 @@ svg.mathsvg { display: block; margin: 0 auto .4rem; max-width: 100%; height: aut
 .fourohfour { text-align: center; margin: 4rem 0; }
 .fourohfour .big { font-family: "EB Garamond", Georgia, serif; font-size: 5rem; line-height: 1; color: var(--bs-primary); }
 .qed { font-size: 1.5rem; line-height: 1; opacity: .5; }
+
+/* Fourier drawing of the crescent and star */
+.fourier-fig { margin: 1.6rem auto .6rem; max-width: 560px; text-align: center; }
+.fourier-fig canvas { display: block; width: 100%; aspect-ratio: 3 / 2; border-radius: 6px; }
+.fourier-fig .controls { display: flex; align-items: center; gap: .8rem; margin: .7rem 0 .3rem; font-size: .9rem; }
+.fourier-fig input[type=range] { flex: 1; accent-color: var(--bs-primary); }
+.fourier-fig output { font-variant-numeric: tabular-nums; min-width: 1.6em; text-align: right; font-weight: 600; }
+.mathsvg .inkdot { fill: var(--bs-body-color); }
+.mathsvg .node.big { r: 6; }
+.mathsvg .acc.thick { stroke-width: 3.2; }
+.mathsvg text.arrow { font-size: 34px; font-family: "Inter", system-ui, sans-serif; }

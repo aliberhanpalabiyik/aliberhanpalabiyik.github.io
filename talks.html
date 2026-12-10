@@ -49,9 +49,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-f0681c07db54f343f58e6d941f61ec5c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-88b830991f5cf4f9e537f6f8f157f5bc.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-f0681c07db54f343f58e6d941f61ec5c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-3db0d85202dc20f6f7bedf2fddbcccd3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-41cfdcc704b803dd3bd8f347d81a5763.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-3db0d85202dc20f6f7bedf2fddbcccd3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -495,12 +495,16 @@ window.Quarto = {
 <h3 class="anchored" data-anchor-id="the-wave-equation-and-fourier-series">The wave equation and Fourier series</h3>
 <p><span class="meta">Seminar on Fourier series · University of Bonn · summer 2025</span></p>
 <p>The opening talk of the seminar. It derives the wave equation and solves it in two ways, with travelling waves and as a superposition of standing waves. This leads to the question of when a function can be written as <span class="math inline">f(x) = \sum_{m=1}^{\infty} A_m \sin(mx)</span>. The talk ends by showing that both approaches agree for a plucked string.</p>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="figures/fourier.svg" class="mathfig img-fluid figure-img" alt="A triangular plucked-string shape approximated more and more closely by sums of sine waves."></p>
-<figcaption>A plucked string and the partial sums of its sine series with 1, 2, 4 and 16 terms.</figcaption>
+<figure class="fourier-fig figure">
+  <canvas id="fourier-flag" role="img" aria-label="The crescent and star of the Turkish flag, each being drawn by a chain of rotating circles."></canvas>
+  <div class="controls">
+    <label for="fourier-n">Circles per shape</label>
+    <input type="range" id="fourier-n" min="1" max="60" value="16">
+    <output id="fourier-n-out" for="fourier-n">16</output>
+  </div>
+  <figcaption>The crescent and star of the Turkish flag, each traced by a sum of rotating circles, which is a Fourier series. Move the slider to add or remove circles.</figcaption>
 </figure>
-</div>
+<script src="scripts/fourier-flag.js" defer=""></script>
 </section>
 
 
