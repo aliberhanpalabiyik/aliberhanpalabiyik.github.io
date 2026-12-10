@@ -1,0 +1,14 @@
+---
+title: "Title of the post"
+description: "One sentence that appears in the list of posts."
+date: 2026-12-31
+categories: [logic]
+---
+
+Write the post here. Math works with LaTeX: $\omega$-stable inline, and
+
+$$
+f(x) = \sum_{m=1}^{\infty} A_m \sin(mx)
+$$
+
+for displayed formulas.

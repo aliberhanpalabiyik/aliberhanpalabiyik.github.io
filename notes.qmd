@@ -1,0 +1,17 @@
+---
+title: "Notes"
+listing:
+  contents: notes
+  sort: "date desc"
+  type: table
+  categories: true
+  fields: [date, title, categories]
+  sort-ui: false
+  filter-ui: false
+---
+
+Short articles, lecture notes, homework solutions and things I wrote for fun.
+
+::: {.empty-note}
+Nothing here yet. The first notes are on their way.
+:::

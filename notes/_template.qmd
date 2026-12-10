@@ -1,0 +1,9 @@
+---
+title: "Title of the note"
+date: 2026-12-31
+categories: [lecture notes]
+---
+
+Write the note here, or link to a PDF you uploaded into the `files/` folder:
+
+[Download the PDF](../files/name.pdf)

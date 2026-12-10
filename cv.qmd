@@ -11,19 +11,11 @@ title: "Curriculum Vitae"
 [**BSc Mathematics**, University of Bonn. Focus: mathematical logic and model theory.]{}
 :::
 
-## Coursework
-
-**Logic:** Introduction to Mathematical Logic, Mathematical Logic  
-**Algebra:** Introduction to Algebra  
-**Analysis:** Analysis I and II · *in progress:* Measure Theory, Probability Theory  
-**Linear algebra:** Linear Algebra I and II  
-**Computing:** Algorithmic Mathematics I and II
-
 ## Seminars and talks
 
 ::: {.cv-row}
 [Winter 2026/27]{.when}
-[Homotopy theory (Prof. Stefan Schwede): talks "Whitehead torsion for CW complexes" and "Finitely dominated spaces"]{}
+[Homotopy theory: talks "Whitehead torsion for CW complexes" and "Finitely dominated spaces"]{}
 :::
 ::: {.cv-row}
 [Winter 2026/27]{.when}
@@ -31,11 +23,11 @@ title: "Curriculum Vitae"
 :::
 ::: {.cv-row}
 [Winter 2025/26]{.when}
-[Continuous logic (Tingxiang Zou): talk "Quantifier elimination and Hilbert spaces"]{}
+[Continuous logic: talk "Quantifier elimination and Hilbert spaces"]{}
 :::
 ::: {.cv-row}
 [Summer 2025]{.when}
-[Introductory seminar on Fourier series: talk "The wave equation and Fourier series"]{}
+[Fourier series: talk "The wave equation and Fourier series"]{}
 :::
 
 ## Projects

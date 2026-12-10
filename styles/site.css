@@ -29,3 +29,24 @@ h2 { margin-top: 2.6rem; padding-bottom: .3rem; border-bottom: 1px solid var(--b
 
 .card-item { display: flex; flex-direction: column; }
 .card-item span { display: block; }
+
+/* Math pictures */
+img.mathfig { display: block; margin: 1.2rem auto .3rem; max-width: 100%; height: auto; }
+body.quarto-dark img.mathfig { filter: invert(1) hue-rotate(180deg); }
+figure figcaption, .figure-caption { font-size: .85rem; color: var(--bs-secondary-color); text-align: center; }
+.hopf-band { display: grid; grid-template-columns: 320px 1fr; gap: 2.2rem; align-items: center; margin: 2.4rem 0 .5rem; padding: 1.2rem 0; border-top: 1px solid var(--bs-border-color); border-bottom: 1px solid var(--bs-border-color); }
+.hopf-band canvas { width: 320px; height: 320px; cursor: grab; touch-action: pan-y; }
+.hopf-band canvas:active { cursor: grabbing; }
+.hopf-band .kicker { font-size: .72rem; text-transform: uppercase; letter-spacing: .08em; color: var(--bs-primary); font-weight: 600; }
+.hopf-band h3 { margin: .2rem 0 .5rem; font-size: 1.6rem; }
+.hopf-band p { font-size: .95rem; margin-bottom: .5rem; }
+.empty-note { color: var(--bs-secondary-color); font-style: italic; }
+@media (max-width: 720px) {
+  .hopf-band { grid-template-columns: 1fr; gap: .5rem; }
+  .hopf-band canvas { width: 100%; max-width: 320px; margin: 0 auto; display: block; }
+}
+.empty-note { display: none; }
+main:not(:has(.quarto-listing .list > *)) .empty-note { display: block; }
+main:not(:has(.quarto-listing .list > *)) .quarto-listing table { display: none; }
+body:not(:has(.quarto-listing .list > *)) .quarto-listing-category-title,
+body:not(:has(.quarto-listing .list > *)) .quarto-listing-category { display: none; }

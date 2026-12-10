@@ -22,9 +22,22 @@ At Bonn I have taken the logic sequence from Introduction to Mathematical Logic 
 ![](images/ali.jpg){.portrait fig-alt="Ali Berhan Palabıyık in front of a blackboard"}
 :::
 
+```{=html}
+<div class="hopf-band">
+  <canvas id="hopf" role="img" aria-label="A rotating picture of the Hopf fibration: linked coloured circles forming nested tori."></canvas>
+  <div>
+    <span class="kicker">For fun</span>
+    <h3>The Hopf fibration</h3>
+    <p>Over every point of the 2-sphere sits a circle in the 3-sphere, and any two of these circles are linked. The picture shows the circles over three lines of latitude, projected stereographically into ordinary space, where they sweep out nested tori.</p>
+    <p class="meta">Drag to rotate.</p>
+  </div>
+</div>
+<script src="scripts/hopf.js" defer></script>
+```
+
 ## Current work
 
-This semester (winter 2026/27) I am taking Measure Theory and Probability Theory and a seminar on the representation theory of quivers. I am also working on the Practical Project in Mathematical Logic on autoformalisation into first-order logic.
+This semester (winter 2026/27) I am taking Measure Theory and Probability Theory, along with two seminars: one on homotopy theory and one on the representation theory of quivers. I am also working on the Practical Project in Mathematical Logic on autoformalisation into first-order logic.
 
 ## Selected work
 

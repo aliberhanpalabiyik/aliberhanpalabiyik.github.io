@@ -15,13 +15,15 @@ Coxeter functors, the properties of preprojective and preinjective representatio
 
 [Homotopy theory seminar (Prof. Stefan Schwede) · University of Bonn · 1 December 2026]{.meta}
 
-Finitely dominated spaces and the finiteness question that Wall's finiteness obstruction answers. The talk covers geometric realisation and the first half of the proof of a theorem of Pedersen (2017).
+The talk introduces finitely dominated spaces, gives examples and proves a classification theorem for connected spaces.
 :::
 
 ::: {.entry}
 ### Whitehead torsion for CW complexes
 
 [Homotopy theory seminar (Prof. Stefan Schwede) · University of Bonn · winter 2026/27]{.meta}
+
+The talk covers the basic properties of Whitehead torsion and defines it for homotopy equivalences of finite connected CW complexes. It then proves that such a homotopy equivalence is simple if and only if its Whitehead torsion vanishes.
 :::
 
 ::: {.entry}
@@ -29,13 +31,15 @@ Finitely dominated spaces and the finiteness question that Wall's finiteness obs
 
 [Continuous logic seminar (Tingxiang Zou) · University of Bonn · winter 2025/26]{.meta}
 
-Quantifier elimination in continuous logic, and Hilbert spaces as continuous $L$-structures. The talk proves that the theory of infinite-dimensional Hilbert spaces has quantifier elimination, describes definable closure in it, and shows that it is $\omega$-stable. It follows *Model theory for metric structures* by Ben Yaacov, Berenstein, Henson and Usvyatsov.
+Quantifier elimination in continuous logic, and Hilbert spaces as continuous $L$-structures. The talk proves that the theory of infinite-dimensional Hilbert spaces has quantifier elimination, describes definable closure in it, and shows that it is $\omega$-stable.
 :::
 
 ::: {.entry}
 ### The wave equation and Fourier series
 
-[Introductory seminar on Fourier series · University of Bonn · summer 2025]{.meta}
+[Seminar on Fourier series · University of Bonn · summer 2025]{.meta}
 
 The opening talk of the seminar. It derives the wave equation and solves it in two ways, with travelling waves and as a superposition of standing waves. This leads to the question of when a function can be written as $f(x) = \sum_{m=1}^{\infty} A_m \sin(mx)$. The talk ends by showing that both approaches agree for a plucked string.
+
+![A plucked string and the partial sums of its sine series with 1, 2, 4 and 16 terms.](figures/fourier.svg){.mathfig fig-alt="A triangular plucked-string shape approximated more and more closely by sums of sine waves."}
 :::

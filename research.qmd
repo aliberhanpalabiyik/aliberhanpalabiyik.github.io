@@ -4,19 +4,22 @@ title: "Research"
 
 ## Interests
 
-- **Model theory:** including continuous logic and model theory of metric structures, quantifier elimination and stability.
+- **Model theory**, in particular its applications to algebra and (algebraic) geometry.
+- **Continuous logic** and the model theory of metric structures.
 - **Mathematical logic** more broadly.
 - **Automated reasoning and formalisation:** first-order theorem provers (E, Vampire), the TPTP format, checking proof objects, and Lean.
 
+![Three definable sets, for fun: the cubic curves $y^2 = x^3 - x$, $y^2 = x^2(x+1)$ and $y^2 = x^3$.](figures/cubics.svg){.mathfig fig-alt="Three real cubic curves: a smooth elliptic curve, a nodal cubic and a cuspidal cubic."}
+
 ## Seminar talks
 
-| Date | Talk | Seminar |
+| Semester | Talk | Seminar |
 |---|---|---|
 | Winter 2026/27 | [Coxeter functors and preprojective and preinjective representations](talks.qmd#coxeter-functors-and-preprojective-and-preinjective-representations) | Representation theory of quivers |
-| 1 Dec 2026 | [Finitely dominated spaces](talks.qmd#finitely-dominated-spaces) | Homotopy theory (Prof. Stefan Schwede) |
-| Winter 2026/27 | [Whitehead torsion for CW complexes](talks.qmd#whitehead-torsion-for-cw-complexes) | Homotopy theory (Prof. Stefan Schwede) |
-| Winter 2025/26 | [Quantifier elimination and Hilbert spaces](talks.qmd#quantifier-elimination-and-hilbert-spaces) | Continuous logic (Tingxiang Zou) |
-| Summer 2025 | [The wave equation and Fourier series](talks.qmd#the-wave-equation-and-fourier-series) | Introductory seminar: Fourier series |
+| Winter 2026/27 | [Finitely dominated spaces](talks.qmd#finitely-dominated-spaces) | Homotopy theory |
+| Winter 2026/27 | [Whitehead torsion for CW complexes](talks.qmd#whitehead-torsion-for-cw-complexes) | Homotopy theory |
+| Winter 2025/26 | [Quantifier elimination and Hilbert spaces](talks.qmd#quantifier-elimination-and-hilbert-spaces) | Continuous logic |
+| Summer 2025 | [The wave equation and Fourier series](talks.qmd#the-wave-equation-and-fourier-series) | Fourier series |
 
 ## Current project
 
