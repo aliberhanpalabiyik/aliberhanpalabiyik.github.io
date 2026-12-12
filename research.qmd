@@ -32,6 +32,10 @@ Classification theory sorts first-order theories by the combinatorial patterns t
 | Winter 2025/26 | [Quantifier elimination and Hilbert spaces](talks.qmd#quantifier-elimination-and-hilbert-spaces) | Continuous logic |
 | Summer 2025 | [The wave equation and Fourier series](talks.qmd#the-wave-equation-and-fourier-series) | Fourier series |
 
+## Writing
+
+- [The space of smooth $D$-hyperbolic functions](notes/arnold-2002-3.qmd) (2026). A solution of Arnold's Problem 2002-3 on the components of the space of homogeneous functions with indefinite Hessian. [PDF](files/Arnold-2002-3.pdf)
+
 ## Current project
 
 [Autoformalisation in first-order logic](projects.qmd), a practical project with Prof. Peter Koepke.
