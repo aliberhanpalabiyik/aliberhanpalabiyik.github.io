@@ -95,7 +95,7 @@
     "href": "research.html#writing",
     "title": "Research",
     "section": "Writing",
-    "text": "Writing\n\nA complete first-order theory with isomorphism of Borel degree E_0 (preprint, 2026). A complete theory in a countable language whose isomorphism relation on countable models is Borel bireducible with eventual equality E_0. This gives an essentially countable, non-smooth example for a question of Hjorth and Kechris. PDF (13 pages)\nThe space of smooth D-hyperbolic functions (2026). A solution of Arnold’s Problem 2002-3 on the components of the space of homogeneous functions with indefinite Hessian. PDF"
+    "text": "Writing\n\nA complete first-order theory with isomorphism of Borel degree E_0 (preprint, 2026). A complete theory in a countable language whose isomorphism relation on countable models is Borel bireducible with eventual equality E_0. This gives an essentially countable, non-smooth example for a question of Hjorth and Kechris. PDF (14 pages)\nThe space of smooth D-hyperbolic functions (2026). A solution of Arnold’s Problem 2002-3 on the components of the space of homogeneous functions with indefinite Hessian. PDF"
   },
   {
     "objectID": "research.html#current-project",
@@ -109,7 +109,7 @@
     "href": "notes/isomorphism-e0.html",
     "title": "A complete first-order theory with isomorphism of Borel degree E0",
     "section": "",
-    "text": "Download the PDF (13 pages)"
+    "text": "Download the PDF (14 pages)"
   },
   {
     "objectID": "notes/isomorphism-e0.html#abstract",
@@ -123,7 +123,7 @@
     "href": "notes/isomorphism-e0.html#scope",
     "title": "A complete first-order theory with isomorphism of Borel degree E0",
     "section": "Scope",
-    "text": "Scope\nHjorth and Kechris asked whether the isomorphism relation of a first-order theory can be essentially countable without being smooth. Marker records the question in The Borel complexity of isomorphism for theories with many types (2007), and Kechris lists it as Problem 4.27 in The Theory of Countable Borel Equivalence Relations. Since E_0 is countable and not smooth, the theory constructed here is such an example.\nThe broader problem of which Borel equivalence relations occur as isomorphism relations of first-order theories remains open, and the construction says nothing about E_\\infty. The theory is unstable, so the question of an \\omega-stable example is also left open.\nRevised manuscript of 12 December 2026, a draft for independent verification. Declaration of generative AI use: during the preparation of this work the author used GPT 6.2 Sol (OpenAI) and Claude Opus 5.5 (Anthropic) for assistance with the development of the construction and the proofs, and with drafting, checking and formatting the manuscript. These tools are not authors. The author reviewed and edited all content and takes full responsibility for the accuracy and correctness of this article."
+    "text": "Scope\nHjorth and Kechris asked whether the isomorphism relation of a first-order theory can be essentially countable without being smooth. Marker records the question in The Borel complexity of isomorphism for theories with many types (2007), and Kechris lists it as Problem 4.27 in The Theory of Countable Borel Equivalence Relations. Since E_0 is countable and not smooth, the theory constructed here is such an example. As a corollary, its isomorphism relation lies strictly between equality on the reals and equality of countable sets of reals, which answers Problem 11.1 (contributed by Gao) of a recent problem list positively.\nThe broader problem of which Borel equivalence relations occur as isomorphism relations of first-order theories remains open, and the construction says nothing about E_\\infty. The theory is unstable, so the question of an \\omega-stable example is also left open.\nRevised manuscript of 12 December 2026, a draft for independent verification. Declaration of generative AI use: during the preparation of this work the author used GPT 6.2 Sol (OpenAI) and Claude Opus 5.5 (Anthropic) for assistance with the development of the construction and the proofs, and with drafting, checking and formatting the manuscript. These tools are not authors. The author reviewed and edited all content and takes full responsibility for the accuracy and correctness of this article."
   },
   {
     "objectID": "notes/arnold-2002-3.html",
