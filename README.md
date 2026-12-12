@@ -19,7 +19,6 @@ All pages are plain text files. Edit them directly on github.com (open the file,
 | Colours and fonts | `styles/light.scss`, `styles/dark.scss` |
 | The Hopf fibration animation | `scripts/hopf.js` |
 | The map of first-order theories (regions, texts, examples) | `scripts/theory-map.js` |
-| The Fourier drawing of the crescent and star | `scripts/fourier-flag.js` |
 | Math pictures (snake lemma, Dynkin diagrams, covering tree, lens spaces, curves, binary tree) | `figures/` |
 | The "page not found" page | `404.qmd` |
 

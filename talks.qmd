@@ -43,34 +43,4 @@ Quantifier elimination in continuous logic, and Hilbert spaces as continuous $L$
 
 The opening talk of the seminar. It derives the wave equation and solves it in two ways, with travelling waves and as a superposition of standing waves. This leads to the question of when a function can be written as $f(x) = \sum_{m=1}^{\infty} A_m \sin(mx)$. The talk ends by showing that both approaches agree for a plucked string.
 
-```{=html}
-<figure class="fourier-fig">
-  <canvas id="fourier-flag" role="img" aria-label="The crescent and star of the Turkish flag, each being drawn by a chain of rotating circles."></canvas>
-  <div class="controls">
-    <label for="fourier-n">Circles per shape</label>
-    <input type="range" id="fourier-n" min="1" max="100" value="10">
-    <output id="fourier-n-out" for="fourier-n">10</output>
-  </div>
-  <label class="check"><input type="checkbox" id="fourier-circles"> Show the rotating circles</label>
-  <figcaption>The crescent and star of the Turkish flag, each traced by a sum of rotating circles, which is a Fourier series. Move the slider to add or remove circles.</figcaption>
-</figure>
-```
-
-Each shape is a closed curve $z(t)$, $0 \le t \le 1$, in the complex plane, and the drawing shows its partial sum
-
-$$
-z_N(t) = c_0 + \sum_{k=1}^{N} c_{n_k}\, e^{2\pi i\, n_k t},
-\qquad
-c_n = \int_0^1 z(t)\, e^{-2\pi i\, n t}\, dt ,
-$$
-
-where $n_1, n_2, \dots$ are the nonzero frequencies ordered by decreasing $|c_n|$.
-
-```{=html}
-<details class="fourier-details">
-  <summary>The largest coefficients</summary>
-  <div id="fourier-coeffs" class="fourier-coeffs"></div>
-</details>
-<script src="scripts/fourier-flag.js" defer></script>
-```
 :::
