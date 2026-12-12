@@ -1,26 +1,5 @@
 [
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Ali Berhan Palabıyık",
-    "section": "",
-    "text": "BSc student in Mathematics · University of Bonn\nI am a fifth-semester mathematics student at the University of Bonn. My main interests are model theory and mathematical logic. Recently I have also been working on automated theorem proving and formalisation.\nAt Bonn I have taken the logic sequence from Introduction to Mathematical Logic through Mathematical Logic. I have given seminar talks on continuous logic and on homotopy theory. I am currently working on a practical project on AI-assisted formalisation in first-order logic with Prof. Peter Koepke. I plan to continue towards a master’s degree and a PhD in logic.\n\nCV Research Email GitHub"
-  },
-  {
-    "objectID": "index.html#current-work",
-    "href": "index.html#current-work",
-    "title": "Ali Berhan Palabıyık",
-    "section": "Current work",
-    "text": "Current work\nThis semester (winter 2026/27) I am taking Measure Theory and Probability Theory, along with two seminars: one on homotopy theory and one on the representation theory of quivers. I am also working on the Practical Project in Mathematical Logic on autoformalisation into first-order logic."
-  },
-  {
-    "objectID": "index.html#selected-work",
-    "href": "index.html#selected-work",
-    "title": "Ali Berhan Palabıyık",
-    "section": "Selected work",
-    "text": "Selected work\n\n  ProjectAutoformalisation in first-order logicWith Prof. Peter Koepke · ongoing\n  TalkQuantifier elimination and Hilbert spacesContinuous logic seminar · 2025/26\n  TalkFinitely dominated spacesHomotopy theory seminar · Dec 2026"
-  },
-  {
     "objectID": "cv.html",
     "href": "cv.html",
     "title": "Curriculum Vitae",
@@ -70,13 +49,6 @@
     "text": "Languages\nTurkish (native) · English and German (C1) · learning French and Russian\n\n\n\nThe full binary tree. A countable theory is ω-stable exactly when its formulas cannot be split into a tree like this one."
   },
   {
-    "objectID": "blog.html",
-    "href": "blog.html",
-    "title": "Blog",
-    "section": "",
-    "text": "Nothing here yet. The first post is on its way.\n\n\n\n\n\nNo matching items\n\n\n\n\nker f\n\n\nker g\n\n\nker h\n\nA\n\n\nB\n\n\nC\n\nA′\n\n\nB′\n\n\nC′\n\ncoker f\n\ncoker g\n\ncoker h\n0\n\n0\n\nf\ng\nh\n\n\nThe snake lemma. A map between two exact rows gives an exact sequence running from the kernels to the cokernels, joined by the snake."
-  },
-  {
     "objectID": "talks.html",
     "href": "talks.html",
     "title": "Talks",
@@ -84,11 +56,11 @@
     "text": "Coxeter functors and preprojective and preinjective representations\nSeminar on the representation theory of quivers (Prof. Jan Schröer) · University of Bonn · winter 2026/27\nCoxeter functors, the properties of preprojective and preinjective representations, and examples.\n\n\n\nAn\n\n\n\n\n\n\n\n\n\n\n\nDn\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nE6\n\n\n\n\n\n\n\n\n\n\n\nE7\n\n\n\n\n\n\n\n\n\n\n\n\n\nE8\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nThe Dynkin diagrams of types A, D and E. By Gabriel’s theorem, a connected quiver has only finitely many indecomposable representations exactly when its underlying graph is one of these.\n\n\n\nFinitely dominated spaces\nHomotopy theory seminar (Prof. Stefan Schwede) · University of Bonn · 1 December 2026\nThe talk introduces finitely dominated spaces, gives examples and proves a classification theorem for connected spaces.\n\n\nWhitehead torsion for CW complexes\nHomotopy theory seminar (Prof. Stefan Schwede) · University of Bonn · winter 2026/27\nThe talk covers the basic properties of Whitehead torsion and defines it for homotopy equivalences of finite connected CW complexes. It then proves that such a homotopy equivalence is simple if and only if its Whitehead torsion vanishes.\n\n\nQuantifier elimination and Hilbert spaces\nContinuous logic seminar (Tingxiang Zou) · University of Bonn · winter 2025/26\nQuantifier elimination in continuous logic, and Hilbert spaces as continuous L-structures. The talk proves that the theory of infinite-dimensional Hilbert spaces has quantifier elimination, describes definable closure in it, and shows that it is \\omega-stable.\n\n\nThe wave equation and Fourier series\nSeminar on Fourier series · University of Bonn · summer 2025\nThe opening talk of the seminar. It derives the wave equation and solves it in two ways, with travelling waves and as a superposition of standing waves. This leads to the question of when a function can be written as f(x) = \\sum_{m=1}^{\\infty} A_m \\sin(mx). The talk ends by showing that both approaches agree for a plucked string.\n\n  \n  \n    Circles per shape\n    \n    10\n  \n   Show the rotating circles\n  The crescent and star of the Turkish flag, each traced by a sum of rotating circles, which is a Fourier series. Move the slider to add or remove circles.\n\nEach shape is a closed curve z(t), 0 \\le t \\le 1, in the complex plane, and the drawing shows its partial sum\n\nz_N(t) = c_0 + \\sum_{k=1}^{N} c_{n_k}\\, e^{2\\pi i\\, n_k t},\n\\qquad\nc_n = \\int_0^1 z(t)\\, e^{-2\\pi i\\, n t}\\, dt ,\n\nwhere n_1, n_2, \\dots are the nonzero frequencies ordered by decreasing |c_n|.\n\n  The largest coefficients"
   },
   {
-    "objectID": "notes.html",
-    "href": "notes.html",
-    "title": "Notes",
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
     "section": "",
-    "text": "Short articles, lecture notes, homework solutions and things I wrote for fun.\n\nNothing here yet. The first notes are on their way.\n\n\n\n\n\nDate\nTitle\nCategories\n\n\n\n\n\nNo matching items\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\np\n\n\n\n\nab\n\nThe universal cover of a figure eight is an infinite tree with four edges at every vertex: the Cayley graph of the free group on two generators. Horizontal edges wrap around the loop a, vertical edges around the loop b.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n0\n\n1\n\n2\n\n3\n\n4\n\n5\n\n6\nF\nF\nL(7, 1)\nupper face over 0–1 ↦ lower face over 1–2\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n0\n\n1\n\n2\n\n3\n\n4\n\n5\n\n6\nF\nF\nL(7, 2)\nupper face over 0–1 ↦ lower face over 2–3\n≃\n\nA fundamental domain for the lens spaces L(7, 1) and L(7, 2): a solid lens whose rim is cut into seven arcs. Reflect the upper cap in the plane of the rim, turn it by one seventh (left) or two sevenths (right) of a full turn, and glue it to the lower cap. The shaded faces marked F are one pair that gets glued. The two spaces are homotopy equivalent, but no homotopy equivalence between them is simple, so they are not homeomorphic. Whitehead torsion is what tells them apart."
+    "text": "Autoformalisation in first-order logic\nPractical Project in Mathematical Logic · Prof. Peter Koepke · University of Bonn · winter 2026/27, ongoing\nLean-based autoformalisation has changed parts of mathematics. This project studies the same idea in the simpler setting of first-order logic. Mathematical texts are autoformalised into TPTP, proved with the automated provers E and Vampire, and the resulting proof objects are checked by a trusted re-checker.\n\n  Mathematical text→\n  TPTP file→\n  E / Vampire→\n  Proof object→\n  Trusted checker\n\nAn AI writes the formalisation and repairs it using the provers' error messages.\nI am helping to build an interactive proof system in which an AI writes formalisations and repairs them in an error-correction loop. Two trust questions guide the work:\n\nHow can a human check that axioms and definitions are right, for example through automatic paraphrases of formulas or pictures of proof graphs?\nAre the generated proofs correct, and could HOL Light or Lean re-check them?"
   },
   {
     "objectID": "research.html",
@@ -119,6 +91,13 @@
     "text": "Seminar talks\n\n\n\nSemester\nTalk\nSeminar\n\n\n\n\nWinter 2026/27\nCoxeter functors and preprojective and preinjective representations\nRepresentation theory of quivers\n\n\nWinter 2026/27\nFinitely dominated spaces\nHomotopy theory\n\n\nWinter 2026/27\nWhitehead torsion for CW complexes\nHomotopy theory\n\n\nWinter 2025/26\nQuantifier elimination and Hilbert spaces\nContinuous logic\n\n\nSummer 2025\nThe wave equation and Fourier series\nFourier series"
   },
   {
+    "objectID": "research.html#writing",
+    "href": "research.html#writing",
+    "title": "Research",
+    "section": "Writing",
+    "text": "Writing\n\nThe space of smooth D-hyperbolic functions (2026). A solution of Arnold’s Problem 2002-3 on the components of the space of homogeneous functions with indefinite Hessian. PDF"
+  },
+  {
     "objectID": "research.html#current-project",
     "href": "research.html#current-project",
     "title": "Research",
@@ -126,10 +105,59 @@
     "text": "Current project\nAutoformalisation in first-order logic, a practical project with Prof. Peter Koepke."
   },
   {
-    "objectID": "projects.html",
-    "href": "projects.html",
-    "title": "Projects",
+    "objectID": "notes/arnold-2002-3.html",
+    "href": "notes/arnold-2002-3.html",
+    "title": "The space of smooth D-hyperbolic functions",
     "section": "",
-    "text": "Autoformalisation in first-order logic\nPractical Project in Mathematical Logic · Prof. Peter Koepke · University of Bonn · winter 2026/27, ongoing\nLean-based autoformalisation has changed parts of mathematics. This project studies the same idea in the simpler setting of first-order logic. Mathematical texts are autoformalised into TPTP, proved with the automated provers E and Vampire, and the resulting proof objects are checked by a trusted re-checker.\n\n  Mathematical text→\n  TPTP file→\n  E / Vampire→\n  Proof object→\n  Trusted checker\n\nAn AI writes the formalisation and repairs it using the provers' error messages.\nI am helping to build an interactive proof system in which an AI writes formalisations and repairs them in an error-correction loop. Two trust questions guide the work:\n\nHow can a human check that axioms and definitions are right, for example through automatic paraphrases of formulas or pictures of proof graphs?\nAre the generated proofs correct, and could HOL Light or Lean re-check them?"
+    "text": "Download the PDF (19 pages)"
+  },
+  {
+    "objectID": "notes/arnold-2002-3.html#abstract",
+    "href": "notes/arnold-2002-3.html#abstract",
+    "title": "The space of smooth D-hyperbolic functions",
+    "section": "Abstract",
+    "text": "Abstract\nArnold’s Problem 2002-3 concerns smooth functions r^D F(\\theta) on the punctured plane whose Hessian is indefinite everywhere, and asks whether the rotation index of the two null lines of the Hessian determines the connected component. Arnold showed that the index is constant on components and takes infinitely many values, so there are infinitely many components.\nThe article proves the converse for smooth profiles: for every fixed real D &gt; 1, two such functions lie in the same component if and only if their indices agree. There is exactly one component for each zero count 2k, k \\ge 2, with index 1 - k/2. The proof inverts the phase of F' + iDF, which turns the hyperbolicity condition into an open convex set of data.\nAll other real degrees are classified as well. For D &lt; 0 the index takes the values 1 and 1 + k/2, k \\ge 1, and determines the component, except that the positive and negative zero-free profiles share index 1; the same holds for 0 &lt; D &lt; 1, where only zero-free profiles exist. Every sign-changing component retracts onto a circle of rotations, and every zero-free component is contractible."
+  },
+  {
+    "objectID": "notes/arnold-2002-3.html#main-results",
+    "href": "notes/arnold-2002-3.html#main-results",
+    "title": "The space of smooth D-hyperbolic functions",
+    "section": "Main results",
+    "text": "Main results\n\n\n\nDegree\nComponents\nCross index\nHomotopy type\n\n\n\n\nD &gt; 1\none for each k \\ge 2 (2k zeros)\n1 - k/2\ncircle\n\n\nD = 0 or D = 1\nempty\n\n\n\n\n0 &lt; D &lt; 1\npositive and negative (no zeros)\n1\npoint\n\n\nD &lt; 0, no zeros\npositive and negative\n1\npoint\n\n\nD &lt; 0, 2k zeros\none for each k \\ge 1\n1 + k/2\ncircle\n\n\n\nThe article also shows that prescribed zeros with alternating signs are realizable for D &gt; 1 exactly when every gap between consecutive zeros is shorter than \\pi, and always for D &lt; 0.\nAI use: ChatGPT helped develop the arguments and prepare the manuscript, and Claude checked the proofs independently, symbolically and numerically."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Ali Berhan Palabıyık",
+    "section": "",
+    "text": "BSc student in Mathematics · University of Bonn\nI am a fifth-semester mathematics student at the University of Bonn. My main interests are model theory and mathematical logic. Recently I have also been working on automated theorem proving and formalisation.\nAt Bonn I have taken the logic sequence from Introduction to Mathematical Logic through Mathematical Logic. I have given seminar talks on continuous logic and on homotopy theory. I am currently working on a practical project on AI-assisted formalisation in first-order logic with Prof. Peter Koepke. I plan to continue towards a master’s degree and a PhD in logic.\n\nCV Research Email GitHub"
+  },
+  {
+    "objectID": "index.html#current-work",
+    "href": "index.html#current-work",
+    "title": "Ali Berhan Palabıyık",
+    "section": "Current work",
+    "text": "Current work\nThis semester (winter 2026/27) I am taking Measure Theory and Probability Theory, along with two seminars: one on homotopy theory and one on the representation theory of quivers. I am also working on the Practical Project in Mathematical Logic on autoformalisation into first-order logic."
+  },
+  {
+    "objectID": "index.html#selected-work",
+    "href": "index.html#selected-work",
+    "title": "Ali Berhan Palabıyık",
+    "section": "Selected work",
+    "text": "Selected work\n\n  ProjectAutoformalisation in first-order logicWith Prof. Peter Koepke · ongoing\n  TalkQuantifier elimination and Hilbert spacesContinuous logic seminar · 2025/26\n  TalkFinitely dominated spacesHomotopy theory seminar · Dec 2026"
+  },
+  {
+    "objectID": "blog.html",
+    "href": "blog.html",
+    "title": "Blog",
+    "section": "",
+    "text": "Nothing here yet. The first post is on its way.\n\n\n\n\n\nNo matching items\n\n\n\n\nker f\n\n\nker g\n\n\nker h\n\nA\n\n\nB\n\n\nC\n\nA′\n\n\nB′\n\n\nC′\n\ncoker f\n\ncoker g\n\ncoker h\n0\n\n0\n\nf\ng\nh\n\n\nThe snake lemma. A map between two exact rows gives an exact sequence running from the kernels to the cokernels, joined by the snake."
+  },
+  {
+    "objectID": "notes.html",
+    "href": "notes.html",
+    "title": "Notes",
+    "section": "",
+    "text": "Short articles, lecture notes, homework solutions and things I wrote for fun.\n\nNothing here yet. The first notes are on their way.\n\n\n\n\n\n\n\nDate\n\n\n\nTitle\n\n\n\nCategories\n\n\n\n\n\n\n\n\nDec 12, 2026\n\n\nThe space of smooth D-hyperbolic functions\n\n\narticle\n\n\n\n\n\n\nNo matching items\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\np\n\n\n\n\nab\n\nThe universal cover of a figure eight is an infinite tree with four edges at every vertex: the Cayley graph of the free group on two generators. Horizontal edges wrap around the loop a, vertical edges around the loop b.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n0\n\n1\n\n2\n\n3\n\n4\n\n5\n\n6\nF\nF\nL(7, 1)\nupper face over 0–1 ↦ lower face over 1–2\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n0\n\n1\n\n2\n\n3\n\n4\n\n5\n\n6\nF\nF\nL(7, 2)\nupper face over 0–1 ↦ lower face over 2–3\n≃\n\nA fundamental domain for the lens spaces L(7, 1) and L(7, 2): a solid lens whose rim is cut into seven arcs. Reflect the upper cap in the plane of the rim, turn it by one seventh (left) or two sevenths (right) of a full turn, and glue it to the lower cap. The shaded faces marked F are one pair that gets glued. The two spaces are homotopy equivalent, but no homotopy equivalence between them is simple, so they are not homeomorphic. Whitehead torsion is what tells them apart."
   }
 ]
