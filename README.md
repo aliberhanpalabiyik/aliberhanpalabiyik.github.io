@@ -8,15 +8,14 @@ All pages are plain text files. Edit them directly on github.com (open the file,
 
 | To change | Edit this file |
 |---|---|
-| Home page text, photo, selected work list | `index.qmd` |
+| Home page text, photo, selected work cards | `index.qmd` |
 | Research interests and talk list | `research.qmd` |
 | Projects | `projects.qmd` |
 | Talk abstracts | `talks.qmd` |
 | CV | `cv.qmd` |
 | Blog intro text | `blog.qmd` |
 | Notes intro text | `notes.qmd` |
-| Name, subtitle and menu at the top of every page | `_includes/header.html` |
-| Site title, footer text | `_quarto.yml` |
+| Menu, links, site title | `_quarto.yml` |
 | Colours and fonts | `styles/light.scss`, `styles/dark.scss` |
 | The Hopf fibration animation | `scripts/hopf.js` |
 | The map of first-order theories (regions, texts, examples) | `scripts/theory-map.js` |
