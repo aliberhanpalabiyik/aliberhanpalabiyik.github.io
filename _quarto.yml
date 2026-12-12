@@ -10,36 +10,10 @@ website:
   description: "Mathematics student at the University of Bonn. Model theory and mathematical logic."
   site-url: "https://aliberhanpalabiyik.github.io"
   favicon: images/favicon.svg
-  navbar:
-    left:
-      - href: index.qmd
-        text: Home
-      - href: research.qmd
-        text: Research
-      - href: projects.qmd
-        text: Projects
-      - href: talks.qmd
-        text: Talks
-      - href: blog.qmd
-        text: Blog
-      - href: notes.qmd
-        text: Notes
-      - href: cv.qmd
-        text: CV
-    right:
-      - icon: github
-        href: https://github.com/aliberhanpalabiyik
-        aria-label: GitHub
-      - icon: twitter-x
-        href: https://x.com/aliberhann
-        aria-label: X
-      - icon: envelope
-        href: mailto:s57apala@uni-bonn.de
-        aria-label: Email
   page-footer:
-    left: "© 2026 Ali Berhan Palabıyık"
+    left: "© 2026 Ali Berhan Palabıyık. <span class=\"lastmod\"></span>"
     center: "<span class=\"qed\">∎</span>"
-    right: "Built with [Quarto](https://quarto.org)<span class=\"lastmod\"></span>"
+    right: "<a class=\"scheme-link\" href=\"#\" hidden>Dark mode</a> Built with [Quarto](https://quarto.org)"
 
 format:
   html:
@@ -50,9 +24,5 @@ format:
     toc: false
     smooth-scroll: true
     html-math-method: katex
-    reference-location: margin
-    grid:
-      body-width: 640px
-      margin-width: 260px
-      gutter-width: 2.2rem
-    include-after-body: _includes/last-changed.html
+    include-before-body: _includes/header.html
+    include-after-body: _includes/footer.html

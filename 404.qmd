@@ -2,10 +2,10 @@
 title: "Page not found"
 ---
 
-::: {.fourohfour .chalkboard}
+::: {.fourohfour}
 [⊭]{.big}
 
 This page is not satisfied in any model of this website.
 
-[Back to the home page](index.qmd){.hand}
+[Back to the home page](index.qmd)
 :::

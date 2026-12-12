@@ -1,16 +1,12 @@
 /*-- scss:defaults --*/
-@import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Kalam:wght@400&display=swap');
-$font-family-sans-serif: "Newsreader", Georgia, serif;
-$font-family-base: "Newsreader", Georgia, serif;
-$headings-font-family: "Newsreader", Georgia, serif;
-$headings-font-weight: 400;
-$body-bg: #1a1917;
-$body-color: #e8e4da;
-$primary: #e39a72;
-$link-color: #e39a72;
-$navbar-bg: #1a1917;
-$navbar-fg: #e8e4da;
-$navbar-hl: #e39a72;
-$footer-bg: #1a1917;
-$border-color: #34312c;
-$font-size-root: 19px;
+@import url('https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap');
+$font-family-sans-serif: "STIX Two Text", "Times New Roman", Times, serif;
+$headings-font-family: "STIX Two Text", "Times New Roman", Times, serif;
+$headings-font-weight: 700;
+$body-bg: #17181b;
+$body-color: #e6e3dc;
+$primary: #e59a8f;
+$link-color: #93b4ff;
+$footer-bg: #17181b;
+$border-color: #4a4a4a;
+$font-size-root: 18px;

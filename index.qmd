@@ -4,45 +4,42 @@ page-layout: article
 title-block-banner: false
 ---
 
-::: {.intro}
-# Ali Berhan Palabıyık {.unnumbered .unlisted}
+![](images/ali.jpg){.portrait fig-alt="Ali Berhan Palabıyık in front of a blackboard"}
 
-[BSc student in Mathematics, University of Bonn]{.status}
+I am a fifth-semester mathematics student at the University of Bonn. My main interests are **model theory** and **mathematical logic**. Recently I have also been working on automated theorem proving and formalisation.
+
+At Bonn I have taken the logic sequence from Introduction to Mathematical Logic through Mathematical Logic. I have given seminar talks on continuous logic and on homotopy theory. I am currently working on a practical project on AI-assisted formalisation in first-order logic with Prof. Peter Koepke. I plan to continue towards a master's degree and a PhD in logic.
+
+::: {.contact}
+[Email:]{.k} [[s57apala@uni-bonn.de](mailto:s57apala@uni-bonn.de)]{}
+
+[Elsewhere:]{.k} [[GitHub](https://github.com/aliberhanpalabiyik), [X](https://x.com/aliberhann)]{}
+
+[See also:]{.k} [[CV](cv.qmd), [Research](research.qmd)]{}
 :::
 
-::: {.column-margin .portrait-note}
-![At the blackboard.](images/ali.jpg){.portrait fig-alt="Ali Berhan Palabıyık in front of a blackboard"}
-:::
-
-I am a fifth-semester mathematics student at the University of Bonn. My main interests are model theory and mathematical logic.^[Mostly model theory where it meets algebra and geometry, and continuous logic for metric structures. More on the [research](research.qmd) page.] Recently I have also been working on automated theorem proving and formalisation.
-
-At Bonn I have taken the logic sequence from Introduction to Mathematical Logic through Mathematical Logic. I have given seminar talks on continuous logic and on homotopy theory. I am currently working on a practical project on AI-assisted formalisation in first-order logic with Prof. Peter Koepke.^[Mathematical texts are formalised in TPTP, proved with E and Vampire, and the proofs are re-checked by a trusted checker. See [projects](projects.qmd).] I plan to continue towards a master’s degree and a PhD in logic.
-
-You can write to me at [s57apala@uni-bonn.de](mailto:s57apala@uni-bonn.de), find my code on [GitHub](https://github.com/aliberhanpalabiyik), or read my [CV](cv.qmd).
-
-## This winter [2026/27]{.hand}
+## Current work
 
 This semester (winter 2026/27) I am taking Measure Theory and Probability Theory, along with two seminars: one on homotopy theory and one on the representation theory of quivers. I am also working on the Practical Project in Mathematical Logic on autoformalisation into first-order logic.
 
 ## Selected work
 
 ::: {.worklist}
-[2026]{.when} [[A complete first-order theory with isomorphism of Borel degree $E_0$](notes/isomorphism-e0.qmd), preprint]{.what}
+[ongoing]{.when} [[Autoformalisation in first-order logic](projects.qmd), project with Prof. Peter Koepke]{}
 
-[ongoing]{.when} [[Autoformalisation in first-order logic](projects.qmd), with Prof. Peter Koepke]{.what}
+[2025/26]{.when} [[Quantifier elimination and Hilbert spaces](talks.qmd#quantifier-elimination-and-hilbert-spaces), talk in the continuous logic seminar]{}
 
-[Dec 2026]{.when} [[Finitely dominated spaces](talks.qmd#finitely-dominated-spaces), homotopy theory seminar]{.what}
-
-[2025/26]{.when} [[Quantifier elimination and Hilbert spaces](talks.qmd#quantifier-elimination-and-hilbert-spaces), continuous logic seminar]{.what}
+[Dec 2026]{.when} [[Finitely dominated spaces](talks.qmd#finitely-dominated-spaces), talk in the homotopy theory seminar]{}
 :::
 
+## For fun: the Hopf fibration
+
 ```{=html}
-<div class="chalkboard hopf-band column-body-outset-right">
+<div class="hopf-band">
   <canvas id="hopf" role="img" aria-label="A rotating picture of the Hopf fibration: linked coloured circles forming nested tori."></canvas>
   <div>
-    <h3><span class="hand">for fun:</span> the Hopf fibration</h3>
     <p>Over every point of the 2-sphere sits a circle in the 3-sphere, and any two of these circles are linked. The picture shows the circles over three lines of latitude, projected stereographically into ordinary space, where they sweep out nested tori.</p>
-    <p class="hand drag">drag to rotate ↻</p>
+    <p class="meta">Drag to rotate.</p>
   </div>
 </div>
 <script src="scripts/hopf.js" defer></script>
