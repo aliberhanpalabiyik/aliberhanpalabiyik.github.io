@@ -4,36 +4,19 @@ page-layout: article
 title-block-banner: false
 ---
 
-::: {.hero}
-::: {}
-# Ali Berhan Palabıyık {.unnumbered .unlisted}
-
-[BSc student in Mathematics · University of Bonn]{.status}
+![](images/ali.jpg){.portrait fig-alt="Ali Berhan Palabıyık in front of a blackboard"}
 
 I am a fifth-semester mathematics student at the University of Bonn. My main interests are **model theory** and **mathematical logic**. Recently I have also been working on automated theorem proving and formalisation.
 
 At Bonn I have taken the logic sequence from Introduction to Mathematical Logic through Mathematical Logic. I have given seminar talks on continuous logic and on homotopy theory. I am currently working on a practical project on AI-assisted formalisation in first-order logic with Prof. Peter Koepke. I plan to continue towards a master's degree and a PhD in logic.
 
-::: {.quick-links}
-[CV](cv.qmd) [Research](research.qmd) [Email](mailto:s57apala@uni-bonn.de) [GitHub](https://github.com/aliberhanpalabiyik)
-:::
-:::
+::: {.contact}
+[Email:]{.k} [[s57apala@uni-bonn.de](mailto:s57apala@uni-bonn.de)]{}
 
-![](images/ali.jpg){.portrait fig-alt="Ali Berhan Palabıyık in front of a blackboard"}
-:::
+[Elsewhere:]{.k} [[GitHub](https://github.com/aliberhanpalabiyik), [X](https://x.com/aliberhann)]{}
 
-```{=html}
-<div class="hopf-band">
-  <canvas id="hopf" role="img" aria-label="A rotating picture of the Hopf fibration: linked coloured circles forming nested tori."></canvas>
-  <div>
-    <span class="kicker">For fun</span>
-    <h3>The Hopf fibration</h3>
-    <p>Over every point of the 2-sphere sits a circle in the 3-sphere, and any two of these circles are linked. The picture shows the circles over three lines of latitude, projected stereographically into ordinary space, where they sweep out nested tori.</p>
-    <p class="meta">Drag to rotate.</p>
-  </div>
-</div>
-<script src="scripts/hopf.js" defer></script>
-```
+[See also:]{.k} [[CV](cv.qmd), [Research](research.qmd)]{}
+:::
 
 ## Current work
 
@@ -41,10 +24,23 @@ This semester (winter 2026/27) I am taking Measure Theory and Probability Theory
 
 ## Selected work
 
+::: {.worklist}
+[ongoing]{.when} [[Autoformalisation in first-order logic](projects.qmd), project with Prof. Peter Koepke]{}
+
+[2025/26]{.when} [[Quantifier elimination and Hilbert spaces](talks.qmd#quantifier-elimination-and-hilbert-spaces), talk in the continuous logic seminar]{}
+
+[Dec 2026]{.when} [[Finitely dominated spaces](talks.qmd#finitely-dominated-spaces), talk in the homotopy theory seminar]{}
+:::
+
+## For fun: the Hopf fibration
+
 ```{=html}
-<div class="cards">
-  <a class="card-item" href="projects.html"><span class="kicker">Project</span><span class="ctitle">Autoformalisation in first-order logic</span><span class="meta">With Prof. Peter Koepke · ongoing</span></a>
-  <a class="card-item" href="talks.html#quantifier-elimination-and-hilbert-spaces"><span class="kicker">Talk</span><span class="ctitle">Quantifier elimination and Hilbert spaces</span><span class="meta">Continuous logic seminar · 2025/26</span></a>
-  <a class="card-item" href="talks.html#finitely-dominated-spaces"><span class="kicker">Talk</span><span class="ctitle">Finitely dominated spaces</span><span class="meta">Homotopy theory seminar · Dec 2026</span></a>
+<div class="hopf-band">
+  <canvas id="hopf" role="img" aria-label="A rotating picture of the Hopf fibration: linked coloured circles forming nested tori."></canvas>
+  <div>
+    <p>Over every point of the 2-sphere sits a circle in the 3-sphere, and any two of these circles are linked. The picture shows the circles over three lines of latitude, projected stereographically into ordinary space, where they sweep out nested tori.</p>
+    <p class="meta">Drag to rotate.</p>
+  </div>
 </div>
+<script src="scripts/hopf.js" defer></script>
 ```
