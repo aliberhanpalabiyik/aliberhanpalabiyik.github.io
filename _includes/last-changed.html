@@ -1,0 +1,8 @@
+<script>
+  // Puts the date this page was last published into the footer.
+  document.addEventListener('DOMContentLoaded', function () {
+    var el = document.querySelector('.lastmod'), d = new Date(document.lastModified);
+    if (!el || isNaN(d)) return;
+    el.textContent = ' · last changed ' + d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+  });
+</script>
