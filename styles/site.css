@@ -53,8 +53,7 @@ body:not(:has(.quarto-listing .list > *)) .quarto-listing-category { display: no
 
 /* Map of first-order theories */
 #theory-map { margin: 1.2rem 0 .4rem; }
-.tm-scroll { overflow-x: auto; }
-#theory-map svg { display: block; width: 100%; min-width: 620px; height: auto; font-family: "Inter", system-ui, sans-serif; }
+#theory-map svg { display: block; width: 100%; height: auto; font-family: "Inter", system-ui, sans-serif; }
 .tm-universe { fill: transparent; stroke: var(--bs-border-color); stroke-dasharray: 4 6; }
 .tm-tile, .tm-box { fill: var(--bs-primary); stroke: var(--bs-primary); stroke-opacity: 0; stroke-width: 2; cursor: pointer; transition: fill-opacity .15s, stroke-opacity .15s; }
 .tm-tile:focus, .tm-box:focus { outline: none; }

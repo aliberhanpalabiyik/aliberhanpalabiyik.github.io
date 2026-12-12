@@ -57,7 +57,7 @@
   for (const k in CLASSES) svg += '<text class="tm-label" x="' + CLASSES[k][2][0] + '" y="' + CLASSES[k][2][1] + '">' + CLASSES[k][0] + '</text>';
   for (const e of EXAMPLES) svg += '<text class="tm-ex" x="' + e[0] + '" y="' + e[1] + '">' + e[2] + '</text>';
   svg += '</svg>';
-  host.innerHTML = '<div class="tm-scroll">' + svg + '</div><div class="tm-info" aria-live="polite"><strong></strong><span></span></div>';
+  host.innerHTML = svg + '<div class="tm-info" aria-live="polite"><strong></strong><span></span></div>';
 
   const title = host.querySelector('.tm-info strong'), text = host.querySelector('.tm-info span');
   let pinned = null;
