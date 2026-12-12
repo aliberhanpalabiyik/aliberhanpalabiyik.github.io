@@ -7,7 +7,7 @@ date: 2026-12-12
 categories: [preprint]
 ---
 
-[Download the PDF](../files/Isomorphism-E0.pdf) (13 pages)
+[Download the PDF](../files/Isomorphism-E0.pdf?v=2) (13 pages)
 
 ## Abstract
 
