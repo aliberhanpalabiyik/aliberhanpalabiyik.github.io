@@ -39,7 +39,7 @@
 
   function draw() {
     if (!W) return;
-    const dark = document.body.classList.contains('quarto-dark') || !!canvas.closest('.chalkboard');   // light chalk on the board
+    const dark = document.body.classList.contains('quarto-dark');
     const cy = Math.cos(yaw), sy = Math.sin(yaw), cp = Math.cos(pitch), sp = Math.sin(pitch);
     const R = 2.3, D = 11, scale = Math.min(W, H) / 2 / R * 0.98;
     const pieces = [];
@@ -61,7 +61,7 @@
     ctx.lineCap = 'round'; ctx.lineJoin = 'round';
     for (const pc of pieces) {
       const depth = Math.max(0, Math.min(1, (pc.z + 3) / 6));   // 0 = far, 1 = near
-      ctx.strokeStyle = 'hsla(' + pc.hue + ',' + (dark ? '55%,78%' : '58%,40%') + ',' + (0.3 + 0.7 * depth) + ')';
+      ctx.strokeStyle = 'hsla(' + pc.hue + ',' + (dark ? '70%,70%' : '58%,40%') + ',' + (0.3 + 0.7 * depth) + ')';
       ctx.lineWidth = 0.8 + 1.3 * depth;
       ctx.beginPath();
       ctx.moveTo(pc.P[pc.j][0], pc.P[pc.j][1]);
