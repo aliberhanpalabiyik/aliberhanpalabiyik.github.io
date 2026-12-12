@@ -49,9 +49,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-3db0d85202dc20f6f7bedf2fddbcccd3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-41cfdcc704b803dd3bd8f347d81a5763.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-3db0d85202dc20f6f7bedf2fddbcccd3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-e9e4e3e4de72e6d14efafa595e133160.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-482e48b90595f44130c0f85e07d664ce.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-e9e4e3e4de72e6d14efafa595e133160.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -81,11 +81,54 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 
+  <script>window.backupDefine = window.define; window.define = undefined;</script><script src="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.js"></script>
+  <script>document.addEventListener("DOMContentLoaded", function () {
+ var mathElements = document.getElementsByClassName("math");
+ var macros = [];
+ for (var i = 0; i < mathElements.length; i++) {
+  var texText = mathElements[i].firstChild;
+  if (mathElements[i].tagName == "SPAN") {
+   katex.render(texText.data, mathElements[i], {
+    displayMode: mathElements[i].classList.contains('display'),
+    throwOnError: false,
+    macros: macros,
+    fleqn: false
+   });
+}}});
+  </script>
+  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.css">
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="styles/site.css">
 </head>
 
-<body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -329,52 +372,65 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+    </div>
 <!-- main -->
-<main class="content" id="quarto-document-content" tabindex="-1"><header id="title-block-header" class="quarto-title-block"><h1 class="unnumbered unlisted title display-7">Ali Berhan Palabıyık</h1></header>
+<main class="content page-columns page-full" id="quarto-document-content" tabindex="-1"><header id="title-block-header" class="quarto-title-block"></header>
 
 
 
 
 
-<div class="hero">
-<section id="ali-berhan-palabıyık" class="level1 unnumbered unlisted">
-
-<p><span class="status">BSc student in Mathematics · University of Bonn</span></p>
-<p>I am a fifth-semester mathematics student at the University of Bonn. My main interests are <strong>model theory</strong> and <strong>mathematical logic</strong>. Recently I have also been working on automated theorem proving and formalisation.</p>
-<p>At Bonn I have taken the logic sequence from Introduction to Mathematical Logic through Mathematical Logic. I have given seminar talks on continuous logic and on homotopy theory. I am currently working on a practical project on AI-assisted formalisation in first-order logic with Prof.&nbsp;Peter Koepke. I plan to continue towards a master’s degree and a PhD in logic.</p>
-<div class="quick-links">
-<p><a href="./cv.html">CV</a> <a href="./research.html">Research</a> <a href="mailto:s57apala@uni-bonn.de">Email</a> <a href="https://github.com/aliberhanpalabiyik">GitHub</a></p>
-</div>
+<section id="ali-berhan-palabıyık" class="level1 unnumbered unlisted intro">
+<h1 class="unnumbered unlisted">Ali Berhan Palabıyık</h1>
+<p><span class="status">BSc student in Mathematics, University of Bonn</span></p>
 </section>
-<p><img src="images/ali.jpg" class="portrait img-fluid" alt="Ali Berhan Palabıyık in front of a blackboard"></p>
+
+<div class="no-row-height column-margin column-container"><div class="portrait-note">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/ali.jpg" class="portrait img-fluid figure-img" alt="Ali Berhan Palabıyık in front of a blackboard"></p>
+<figcaption>At the blackboard.</figcaption>
+</figure>
 </div>
-<div class="hopf-band">
+</div><div id="fn1"><p><sup>1</sup>&nbsp;Mostly model theory where it meets algebra and geometry, and continuous logic for metric structures. More on the <a href="./research.html">research</a> page.</p></div></div><p>I am a fifth-semester mathematics student at the University of Bonn. My main interests are model theory and mathematical logic.<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> Recently I have also been working on automated theorem proving and formalisation.</p>
+<p>At Bonn I have taken the logic sequence from Introduction to Mathematical Logic through Mathematical Logic. I have given seminar talks on continuous logic and on homotopy theory. I am currently working on a practical project on AI-assisted formalisation in first-order logic with Prof.&nbsp;Peter Koepke.<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a> I plan to continue towards a master’s degree and a PhD in logic.</p>
+<div class="no-row-height column-margin column-container"><div id="fn2"><p><sup>2</sup>&nbsp;Mathematical texts are formalised in TPTP, proved with E and Vampire, and the proofs are re-checked by a trusted checker. See <a href="./projects.html">projects</a>.</p></div></div><p>You can write to me at <a href="mailto:s57apala@uni-bonn.de">s57apala@uni-bonn.de</a>, find my code on <a href="https://github.com/aliberhanpalabiyik">GitHub</a>, or read my <a href="./cv.html">CV</a>.</p>
+<section id="this-winter-202627" class="level2">
+<h2 class="anchored" data-anchor-id="this-winter-202627">This winter <span class="hand">2026/27</span></h2>
+<p>This semester (winter 2026/27) I am taking Measure Theory and Probability Theory, along with two seminars: one on homotopy theory and one on the representation theory of quivers. I am also working on the Practical Project in Mathematical Logic on autoformalisation into first-order logic.</p>
+</section>
+<section id="selected-work" class="level2 page-columns page-full">
+<h2 class="anchored" data-anchor-id="selected-work">Selected work</h2>
+<div class="worklist">
+<p><span class="when">2026</span> <span class="what"><a href="./notes/isomorphism-e0.html">A complete first-order theory with isomorphism of Borel degree <span class="math inline">E_0</span></a>, preprint</span></p>
+<p><span class="when">ongoing</span> <span class="what"><a href="./projects.html">Autoformalisation in first-order logic</a>, with Prof.&nbsp;Peter Koepke</span></p>
+<p><span class="when">Dec 2026</span> <span class="what"><a href="./talks.html#finitely-dominated-spaces">Finitely dominated spaces</a>, homotopy theory seminar</span></p>
+<p><span class="when">2025/26</span> <span class="what"><a href="./talks.html#quantifier-elimination-and-hilbert-spaces">Quantifier elimination and Hilbert spaces</a>, continuous logic seminar</span></p>
+</div>
+<div class="chalkboard hopf-band column-body-outset-right">
   <canvas id="hopf" role="img" aria-label="A rotating picture of the Hopf fibration: linked coloured circles forming nested tori."></canvas>
   <div>
-    <span class="kicker">For fun</span>
-    <h3 class="anchored">The Hopf fibration</h3>
+    <h3 class="anchored"><span class="hand">for fun:</span> the Hopf fibration</h3>
     <p>Over every point of the 2-sphere sits a circle in the 3-sphere, and any two of these circles are linked. The picture shows the circles over three lines of latitude, projected stereographically into ordinary space, where they sweep out nested tori.</p>
-    <p class="meta">Drag to rotate.</p>
+    <p class="hand drag">drag to rotate ↻</p>
   </div>
 </div>
 <script src="scripts/hopf.js" defer=""></script>
-<section id="current-work" class="level2">
-<h2 class="anchored" data-anchor-id="current-work">Current work</h2>
-<p>This semester (winter 2026/27) I am taking Measure Theory and Probability Theory, along with two seminars: one on homotopy theory and one on the representation theory of quivers. I am also working on the Practical Project in Mathematical Logic on autoformalisation into first-order logic.</p>
-</section>
-<section id="selected-work" class="level2">
-<h2 class="anchored" data-anchor-id="selected-work">Selected work</h2>
-<div class="cards">
-  <a class="card-item" href="projects.html"><span class="kicker">Project</span><span class="ctitle">Autoformalisation in first-order logic</span><span class="meta">With Prof. Peter Koepke · ongoing</span></a>
-  <a class="card-item" href="talks.html#quantifier-elimination-and-hilbert-spaces"><span class="kicker">Talk</span><span class="ctitle">Quantifier elimination and Hilbert spaces</span><span class="meta">Continuous logic seminar · 2025/26</span></a>
-  <a class="card-item" href="talks.html#finitely-dominated-spaces"><span class="kicker">Talk</span><span class="ctitle">Finitely dominated spaces</span><span class="meta">Homotopy theory seminar · Dec 2026</span></a>
-</div>
 
 
 </section>
+
 
 </main> <!-- /main -->
+<script>
+  // Puts the date this page was last published into the footer.
+  document.addEventListener('DOMContentLoaded', function () {
+    var el = document.querySelector('.lastmod'), d = new Date(document.lastModified);
+    if (!el || isNaN(d)) return;
+    el.textContent = ' · last changed ' + d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+  });
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right
@@ -909,7 +965,7 @@ ul.task-list li input[type="checkbox"] {
 <p><span class="qed">∎</span></p>
 </div>
     <div class="nav-footer-right">
-<p>Built with <a href="https://quarto.org">Quarto</a></p>
+<p>Built with <a href="https://quarto.org">Quarto</a><span class="lastmod"></span></p>
 </div>
   </div>
 </footer>

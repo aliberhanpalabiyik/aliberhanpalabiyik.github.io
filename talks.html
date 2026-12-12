@@ -49,9 +49,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-3db0d85202dc20f6f7bedf2fddbcccd3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-41cfdcc704b803dd3bd8f347d81a5763.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-3db0d85202dc20f6f7bedf2fddbcccd3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-e9e4e3e4de72e6d14efafa595e133160.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-482e48b90595f44130c0f85e07d664ce.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-e9e4e3e4de72e6d14efafa595e133160.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -495,33 +495,19 @@ window.Quarto = {
 <h3 class="anchored" data-anchor-id="the-wave-equation-and-fourier-series">The wave equation and Fourier series</h3>
 <p><span class="meta">Seminar on Fourier series · University of Bonn · summer 2025</span></p>
 <p>The opening talk of the seminar. It derives the wave equation and solves it in two ways, with travelling waves and as a superposition of standing waves. This leads to the question of when a function can be written as <span class="math inline">f(x) = \sum_{m=1}^{\infty} A_m \sin(mx)</span>. The talk ends by showing that both approaches agree for a plucked string.</p>
-<figure class="fourier-fig figure">
-  <canvas id="fourier-flag" role="img" aria-label="The crescent and star of the Turkish flag, each being drawn by a chain of rotating circles."></canvas>
-  <div class="controls">
-    <label for="fourier-n">Circles per shape</label>
-    <input type="range" id="fourier-n" min="1" max="100" value="10">
-    <output id="fourier-n-out" for="fourier-n">10</output>
-  </div>
-  <label class="check"><input type="checkbox" id="fourier-circles"> Show the rotating circles</label>
-  <figcaption>The crescent and star of the Turkish flag, each traced by a sum of rotating circles, which is a Fourier series. Move the slider to add or remove circles.</figcaption>
-</figure>
-<p>Each shape is a closed curve <span class="math inline">z(t)</span>, <span class="math inline">0 \le t \le 1</span>, in the complex plane, and the drawing shows its partial sum</p>
-<p><span class="math display">
-z_N(t) = c_0 + \sum_{k=1}^{N} c_{n_k}\, e^{2\pi i\, n_k t},
-\qquad
-c_n = \int_0^1 z(t)\, e^{-2\pi i\, n t}\, dt ,
-</span></p>
-<p>where <span class="math inline">n_1, n_2, \dots</span> are the nonzero frequencies ordered by decreasing <span class="math inline">|c_n|</span>.</p>
-<details class="fourier-details">
-  <summary>The largest coefficients</summary>
-  <div id="fourier-coeffs" class="fourier-coeffs"></div>
-</details>
-<script src="scripts/fourier-flag.js" defer=""></script>
 </section>
 
 
 
 </main> <!-- /main -->
+<script>
+  // Puts the date this page was last published into the footer.
+  document.addEventListener('DOMContentLoaded', function () {
+    var el = document.querySelector('.lastmod'), d = new Date(document.lastModified);
+    if (!el || isNaN(d)) return;
+    el.textContent = ' · last changed ' + d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+  });
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right
@@ -1056,7 +1042,7 @@ c_n = \int_0^1 z(t)\, e^{-2\pi i\, n t}\, dt ,
 <p><span class="qed">∎</span></p>
 </div>
     <div class="nav-footer-right">
-<p>Built with <a href="https://quarto.org">Quarto</a></p>
+<p>Built with <a href="https://quarto.org">Quarto</a><span class="lastmod"></span></p>
 </div>
   </div>
 </footer>
