@@ -1,0 +1,21 @@
+---
+title: "A complete first-order theory with isomorphism of Borel degree E0"
+subtitle: "Preprint. Countable models, Borel reducibility and eventual equality"
+description: "A complete theory in a countable language whose isomorphism relation on countable models is Borel bireducible with eventual equality E0."
+date: 2026-12-12
+categories: [preprint]
+---
+
+[Download the PDF](../files/Isomorphism-E0.pdf) (16 pages)
+
+## Abstract
+
+We construct a small complete first-order theory in a countable one-sorted language whose isomorphism relation on countable models is Borel bireducible with eventual equality on Cantor space. The reduction from eventual equality is continuous. The construction uses two families of binary splittings indexed by a common dense order. When a distinguished sequence of levels is cofinal, a choice of base point determines a binary sequence up to finite changes. When the levels have an upper bound, a back-and-forth argument classifies the models by smooth data alone. A separate analysis of finite reducts proves completeness of the axioms and counts the finite types over the empty set.
+
+## Scope
+
+Hjorth and Kechris asked whether the isomorphism relation of a first-order theory can be essentially countable without being smooth. Marker records the question in *The Borel complexity of isomorphism for theories with many types* (2007), and Kechris lists it as Problem 4.27 in *The Theory of Countable Borel Equivalence Relations*. Since $E_0$ is countable and not smooth, the theory constructed here is such an example.
+
+The broader problem of which Borel equivalence relations occur as isomorphism relations of first-order theories remains open, and the construction says nothing about $E_\infty$. The theory is unstable, so the question of an $\omega$-stable example is also left open.
+
+[This is a draft. Independent mathematical review is pending. AI use: OpenAI Codex contributed to the construction, proof development and drafting of the manuscript.]{.meta}
