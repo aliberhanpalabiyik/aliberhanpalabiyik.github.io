@@ -34,7 +34,7 @@ Classification theory sorts first-order theories by the combinatorial patterns t
 
 ## Writing
 
-- [A complete first-order theory with isomorphism of Borel degree $E_0$](notes/isomorphism-e0.qmd) (preprint, 2026). A complete theory in a countable language whose isomorphism relation on countable models is Borel bireducible with eventual equality $E_0$. This gives an essentially countable, non-smooth example for a question of Hjorth and Kechris. [PDF](files/Isomorphism-E0.pdf?v=2) (13 pages)
+- [A complete first-order theory with isomorphism of Borel degree $E_0$](notes/isomorphism-e0.qmd) (preprint, 2026). A complete theory in a countable language whose isomorphism relation on countable models is Borel bireducible with eventual equality $E_0$. This gives an essentially countable, non-smooth example for a question of Hjorth and Kechris. [PDF](files/Isomorphism-E0.pdf?v=2) (14 pages)
 - [The space of smooth $D$-hyperbolic functions](notes/arnold-2002-3.qmd) (2026). A solution of Arnold's Problem 2002-3 on the components of the space of homogeneous functions with indefinite Hessian. [PDF](files/Arnold-2002-3.pdf)
 
 ## Current project

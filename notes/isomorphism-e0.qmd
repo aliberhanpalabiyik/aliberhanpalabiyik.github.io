@@ -7,7 +7,7 @@ date: 2026-12-12
 categories: [preprint]
 ---
 
-[Download the PDF](../files/Isomorphism-E0.pdf?v=2) (13 pages)
+[Download the PDF](../files/Isomorphism-E0.pdf?v=2) (14 pages)
 
 ## Abstract
 
@@ -15,7 +15,7 @@ Hjorth and Kechris asked the following question. Let $T$ be a first-order theory
 
 ## Scope
 
-Hjorth and Kechris asked whether the isomorphism relation of a first-order theory can be essentially countable without being smooth. Marker records the question in *The Borel complexity of isomorphism for theories with many types* (2007), and Kechris lists it as Problem 4.27 in *The Theory of Countable Borel Equivalence Relations*. Since $E_0$ is countable and not smooth, the theory constructed here is such an example.
+Hjorth and Kechris asked whether the isomorphism relation of a first-order theory can be essentially countable without being smooth. Marker records the question in *The Borel complexity of isomorphism for theories with many types* (2007), and Kechris lists it as Problem 4.27 in *The Theory of Countable Borel Equivalence Relations*. Since $E_0$ is countable and not smooth, the theory constructed here is such an example. As a corollary, its isomorphism relation lies strictly between equality on the reals and equality of countable sets of reals, which answers Problem 11.1 (contributed by Gao) of a recent problem list positively.
 
 The broader problem of which Borel equivalence relations occur as isomorphism relations of first-order theories remains open, and the construction says nothing about $E_\infty$. The theory is unstable, so the question of an $\omega$-stable example is also left open.
 
