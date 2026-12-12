@@ -1,0 +1,31 @@
+---
+title: "The space of smooth D-hyperbolic functions"
+subtitle: "Components and the cross index in Arnold's Problem 2002-3"
+description: "For every degree D > 1, two smooth homogeneous functions with indefinite Hessian lie in the same component exactly when their cross indices agree."
+date: 2026-12-12
+categories: [article]
+---
+
+[Download the PDF](../files/Arnold-2002-3.pdf) (19 pages)
+
+## Abstract
+
+Arnold's Problem 2002-3 concerns smooth functions $r^D F(\theta)$ on the punctured plane whose Hessian is indefinite everywhere, and asks whether the rotation index of the two null lines of the Hessian determines the connected component. Arnold showed that the index is constant on components and takes infinitely many values, so there are infinitely many components.
+
+The article proves the converse for smooth profiles: for every fixed real $D > 1$, two such functions lie in the same component if and only if their indices agree. There is exactly one component for each zero count $2k$, $k \ge 2$, with index $1 - k/2$. The proof inverts the phase of $F' + iDF$, which turns the hyperbolicity condition into an open convex set of data.
+
+All other real degrees are classified as well. For $D < 0$ the index takes the values $1$ and $1 + k/2$, $k \ge 1$, and determines the component, except that the positive and negative zero-free profiles share index $1$; the same holds for $0 < D < 1$, where only zero-free profiles exist. Every sign-changing component retracts onto a circle of rotations, and every zero-free component is contractible.
+
+## Main results
+
+| Degree | Components | Cross index | Homotopy type |
+|---|---|---|---|
+| $D > 1$ | one for each $k \ge 2$ ($2k$ zeros) | $1 - k/2$ | circle |
+| $D = 0$ or $D = 1$ | empty | | |
+| $0 < D < 1$ | positive and negative (no zeros) | $1$ | point |
+| $D < 0$, no zeros | positive and negative | $1$ | point |
+| $D < 0$, $2k$ zeros | one for each $k \ge 1$ | $1 + k/2$ | circle |
+
+The article also shows that prescribed zeros with alternating signs are realizable for $D > 1$ exactly when every gap between consecutive zeros is shorter than $\pi$, and always for $D < 0$.
+
+[AI use: ChatGPT helped develop the arguments and prepare the manuscript, and Claude checked the proofs independently, symbolically and numerically.]{.meta}
