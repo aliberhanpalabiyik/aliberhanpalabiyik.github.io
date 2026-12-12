@@ -92,26 +92,10 @@ svg.mathsvg { display: block; margin: 0 auto .4rem; max-width: 100%; height: aut
 .fourohfour .big { font-family: "EB Garamond", Georgia, serif; font-size: 5rem; line-height: 1; color: var(--bs-primary); }
 .qed { font-size: 1.5rem; line-height: 1; opacity: .5; }
 
-/* Fourier drawing of the crescent and star */
-.fourier-fig { margin: 1.6rem auto .6rem; max-width: 420px; text-align: center; }
-.fourier-fig canvas { display: block; width: 100%; aspect-ratio: 3 / 2; border-radius: 6px; }
-.fourier-fig .controls { display: flex; align-items: center; gap: .8rem; margin: .7rem 0 .3rem; font-size: .9rem; }
-.fourier-fig input[type=range] { flex: 1; accent-color: var(--bs-primary); }
-.fourier-fig output { font-variant-numeric: tabular-nums; min-width: 1.6em; text-align: right; font-weight: 600; }
 .mathsvg .inkdot { fill: var(--bs-body-color); }
 .mathsvg .node.big { r: 6; }
 .mathsvg .acc.thick { stroke-width: 3.2; }
 .mathsvg text.arrow { font-size: 34px; font-family: "Inter", system-ui, sans-serif; }
-.fourier-fig .controls { flex-wrap: wrap; }
-.fourier-fig button { border: 1px solid var(--bs-primary); background: transparent; color: var(--bs-primary); border-radius: 999px; padding: .2rem .8rem; font-size: .85rem; }
-.fourier-fig button:hover { background: color-mix(in srgb, var(--bs-primary) 10%, transparent); }
-.fourier-coeffs { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; max-width: 600px; margin: 1rem auto; font-size: .85rem; font-variant-numeric: tabular-nums; }
-.fourier-coeffs table { width: 100%; border-collapse: collapse; }
-.fourier-coeffs caption { caption-side: top; font-family: "EB Garamond", Georgia, serif; font-size: 1.15rem; font-weight: 600; color: var(--bs-body-color); padding: 0 0 .2rem; }
-.fourier-coeffs th, .fourier-coeffs td { padding: .2rem .4rem; border-bottom: 1px solid var(--bs-border-color); text-align: right; }
-.fourier-coeffs th { font-weight: 600; }
-.fourier-coeffs tr.off td { opacity: .35; }
-@media (max-width: 560px) { .fourier-coeffs { grid-template-columns: 1fr; } }
 .mathsvg .back { stroke-dasharray: 3 5; stroke-opacity: .45; stroke-width: 1; }
 .mathsvg .glue { fill: var(--bs-primary); fill-opacity: .32; stroke: none; }
 .mathsvg .rim { stroke-width: 1.8; }
@@ -120,7 +104,3 @@ svg.mathsvg { display: block; margin: 0 auto .4rem; max-width: 100%; height: aut
 .mathsvg text.halo { paint-order: stroke; stroke: var(--bs-body-bg); stroke-width: 4px; stroke-linejoin: round; }
 .mathsvg text.num { fill-opacity: 1; font-size: 15px; }
 
-.fourier-fig label.check { display: inline-flex; align-items: center; gap: .4rem; font-size: .85rem; margin: .1rem 0 .4rem; cursor: pointer; }
-.fourier-fig label.check input { accent-color: var(--bs-primary); }
-.fourier-details { max-width: 600px; margin: .6rem auto 1rem; font-size: .9rem; }
-.fourier-details summary { cursor: pointer; color: var(--bs-primary); text-align: center; }
