@@ -30,6 +30,7 @@ ul.task-list li input[type="checkbox"] {
 
 
 <script src="/site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="/site_libs/quarto-nav/headroom.min.js"></script>
 <script src="/site_libs/clipboard/clipboard.min.js"></script>
 <script src="/site_libs/quarto-search/autocomplete.umd.js"></script>
 <script src="/site_libs/quarto-search/fuse.min.js"></script>
@@ -48,15 +49,15 @@ ul.task-list li input[type="checkbox"] {
 <link href="/site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="/site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="/site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="/site_libs/bootstrap/bootstrap-666bc4daf107c344a59f7e8bf3d89271.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="/site_libs/bootstrap/bootstrap-dark-9647c863302e89d2d4e502a9b19a3ca8.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="/site_libs/bootstrap/bootstrap-666bc4daf107c344a59f7e8bf3d89271.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="/site_libs/bootstrap/bootstrap-3db0d85202dc20f6f7bedf2fddbcccd3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="/site_libs/bootstrap/bootstrap-dark-41cfdcc704b803dd3bd8f347d81a5763.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="/site_libs/bootstrap/bootstrap-3db0d85202dc20f6f7bedf2fddbcccd3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
-  "location": "sidebar",
+  "location": "navbar",
   "copy-button": false,
   "collapse-after": 3,
-  "panel-placement": "start",
-  "type": "textbox",
+  "panel-placement": "end",
+  "type": "overlay",
   "limit": 50,
   "keyboard-shortcut": [
     "f",
@@ -84,7 +85,7 @@ ul.task-list li input[type="checkbox"] {
 <link rel="stylesheet" href="/styles/site.css">
 </head>
 
-<body class="fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -257,32 +258,81 @@ ul.task-list li input[type="checkbox"] {
   </script>
 
 <div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="/index.html">
+    <span class="navbar-title">Ali Berhan Palabıyık</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="/index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="/research.html"> 
+<span class="menu-text">Research</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="/projects.html"> 
+<span class="menu-text">Projects</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="/talks.html"> 
+<span class="menu-text">Talks</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="/blog.html"> 
+<span class="menu-text">Blog</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="/notes.html"> 
+<span class="menu-text">Notes</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="/cv.html"> 
+<span class="menu-text">CV</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/aliberhanpalabiyik"> <i class="bi bi-github" role="img" aria-label="GitHub">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://x.com/aliberhann"> <i class="bi bi-twitter-x" role="img" aria-label="X">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="mailto:s57apala@uni-bonn.de"> <i class="bi bi-envelope" role="img" aria-label="Email">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
+</div>
+            <div id="quarto-search" class="" title="Search"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
     
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
-<header class="site-head">
-  <a class="site-name" href="/">Ali Berhan Palabıyık</a>
-  <div class="site-sub">BSc student in Mathematics, University of Bonn</div>
-  <nav class="site-nav" aria-label="Main">
-    <a href="/index.html">Home</a>
-    <a href="/research.html">Research</a>
-    <a href="/projects.html">Projects</a>
-    <a href="/talks.html">Talks</a>
-    <a href="/blog.html">Blog</a>
-    <a href="/notes.html">Notes</a>
-    <a href="/cv.html">CV</a>
-    <span class="site-out">
-      <a href="mailto:s57apala@uni-bonn.de">Email</a>
-      <a href="https://github.com/aliberhanpalabiyik">GitHub</a>
-      <a href="https://x.com/aliberhann">X</a>
-    </span>
-  </nav>
-</header>
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -312,25 +362,6 @@ ul.task-list li input[type="checkbox"] {
 
 
 </main> <!-- /main -->
-<script>
-  // Marks the current page in the menu, and fills in the "last modified" date and the dark mode link.
-  document.addEventListener('DOMContentLoaded', function () {
-    var here = location.pathname.replace(/\/$/, '/index.html');
-    document.querySelectorAll('.site-nav > a').forEach(function (a) {
-      var p = a.pathname.replace(/\/$/, '/index.html');
-      var section = p.replace('.html', '');            // /notes.html also covers /notes/…
-      if (p === here || (p !== '/index.html' && here.indexOf(section + '/') === 0)) a.classList.add('here');
-    });
-    var el = document.querySelector('.lastmod'), d = new Date(document.lastModified);
-    if (el && !isNaN(d)) el.textContent = 'Last modified ' + d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }) + '.';
-    var t = document.querySelector('.scheme-link');
-    if (t && window.quartoToggleColorScheme) {
-      var label = function () { t.textContent = document.body.classList.contains('quarto-dark') ? 'Light mode' : 'Dark mode'; };
-      t.hidden = false; label();
-      t.addEventListener('click', function (e) { e.preventDefault(); window.quartoToggleColorScheme(); label(); });
-    }
-  });
-</script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right
@@ -859,13 +890,13 @@ ul.task-list li input[type="checkbox"] {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>© 2026 Ali Berhan Palabıyık. <span class="lastmod"></span></p>
+<p>© 2026 Ali Berhan Palabıyık</p>
 </div>   
     <div class="nav-footer-center">
 <p><span class="qed">∎</span></p>
 </div>
     <div class="nav-footer-right">
-<p><a class="scheme-link" href="#" hidden="">Dark mode</a> Built with <a href="https://quarto.org">Quarto</a></p>
+<p>Built with <a href="https://quarto.org">Quarto</a></p>
 </div>
   </div>
 </footer>
