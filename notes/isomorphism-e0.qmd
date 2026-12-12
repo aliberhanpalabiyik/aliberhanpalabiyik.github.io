@@ -1,16 +1,17 @@
 ---
 title: "A complete first-order theory with isomorphism of Borel degree E0"
+author: "Ali Berhan Palabıyık"
 subtitle: "Preprint. Countable models, Borel reducibility and eventual equality"
 description: "A complete theory in a countable language whose isomorphism relation on countable models is Borel bireducible with eventual equality E0."
 date: 2026-12-12
 categories: [preprint]
 ---
 
-[Download the PDF](../files/Isomorphism-E0.pdf) (16 pages)
+[Download the PDF](../files/Isomorphism-E0.pdf) (13 pages)
 
 ## Abstract
 
-We construct a small complete first-order theory in a countable one-sorted language whose isomorphism relation on countable models is Borel bireducible with eventual equality on Cantor space. The reduction from eventual equality is continuous. The construction uses two families of binary splittings indexed by a common dense order. When a distinguished sequence of levels is cofinal, a choice of base point determines a binary sequence up to finite changes. When the levels have an upper bound, a back-and-forth argument classifies the models by smooth data alone. A separate analysis of finite reducts proves completeness of the axioms and counts the finite types over the empty set.
+Hjorth and Kechris asked the following question. Let $T$ be a first-order theory in a countable language and let $\cong_T$ be the isomorphism relation on its countable models. If $\cong_T$ is essentially countable, must it be smooth? We answer this question in the negative. We construct a small complete first-order theory in a countable one-sorted language whose isomorphism relation on countable models is Borel bireducible with eventual equality $E_0$ on Cantor space. By the Glimm–Effros dichotomy this is the least Borel degree that a counterexample can have. The reduction from eventual equality is continuous. The construction uses two families of binary splittings indexed by a common dense order. When a distinguished sequence of levels is cofinal, a choice of base point determines a binary sequence up to finite changes. When the levels have an upper bound, a back-and-forth argument classifies the models by smooth data alone. A separate analysis of finite reducts proves completeness of the axioms and counts the finite types over the empty set.
 
 ## Scope
 
@@ -18,4 +19,4 @@ Hjorth and Kechris asked whether the isomorphism relation of a first-order theor
 
 The broader problem of which Borel equivalence relations occur as isomorphism relations of first-order theories remains open, and the construction says nothing about $E_\infty$. The theory is unstable, so the question of an $\omega$-stable example is also left open.
 
-[This is a draft. Independent mathematical review is pending. AI use: OpenAI Codex contributed to the construction, proof development and drafting of the manuscript.]{.meta}
+[Revised manuscript of 12 December 2026, a draft for independent verification. Declaration of generative AI use: during the preparation of this work the author used GPT 6.2 Sol (OpenAI) and Claude Opus 5.5 (Anthropic) for assistance with the development of the construction and the proofs, and with drafting, checking and formatting the manuscript. These tools are not authors. The author reviewed and edited all content and takes full responsibility for the accuracy and correctness of this article.]{.meta}
