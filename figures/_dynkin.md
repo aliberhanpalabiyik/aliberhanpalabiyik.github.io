@@ -1,6 +1,6 @@
 ```{=html}
-<figure class="mathsvg-fig">
-<svg class="mathsvg" viewBox="0 0 720 160" width="720" height="160" role="img" aria-label="The Dynkin diagrams of types A, D, E6, E7 and E8.">
+<figure class="plate" id="plate-dynkin" data-plate="dynkin">
+<div class="fig"><svg class="mathsvg" viewBox="0 0 720 160" role="img" aria-label="The Dynkin diagrams of types A, D, E6, E7 and E8.">
 <defs><marker id="ah-dynkin" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-ink" d="M0,0 L10,5 L0,10 z"/></marker><marker id="ahc-dynkin" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-acc" d="M0,0 L10,5 L0,10 z"/></marker></defs>
 <text x="74" y="46" text-anchor="end">A<tspan class="sub" dy="5">n</tspan></text>
 <line class="ink" x1="96" y1="40" x2="126" y2="40"/>
@@ -71,7 +71,7 @@
 <circle class="node" cx="656" cy="130" r="5"/>
 <circle class="node" cx="686" cy="130" r="5"/>
 <circle class="node" cx="566" cy="100" r="5"/>
-</svg>
-<figcaption>The Dynkin diagrams of types A, D and E. By Gabriel’s theorem, a connected quiver has only finitely many indecomposable representations exactly when its underlying graph is one of these.</figcaption>
+</svg></div>
+<figcaption><span class="pl">Pl. V</span><span class="ct">The Dynkin diagrams of types A, D and E</span><span class="cp">By Gabriel’s theorem, a connected quiver has only finitely many indecomposable representations exactly when its underlying graph is one of these.</span></figcaption>
 </figure>
 ```

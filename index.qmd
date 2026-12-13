@@ -2,49 +2,82 @@
 pagetitle: "Ali Berhan Palabıyık"
 page-layout: article
 title-block-banner: false
+body-classes: home
 ---
 
-::: {.hero}
-::: {}
-# Ali Berhan Palabıyık {.unnumbered .unlisted}
+```{=html}
+<h1 class="wordmark">Ali Berhan <em>Palabıyık</em></h1>
+```
 
-[BSc student in Mathematics · University of Bonn]{.status}
+:::::: {.cover}
+::::: {.left}
 
-I am a fifth-semester mathematics student at the University of Bonn. My main interests are **model theory** and **mathematical logic**. Recently I have also been working on automated theorem proving and formalisation.
+```{=html}
+<p class="role">Mathematics student, University of Bonn</p>
+```
+
+::: {.intro}
+I am a fifth-semester mathematics student at the University of Bonn. My main interests are model theory and mathematical logic. Recently I have also been working on automated theorem proving and formalisation.
+:::
+
+:::: {.idx}
+```{=html}
+<h2 id="selected-work">Selected work, with plates</h2>
+```
+
+<!-- One line per piece of work: [Pl. number](#plate-name){.pl} [Title](link){.t} [Kind · date]{.m}
+     The plate name is the one in the matching file in figures/. Leave the first brackets empty for a line without a plate. -->
+
+- [Pl. I](#plate-hopf){.pl} [The Hopf fibration](#plate-hopf){.t} [For fun]{.m}
+- [Pl. II](#plate-tree){.pl} [A complete first-order theory with isomorphism of Borel degree $E_0$](notes/isomorphism-e0.qmd){.t} [Preprint · 2026]{.m}
+- []{.pl} [The space of smooth $D$-hyperbolic functions](notes/arnold-2002-3.qmd){.t} [Article · 2026]{.m}
+- [Pl. III](#plate-lens){.pl} [Whitehead torsion for CW complexes](talks.qmd#whitehead-torsion-for-cw-complexes){.t} [Talk · winter 2026/27]{.m}
+- [Pl. IV](#plate-cover){.pl} [Finitely dominated spaces](talks.qmd#finitely-dominated-spaces){.t} [Talk · December 2026]{.m}
+- [Pl. V](#plate-dynkin){.pl} [Coxeter functors and preprojective and preinjective representations](talks.qmd#coxeter-functors-and-preprojective-and-preinjective-representations){.t} [Talk · winter 2026/27]{.m}
+- [Pl. VI](#plate-pipeline){.pl} [Autoformalisation in first-order logic](projects.qmd){.t} [Project · ongoing]{.m}
+- [Pl. VII](#plate-projection){.pl} [Quantifier elimination and Hilbert spaces](talks.qmd#quantifier-elimination-and-hilbert-spaces){.t} [Talk · winter 2025/26]{.m}
+- [Pl. VIII](#plate-string){.pl} [The wave equation and Fourier series](talks.qmd#the-wave-equation-and-fourier-series){.t} [Talk · summer 2025]{.m}
+::::
+
+:::: {.more}
+```{=html}
+<h2 id="studies">Studies</h2>
+```
 
 At Bonn I have taken the logic sequence from Introduction to Mathematical Logic through Mathematical Logic. I have given seminar talks on continuous logic and on homotopy theory. I am currently working on a practical project on AI-assisted formalisation in first-order logic with Prof. Peter Koepke. I plan to continue towards a master's degree and a PhD in logic.
 
-::: {.quick-links}
-[CV](cv.qmd) [Research](research.qmd) [Email](mailto:s57apala@uni-bonn.de) [GitHub](https://github.com/aliberhanpalabiyik)
-:::
-:::
-
-![](images/ali.jpg){.portrait fig-alt="Ali Berhan Palabıyık in front of a blackboard"}
-:::
-
-```{=html}
-<div class="hopf-band">
-  <canvas id="hopf" role="img" aria-label="A rotating picture of the Hopf fibration: linked coloured circles forming nested tori."></canvas>
-  <div>
-    <span class="kicker">For fun</span>
-    <h3>The Hopf fibration</h3>
-    <p>Over every point of the 2-sphere sits a circle in the 3-sphere, and any two of these circles are linked. The picture shows the circles over three lines of latitude, projected stereographically into ordinary space, where they sweep out nested tori.</p>
-    <p class="meta">Drag to rotate.</p>
-  </div>
-</div>
-<script src="scripts/hopf.js" defer></script>
-```
-
-## Current work
-
 This semester (winter 2026/27) I am taking Measure Theory and Probability Theory, along with two seminars: one on homotopy theory and one on the representation theory of quivers. I am also working on the Practical Project in Mathematical Logic on autoformalisation into first-order logic.
 
-## Selected work
-
 ```{=html}
-<div class="cards">
-  <a class="card-item" href="projects.html"><span class="kicker">Project</span><span class="ctitle">Autoformalisation in first-order logic</span><span class="meta">With Prof. Peter Koepke · ongoing</span></a>
-  <a class="card-item" href="talks.html#quantifier-elimination-and-hilbert-spaces"><span class="kicker">Talk</span><span class="ctitle">Quantifier elimination and Hilbert spaces</span><span class="meta">Continuous logic seminar · 2025/26</span></a>
-  <a class="card-item" href="talks.html#finitely-dominated-spaces"><span class="kicker">Talk</span><span class="ctitle">Finitely dominated spaces</span><span class="meta">Homotopy theory seminar · Dec 2026</span></a>
-</div>
+<h2 id="otherwise">Otherwise</h2>
 ```
+
+Away from mathematics I play bass and piano. I read philosophy, Russian and French literature, and in Turkish Sait Faik Abasıyanık and Oğuz Atay.
+::::
+
+:::::
+
+::::: {.right}
+:::: {.stage}
+```{=html}
+<h2 class="plates-h" id="plates">Plates</h2>
+```
+
+{{< include figures/_hopf.md >}}
+
+{{< include figures/_tree.md >}}
+
+{{< include figures/_lens.md >}}
+
+{{< include figures/_cover.md >}}
+
+{{< include figures/_dynkin.md >}}
+
+{{< include figures/_pipeline.md >}}
+
+{{< include figures/_projection.md >}}
+
+{{< include figures/_string.md >}}
+::::
+:::::
+::::::

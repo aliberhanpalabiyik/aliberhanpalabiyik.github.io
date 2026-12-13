@@ -1,5 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 215" width="720" height="215" fill="none" stroke-linecap="round" stroke="#7a2e3a">
-<circle cx="360.0" cy="203" r="3.2" fill="#7a2e3a" stroke="none"/>
+```{=html}
+<figure class="plate" id="plate-tree" data-plate="tree">
+<div class="fig"><svg class="mathsvg" role="img" aria-label="A binary tree that branches seven times." viewBox="0 0 720 215" fill="none" stroke-linecap="round" style="stroke:var(--accent)">
+<circle cx="360.0" cy="203" r="3.2" stroke="none" style="fill:var(--accent)"/>
 <path d="M360.0,203.0 C360.0,189.0 184.0,190.0 184.0,176.0" stroke-width="2.60" stroke-opacity="1.00"/>
 <path d="M184.0,176.0 C184.0,162.0 96.0,163.0 96.0,149.0" stroke-width="2.13" stroke-opacity="0.91"/>
 <path d="M96.0,149.0 C96.0,135.0 52.0,136.0 52.0,122.0" stroke-width="1.75" stroke-opacity="0.82"/>
@@ -254,4 +256,7 @@
 <path d="M701.0,68.0 C701.0,54.0 706.5,55.0 706.5,41.0" stroke-width="0.96" stroke-opacity="0.55"/>
 <path d="M706.5,41.0 C706.5,27.0 703.8,28.0 703.8,14.0" stroke-width="0.79" stroke-opacity="0.46"/>
 <path d="M706.5,41.0 C706.5,27.0 709.2,28.0 709.2,14.0" stroke-width="0.79" stroke-opacity="0.46"/>
-</svg>
+</svg></div>
+<figcaption><span class="pl">Pl. II</span><span class="ct">The full binary tree</span><span class="cp">Its infinite branches form Cantor space, where eventual equality <i>E</i><sub>0</sub> lives. A countable theory is ω-stable exactly when its formulas cannot be split into a tree like this one.</span></figcaption>
+</figure>
+```

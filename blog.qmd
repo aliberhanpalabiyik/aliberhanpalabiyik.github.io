@@ -4,11 +4,15 @@ listing:
   id: posts-list
   contents: posts
   sort: "date desc"
+  date-format: "D MMMM YYYY"
   type: default
   categories: true
   feed: true
   fields: [date, title, description, categories]
 ---
+
+::::: {.entry}
+{{< include figures/_snake.md >}}
 
 ::: {.empty-note}
 Nothing here yet. The first post is on its way.
@@ -16,5 +20,4 @@ Nothing here yet. The first post is on its way.
 
 ::: {#posts-list}
 :::
-
-{{< include figures/_snake.md >}}
+:::::

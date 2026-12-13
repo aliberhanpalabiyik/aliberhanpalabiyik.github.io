@@ -1,15 +1,11 @@
 /*-- scss:defaults --*/
-@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&display=swap');
-$font-family-sans-serif: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
-$headings-font-family: "EB Garamond", Georgia, serif;
-$headings-font-weight: 500;
-$body-bg: #fbfaf7;
-$body-color: #22252a;
-$primary: #7a2e3a;
-$link-color: #7a2e3a;
-$navbar-bg: #fbfaf7;
-$navbar-fg: #22252a;
-$navbar-hl: #7a2e3a;
-$footer-bg: #fbfaf7;
-$border-color: #e6e2da;
-$font-size-root: 17px;
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..600&display=swap');
+$font-family-sans-serif: "Newsreader", "Iowan Old Style", Georgia, serif;
+$headings-font-family: "Newsreader", "Iowan Old Style", Georgia, serif;
+$headings-font-weight: 400;
+$body-bg: #F8F6F0;
+$body-color: #22221F;
+$primary: #6B2637;
+$link-color: #22221F;
+$border-color: #d9d5ca;
+$font-size-root: 19px;

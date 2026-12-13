@@ -7,11 +7,15 @@ date: 2026-12-12
 categories: [preprint]
 ---
 
+::: {.entry}
+{{< include ../figures/_tree.md >}}
+
 [Download the PDF](../files/Isomorphism-E0.pdf?v=2) (14 pages)
 
 ## Abstract
 
 Hjorth and Kechris asked the following question. Let $T$ be a first-order theory in a countable language and let $\cong_T$ be the isomorphism relation on its countable models. If $\cong_T$ is essentially countable, must it be smooth? We answer this question in the negative. We construct a small complete first-order theory in a countable one-sorted language whose isomorphism relation on countable models is Borel bireducible with eventual equality $E_0$ on Cantor space. By the Glimm–Effros dichotomy this is the least Borel degree that a counterexample can have. The reduction from eventual equality is continuous. The construction uses two families of binary splittings indexed by a common dense order. When a distinguished sequence of levels is cofinal, a choice of base point determines a binary sequence up to finite changes. When the levels have an upper bound, a back-and-forth argument classifies the models by smooth data alone. A separate analysis of finite reducts proves completeness of the axioms and counts the finite types over the empty set.
+:::
 
 ## Scope
 
