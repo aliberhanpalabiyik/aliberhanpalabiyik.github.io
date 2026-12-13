@@ -1,0 +1,1188 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Ali Berhan Palabıyık">
+<meta name="dcterms.date" content="2026-12-13">
+<meta name="description" content="A ZFC proof that Turing equivalence, and hence the universal countable Borel equivalence relation, is not Borel bounded, answering a question of Boykin and Jackson.">
+
+<title>Turing equivalence is not Borel bounded – Ali Berhan Palabıyık</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../images/favicon.svg" rel="icon" type="image/svg+xml">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-61e02648c6402907efa29a8149087f68.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-2fd8613b184ece579d12a2c71da79934.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-61e02648c6402907efa29a8149087f68.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<script>document.documentElement.classList.add('js');</script>
+
+  <script>window.backupDefine = window.define; window.define = undefined;</script><script src="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.js"></script>
+  <script>document.addEventListener("DOMContentLoaded", function () {
+ var mathElements = document.getElementsByClassName("math");
+ var macros = [];
+ for (var i = 0; i < mathElements.length; i++) {
+  var texText = mathElements[i].firstChild;
+  if (mathElements[i].tagName == "SPAN") {
+   katex.render(texText.data, mathElements[i], {
+    displayMode: mathElements[i].classList.contains('display'),
+    throwOnError: false,
+    macros: macros,
+    fleqn: false
+   });
+}}});
+  </script>
+  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.css">
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="../styles/site.css">
+<meta property="og:title" content="Turing equivalence is not Borel bounded – Ali Berhan Palabıyık">
+<meta property="og:description" content="A ZFC proof that Turing equivalence, and hence the universal countable Borel equivalence relation, is not Borel bounded, answering a question of Boykin and Jackson.">
+<meta property="og:site_name" content="Ali Berhan Palabıyık">
+</head>
+
+<body class="fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
+        setTimeout(() => {
+          window.scrollTo(0, scrollY);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<!-- The bar at the top of every page. Edit the semester line and the menu here. -->
+<header class="site-head">
+  <a class="sh-mark" href="../index.html">Ali Berhan <em>Palabıyık</em></a>
+  <span class="sh-where">Bonn · winter 2026/27</span>
+  <nav aria-label="Pages">
+    <a href="../index.html">Index</a>
+    <a href="../research.html">Research</a>
+    <a href="../projects.html">Projects</a>
+    <a href="../talks.html">Talks</a>
+    <a href="../notes.html">Notes</a>
+    <a href="../blog.html">Blog</a>
+    <a href="../cv.html"><span class="long">Curriculum vitae</span><span class="short" aria-hidden="true">CV</span></a>
+  </nav>
+</header>
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Turing equivalence is not Borel bounded</h1>
+<p class="subtitle lead">Preprint. Countable Borel equivalence relations, Borel boundedness and Borel determinacy</p>
+  <div class="quarto-categories">
+    <div class="quarto-category">preprint</div>
+  </div>
+  </div>
+
+<div>
+  <div class="description">
+    A ZFC proof that Turing equivalence, and hence the universal countable Borel equivalence relation, is not Borel bounded, answering a question of Boykin and Jackson.
+  </div>
+</div>
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Ali Berhan Palabıyık </p>
+          </div>
+  </div>
+    
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">13 December 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="entry">
+<figure class="plate figure" id="plate-tree" data-plate="tree">
+<div class="fig"><svg class="mathsvg" role="img" aria-label="A binary tree that branches seven times." viewbox="0 0 720 215" fill="none" stroke-linecap="round" style="stroke:var(--accent)">
+<circle cx="360.0" cy="203" r="3.2" stroke="none" style="fill:var(--accent)"></circle>
+<path d="M360.0,203.0 C360.0,189.0 184.0,190.0 184.0,176.0" stroke-width="2.60" stroke-opacity="1.00"></path>
+<path d="M184.0,176.0 C184.0,162.0 96.0,163.0 96.0,149.0" stroke-width="2.13" stroke-opacity="0.91"></path>
+<path d="M96.0,149.0 C96.0,135.0 52.0,136.0 52.0,122.0" stroke-width="1.75" stroke-opacity="0.82"></path>
+<path d="M52.0,122.0 C52.0,108.0 30.0,109.0 30.0,95.0" stroke-width="1.43" stroke-opacity="0.73"></path>
+<path d="M30.0,95.0 C30.0,81.0 19.0,82.0 19.0,68.0" stroke-width="1.18" stroke-opacity="0.64"></path>
+<path d="M19.0,68.0 C19.0,54.0 13.5,55.0 13.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M13.5,41.0 C13.5,27.0 10.8,28.0 10.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M13.5,41.0 C13.5,27.0 16.2,28.0 16.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M19.0,68.0 C19.0,54.0 24.5,55.0 24.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M24.5,41.0 C24.5,27.0 21.8,28.0 21.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M24.5,41.0 C24.5,27.0 27.2,28.0 27.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M30.0,95.0 C30.0,81.0 41.0,82.0 41.0,68.0" stroke-width="1.18" stroke-opacity="0.64"></path>
+<path d="M41.0,68.0 C41.0,54.0 35.5,55.0 35.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M35.5,41.0 C35.5,27.0 32.8,28.0 32.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M35.5,41.0 C35.5,27.0 38.2,28.0 38.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M41.0,68.0 C41.0,54.0 46.5,55.0 46.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M46.5,41.0 C46.5,27.0 43.8,28.0 43.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M46.5,41.0 C46.5,27.0 49.2,28.0 49.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M52.0,122.0 C52.0,108.0 74.0,109.0 74.0,95.0" stroke-width="1.43" stroke-opacity="0.73"></path>
+<path d="M74.0,95.0 C74.0,81.0 63.0,82.0 63.0,68.0" stroke-width="1.18" stroke-opacity="0.64"></path>
+<path d="M63.0,68.0 C63.0,54.0 57.5,55.0 57.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M57.5,41.0 C57.5,27.0 54.8,28.0 54.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M57.5,41.0 C57.5,27.0 60.2,28.0 60.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M63.0,68.0 C63.0,54.0 68.5,55.0 68.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M68.5,41.0 C68.5,27.0 65.8,28.0 65.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M68.5,41.0 C68.5,27.0 71.2,28.0 71.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M74.0,95.0 C74.0,81.0 85.0,82.0 85.0,68.0" stroke-width="1.18" stroke-opacity="0.64"></path>
+<path d="M85.0,68.0 C85.0,54.0 79.5,55.0 79.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M79.5,41.0 C79.5,27.0 76.8,28.0 76.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M79.5,41.0 C79.5,27.0 82.2,28.0 82.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M85.0,68.0 C85.0,54.0 90.5,55.0 90.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M90.5,41.0 C90.5,27.0 87.8,28.0 87.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M90.5,41.0 C90.5,27.0 93.2,28.0 93.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M96.0,149.0 C96.0,135.0 140.0,136.0 140.0,122.0" stroke-width="1.75" stroke-opacity="0.82"></path>
+<path d="M140.0,122.0 C140.0,108.0 118.0,109.0 118.0,95.0" stroke-width="1.43" stroke-opacity="0.73"></path>
+<path d="M118.0,95.0 C118.0,81.0 107.0,82.0 107.0,68.0" stroke-width="1.18" stroke-opacity="0.64"></path>
+<path d="M107.0,68.0 C107.0,54.0 101.5,55.0 101.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M101.5,41.0 C101.5,27.0 98.8,28.0 98.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M101.5,41.0 C101.5,27.0 104.2,28.0 104.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M107.0,68.0 C107.0,54.0 112.5,55.0 112.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M112.5,41.0 C112.5,27.0 109.8,28.0 109.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M112.5,41.0 C112.5,27.0 115.2,28.0 115.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M118.0,95.0 C118.0,81.0 129.0,82.0 129.0,68.0" stroke-width="1.18" stroke-opacity="0.64"></path>
+<path d="M129.0,68.0 C129.0,54.0 123.5,55.0 123.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M123.5,41.0 C123.5,27.0 120.8,28.0 120.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M123.5,41.0 C123.5,27.0 126.2,28.0 126.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M129.0,68.0 C129.0,54.0 134.5,55.0 134.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M134.5,41.0 C134.5,27.0 131.8,28.0 131.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M134.5,41.0 C134.5,27.0 137.2,28.0 137.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M140.0,122.0 C140.0,108.0 162.0,109.0 162.0,95.0" stroke-width="1.43" stroke-opacity="0.73"></path>
+<path d="M162.0,95.0 C162.0,81.0 151.0,82.0 151.0,68.0" stroke-width="1.18" stroke-opacity="0.64"></path>
+<path d="M151.0,68.0 C151.0,54.0 145.5,55.0 145.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M145.5,41.0 C145.5,27.0 142.8,28.0 142.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M145.5,41.0 C145.5,27.0 148.2,28.0 148.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M151.0,68.0 C151.0,54.0 156.5,55.0 156.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M156.5,41.0 C156.5,27.0 153.8,28.0 153.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M156.5,41.0 C156.5,27.0 159.2,28.0 159.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M162.0,95.0 C162.0,81.0 173.0,82.0 173.0,68.0" stroke-width="1.18" stroke-opacity="0.64"></path>
+<path d="M173.0,68.0 C173.0,54.0 167.5,55.0 167.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M167.5,41.0 C167.5,27.0 164.8,28.0 164.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M167.5,41.0 C167.5,27.0 170.2,28.0 170.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M173.0,68.0 C173.0,54.0 178.5,55.0 178.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M178.5,41.0 C178.5,27.0 175.8,28.0 175.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M178.5,41.0 C178.5,27.0 181.2,28.0 181.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M184.0,176.0 C184.0,162.0 272.0,163.0 272.0,149.0" stroke-width="2.13" stroke-opacity="0.91"></path>
+<path d="M272.0,149.0 C272.0,135.0 228.0,136.0 228.0,122.0" stroke-width="1.75" stroke-opacity="0.82"></path>
+<path d="M228.0,122.0 C228.0,108.0 206.0,109.0 206.0,95.0" stroke-width="1.43" stroke-opacity="0.73"></path>
+<path d="M206.0,95.0 C206.0,81.0 195.0,82.0 195.0,68.0" stroke-width="1.18" stroke-opacity="0.64"></path>
+<path d="M195.0,68.0 C195.0,54.0 189.5,55.0 189.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M189.5,41.0 C189.5,27.0 186.8,28.0 186.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M189.5,41.0 C189.5,27.0 192.2,28.0 192.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M195.0,68.0 C195.0,54.0 200.5,55.0 200.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M200.5,41.0 C200.5,27.0 197.8,28.0 197.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M200.5,41.0 C200.5,27.0 203.2,28.0 203.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M206.0,95.0 C206.0,81.0 217.0,82.0 217.0,68.0" stroke-width="1.18" stroke-opacity="0.64"></path>
+<path d="M217.0,68.0 C217.0,54.0 211.5,55.0 211.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M211.5,41.0 C211.5,27.0 208.8,28.0 208.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M211.5,41.0 C211.5,27.0 214.2,28.0 214.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M217.0,68.0 C217.0,54.0 222.5,55.0 222.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M222.5,41.0 C222.5,27.0 219.8,28.0 219.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M222.5,41.0 C222.5,27.0 225.2,28.0 225.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M228.0,122.0 C228.0,108.0 250.0,109.0 250.0,95.0" stroke-width="1.43" stroke-opacity="0.73"></path>
+<path d="M250.0,95.0 C250.0,81.0 239.0,82.0 239.0,68.0" stroke-width="1.18" stroke-opacity="0.64"></path>
+<path d="M239.0,68.0 C239.0,54.0 233.5,55.0 233.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M233.5,41.0 C233.5,27.0 230.8,28.0 230.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M233.5,41.0 C233.5,27.0 236.2,28.0 236.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M239.0,68.0 C239.0,54.0 244.5,55.0 244.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M244.5,41.0 C244.5,27.0 241.8,28.0 241.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M244.5,41.0 C244.5,27.0 247.2,28.0 247.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M250.0,95.0 C250.0,81.0 261.0,82.0 261.0,68.0" stroke-width="1.18" stroke-opacity="0.64"></path>
+<path d="M261.0,68.0 C261.0,54.0 255.5,55.0 255.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M255.5,41.0 C255.5,27.0 252.8,28.0 252.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M255.5,41.0 C255.5,27.0 258.2,28.0 258.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M261.0,68.0 C261.0,54.0 266.5,55.0 266.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M266.5,41.0 C266.5,27.0 263.8,28.0 263.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M266.5,41.0 C266.5,27.0 269.2,28.0 269.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M272.0,149.0 C272.0,135.0 316.0,136.0 316.0,122.0" stroke-width="1.75" stroke-opacity="0.82"></path>
+<path d="M316.0,122.0 C316.0,108.0 294.0,109.0 294.0,95.0" stroke-width="1.43" stroke-opacity="0.73"></path>
+<path d="M294.0,95.0 C294.0,81.0 283.0,82.0 283.0,68.0" stroke-width="1.18" stroke-opacity="0.64"></path>
+<path d="M283.0,68.0 C283.0,54.0 277.5,55.0 277.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M277.5,41.0 C277.5,27.0 274.8,28.0 274.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M277.5,41.0 C277.5,27.0 280.2,28.0 280.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M283.0,68.0 C283.0,54.0 288.5,55.0 288.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M288.5,41.0 C288.5,27.0 285.8,28.0 285.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M288.5,41.0 C288.5,27.0 291.2,28.0 291.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M294.0,95.0 C294.0,81.0 305.0,82.0 305.0,68.0" stroke-width="1.18" stroke-opacity="0.64"></path>
+<path d="M305.0,68.0 C305.0,54.0 299.5,55.0 299.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M299.5,41.0 C299.5,27.0 296.8,28.0 296.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M299.5,41.0 C299.5,27.0 302.2,28.0 302.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M305.0,68.0 C305.0,54.0 310.5,55.0 310.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M310.5,41.0 C310.5,27.0 307.8,28.0 307.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M310.5,41.0 C310.5,27.0 313.2,28.0 313.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M316.0,122.0 C316.0,108.0 338.0,109.0 338.0,95.0" stroke-width="1.43" stroke-opacity="0.73"></path>
+<path d="M338.0,95.0 C338.0,81.0 327.0,82.0 327.0,68.0" stroke-width="1.18" stroke-opacity="0.64"></path>
+<path d="M327.0,68.0 C327.0,54.0 321.5,55.0 321.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M321.5,41.0 C321.5,27.0 318.8,28.0 318.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M321.5,41.0 C321.5,27.0 324.2,28.0 324.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M327.0,68.0 C327.0,54.0 332.5,55.0 332.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M332.5,41.0 C332.5,27.0 329.8,28.0 329.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M332.5,41.0 C332.5,27.0 335.2,28.0 335.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M338.0,95.0 C338.0,81.0 349.0,82.0 349.0,68.0" stroke-width="1.18" stroke-opacity="0.64"></path>
+<path d="M349.0,68.0 C349.0,54.0 343.5,55.0 343.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M343.5,41.0 C343.5,27.0 340.8,28.0 340.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M343.5,41.0 C343.5,27.0 346.2,28.0 346.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M349.0,68.0 C349.0,54.0 354.5,55.0 354.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M354.5,41.0 C354.5,27.0 351.8,28.0 351.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M354.5,41.0 C354.5,27.0 357.2,28.0 357.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M360.0,203.0 C360.0,189.0 536.0,190.0 536.0,176.0" stroke-width="2.60" stroke-opacity="1.00"></path>
+<path d="M536.0,176.0 C536.0,162.0 448.0,163.0 448.0,149.0" stroke-width="2.13" stroke-opacity="0.91"></path>
+<path d="M448.0,149.0 C448.0,135.0 404.0,136.0 404.0,122.0" stroke-width="1.75" stroke-opacity="0.82"></path>
+<path d="M404.0,122.0 C404.0,108.0 382.0,109.0 382.0,95.0" stroke-width="1.43" stroke-opacity="0.73"></path>
+<path d="M382.0,95.0 C382.0,81.0 371.0,82.0 371.0,68.0" stroke-width="1.18" stroke-opacity="0.64"></path>
+<path d="M371.0,68.0 C371.0,54.0 365.5,55.0 365.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M365.5,41.0 C365.5,27.0 362.8,28.0 362.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M365.5,41.0 C365.5,27.0 368.2,28.0 368.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M371.0,68.0 C371.0,54.0 376.5,55.0 376.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M376.5,41.0 C376.5,27.0 373.8,28.0 373.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M376.5,41.0 C376.5,27.0 379.2,28.0 379.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M382.0,95.0 C382.0,81.0 393.0,82.0 393.0,68.0" stroke-width="1.18" stroke-opacity="0.64"></path>
+<path d="M393.0,68.0 C393.0,54.0 387.5,55.0 387.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M387.5,41.0 C387.5,27.0 384.8,28.0 384.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M387.5,41.0 C387.5,27.0 390.2,28.0 390.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M393.0,68.0 C393.0,54.0 398.5,55.0 398.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M398.5,41.0 C398.5,27.0 395.8,28.0 395.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M398.5,41.0 C398.5,27.0 401.2,28.0 401.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M404.0,122.0 C404.0,108.0 426.0,109.0 426.0,95.0" stroke-width="1.43" stroke-opacity="0.73"></path>
+<path d="M426.0,95.0 C426.0,81.0 415.0,82.0 415.0,68.0" stroke-width="1.18" stroke-opacity="0.64"></path>
+<path d="M415.0,68.0 C415.0,54.0 409.5,55.0 409.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M409.5,41.0 C409.5,27.0 406.8,28.0 406.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M409.5,41.0 C409.5,27.0 412.2,28.0 412.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M415.0,68.0 C415.0,54.0 420.5,55.0 420.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M420.5,41.0 C420.5,27.0 417.8,28.0 417.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M420.5,41.0 C420.5,27.0 423.2,28.0 423.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M426.0,95.0 C426.0,81.0 437.0,82.0 437.0,68.0" stroke-width="1.18" stroke-opacity="0.64"></path>
+<path d="M437.0,68.0 C437.0,54.0 431.5,55.0 431.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M431.5,41.0 C431.5,27.0 428.8,28.0 428.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M431.5,41.0 C431.5,27.0 434.2,28.0 434.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M437.0,68.0 C437.0,54.0 442.5,55.0 442.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M442.5,41.0 C442.5,27.0 439.8,28.0 439.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M442.5,41.0 C442.5,27.0 445.2,28.0 445.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M448.0,149.0 C448.0,135.0 492.0,136.0 492.0,122.0" stroke-width="1.75" stroke-opacity="0.82"></path>
+<path d="M492.0,122.0 C492.0,108.0 470.0,109.0 470.0,95.0" stroke-width="1.43" stroke-opacity="0.73"></path>
+<path d="M470.0,95.0 C470.0,81.0 459.0,82.0 459.0,68.0" stroke-width="1.18" stroke-opacity="0.64"></path>
+<path d="M459.0,68.0 C459.0,54.0 453.5,55.0 453.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M453.5,41.0 C453.5,27.0 450.8,28.0 450.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M453.5,41.0 C453.5,27.0 456.2,28.0 456.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M459.0,68.0 C459.0,54.0 464.5,55.0 464.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M464.5,41.0 C464.5,27.0 461.8,28.0 461.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M464.5,41.0 C464.5,27.0 467.2,28.0 467.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M470.0,95.0 C470.0,81.0 481.0,82.0 481.0,68.0" stroke-width="1.18" stroke-opacity="0.64"></path>
+<path d="M481.0,68.0 C481.0,54.0 475.5,55.0 475.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M475.5,41.0 C475.5,27.0 472.8,28.0 472.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M475.5,41.0 C475.5,27.0 478.2,28.0 478.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M481.0,68.0 C481.0,54.0 486.5,55.0 486.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M486.5,41.0 C486.5,27.0 483.8,28.0 483.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M486.5,41.0 C486.5,27.0 489.2,28.0 489.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M492.0,122.0 C492.0,108.0 514.0,109.0 514.0,95.0" stroke-width="1.43" stroke-opacity="0.73"></path>
+<path d="M514.0,95.0 C514.0,81.0 503.0,82.0 503.0,68.0" stroke-width="1.18" stroke-opacity="0.64"></path>
+<path d="M503.0,68.0 C503.0,54.0 497.5,55.0 497.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M497.5,41.0 C497.5,27.0 494.8,28.0 494.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M497.5,41.0 C497.5,27.0 500.2,28.0 500.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M503.0,68.0 C503.0,54.0 508.5,55.0 508.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M508.5,41.0 C508.5,27.0 505.8,28.0 505.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M508.5,41.0 C508.5,27.0 511.2,28.0 511.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M514.0,95.0 C514.0,81.0 525.0,82.0 525.0,68.0" stroke-width="1.18" stroke-opacity="0.64"></path>
+<path d="M525.0,68.0 C525.0,54.0 519.5,55.0 519.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M519.5,41.0 C519.5,27.0 516.8,28.0 516.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M519.5,41.0 C519.5,27.0 522.2,28.0 522.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M525.0,68.0 C525.0,54.0 530.5,55.0 530.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M530.5,41.0 C530.5,27.0 527.8,28.0 527.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M530.5,41.0 C530.5,27.0 533.2,28.0 533.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M536.0,176.0 C536.0,162.0 624.0,163.0 624.0,149.0" stroke-width="2.13" stroke-opacity="0.91"></path>
+<path d="M624.0,149.0 C624.0,135.0 580.0,136.0 580.0,122.0" stroke-width="1.75" stroke-opacity="0.82"></path>
+<path d="M580.0,122.0 C580.0,108.0 558.0,109.0 558.0,95.0" stroke-width="1.43" stroke-opacity="0.73"></path>
+<path d="M558.0,95.0 C558.0,81.0 547.0,82.0 547.0,68.0" stroke-width="1.18" stroke-opacity="0.64"></path>
+<path d="M547.0,68.0 C547.0,54.0 541.5,55.0 541.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M541.5,41.0 C541.5,27.0 538.8,28.0 538.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M541.5,41.0 C541.5,27.0 544.2,28.0 544.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M547.0,68.0 C547.0,54.0 552.5,55.0 552.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M552.5,41.0 C552.5,27.0 549.8,28.0 549.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M552.5,41.0 C552.5,27.0 555.2,28.0 555.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M558.0,95.0 C558.0,81.0 569.0,82.0 569.0,68.0" stroke-width="1.18" stroke-opacity="0.64"></path>
+<path d="M569.0,68.0 C569.0,54.0 563.5,55.0 563.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M563.5,41.0 C563.5,27.0 560.8,28.0 560.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M563.5,41.0 C563.5,27.0 566.2,28.0 566.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M569.0,68.0 C569.0,54.0 574.5,55.0 574.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M574.5,41.0 C574.5,27.0 571.8,28.0 571.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M574.5,41.0 C574.5,27.0 577.2,28.0 577.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M580.0,122.0 C580.0,108.0 602.0,109.0 602.0,95.0" stroke-width="1.43" stroke-opacity="0.73"></path>
+<path d="M602.0,95.0 C602.0,81.0 591.0,82.0 591.0,68.0" stroke-width="1.18" stroke-opacity="0.64"></path>
+<path d="M591.0,68.0 C591.0,54.0 585.5,55.0 585.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M585.5,41.0 C585.5,27.0 582.8,28.0 582.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M585.5,41.0 C585.5,27.0 588.2,28.0 588.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M591.0,68.0 C591.0,54.0 596.5,55.0 596.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M596.5,41.0 C596.5,27.0 593.8,28.0 593.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M596.5,41.0 C596.5,27.0 599.2,28.0 599.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M602.0,95.0 C602.0,81.0 613.0,82.0 613.0,68.0" stroke-width="1.18" stroke-opacity="0.64"></path>
+<path d="M613.0,68.0 C613.0,54.0 607.5,55.0 607.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M607.5,41.0 C607.5,27.0 604.8,28.0 604.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M607.5,41.0 C607.5,27.0 610.2,28.0 610.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M613.0,68.0 C613.0,54.0 618.5,55.0 618.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M618.5,41.0 C618.5,27.0 615.8,28.0 615.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M618.5,41.0 C618.5,27.0 621.2,28.0 621.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M624.0,149.0 C624.0,135.0 668.0,136.0 668.0,122.0" stroke-width="1.75" stroke-opacity="0.82"></path>
+<path d="M668.0,122.0 C668.0,108.0 646.0,109.0 646.0,95.0" stroke-width="1.43" stroke-opacity="0.73"></path>
+<path d="M646.0,95.0 C646.0,81.0 635.0,82.0 635.0,68.0" stroke-width="1.18" stroke-opacity="0.64"></path>
+<path d="M635.0,68.0 C635.0,54.0 629.5,55.0 629.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M629.5,41.0 C629.5,27.0 626.8,28.0 626.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M629.5,41.0 C629.5,27.0 632.2,28.0 632.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M635.0,68.0 C635.0,54.0 640.5,55.0 640.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M640.5,41.0 C640.5,27.0 637.8,28.0 637.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M640.5,41.0 C640.5,27.0 643.2,28.0 643.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M646.0,95.0 C646.0,81.0 657.0,82.0 657.0,68.0" stroke-width="1.18" stroke-opacity="0.64"></path>
+<path d="M657.0,68.0 C657.0,54.0 651.5,55.0 651.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M651.5,41.0 C651.5,27.0 648.8,28.0 648.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M651.5,41.0 C651.5,27.0 654.2,28.0 654.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M657.0,68.0 C657.0,54.0 662.5,55.0 662.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M662.5,41.0 C662.5,27.0 659.8,28.0 659.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M662.5,41.0 C662.5,27.0 665.2,28.0 665.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M668.0,122.0 C668.0,108.0 690.0,109.0 690.0,95.0" stroke-width="1.43" stroke-opacity="0.73"></path>
+<path d="M690.0,95.0 C690.0,81.0 679.0,82.0 679.0,68.0" stroke-width="1.18" stroke-opacity="0.64"></path>
+<path d="M679.0,68.0 C679.0,54.0 673.5,55.0 673.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M673.5,41.0 C673.5,27.0 670.8,28.0 670.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M673.5,41.0 C673.5,27.0 676.2,28.0 676.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M679.0,68.0 C679.0,54.0 684.5,55.0 684.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M684.5,41.0 C684.5,27.0 681.8,28.0 681.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M684.5,41.0 C684.5,27.0 687.2,28.0 687.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M690.0,95.0 C690.0,81.0 701.0,82.0 701.0,68.0" stroke-width="1.18" stroke-opacity="0.64"></path>
+<path d="M701.0,68.0 C701.0,54.0 695.5,55.0 695.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M695.5,41.0 C695.5,27.0 692.8,28.0 692.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M695.5,41.0 C695.5,27.0 698.2,28.0 698.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M701.0,68.0 C701.0,54.0 706.5,55.0 706.5,41.0" stroke-width="0.96" stroke-opacity="0.55"></path>
+<path d="M706.5,41.0 C706.5,27.0 703.8,28.0 703.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+<path d="M706.5,41.0 C706.5,27.0 709.2,28.0 709.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
+</svg></div>
+<figcaption><span class="pl">Pl. II</span><span class="ct">The full binary tree</span><span class="cp">Its infinite branches form Cantor space, where eventual equality <i>E</i><sub>0</sub> lives. A countable theory is ω-stable exactly when its formulas cannot be split into a tree like this one.</span></figcaption>
+</figure>
+<p><a href="../files/Turing-Borel-Bounded.pdf">Download the PDF</a> (9 pages)</p>
+<section id="abstract" class="level2">
+<h2 data-anchor-id="abstract">Abstract</h2>
+<p>Boykin and Jackson asked whether every countable Borel equivalence relation is Borel bounded. We give a negative answer in <span class="math inline">\mathsf{ZFC}</span>. We prove that every Borel homomorphism from Turing equivalence to eventual equality on Baire space is eventually bounded by a single function on a Turing cone. It follows that neither Turing equivalence nor the universal countable Borel equivalence relation <span class="math inline">E_\infty</span> is Borel bounded. The argument uses a Bernoulli shift, Borel determinacy and a simultaneous construction of two arrays of finite sets.</p>
+</section>
+</div>
+<section id="scope" class="level2">
+<h2 data-anchor-id="scope">Scope</h2>
+<p>Boykin and Jackson introduced Borel boundedness in <em>Borel boundedness and the lattice rounding property</em> (2007), proved that every hyperfinite Borel equivalence relation is Borel bounded, and asked whether every countable Borel equivalence relation is. Thomas obtained the conclusion for Turing equivalence under Martin’s conjecture. The argument here replaces Martin’s conjecture by Martin’s Borel determinacy theorem, so the result is a theorem of <span class="math inline">\mathsf{ZFC}</span>.</p>
+<p><span class="meta">Manuscript of 13 December 2026. Declaration of generative AI use: during the preparation of this work the author used GPT 6.2 Sol (OpenAI) and Claude Opus 5.5 (Anthropic) for assistance with the development of the construction and the proofs, and with drafting, checking and formatting the manuscript. These tools are not authors. The author reviewed and edited all content and takes full responsibility for the accuracy and correctness of this article.</span></p>
+
+
+</section>
+
+</main> <!-- /main -->
+<!-- The closing block at the foot of every page. -->
+<footer class="site-foot">
+  <div class="sf-in">
+    <div class="sf-contact">
+      <p class="sf-label">Correspondence</p>
+      <p class="sf-mail"><a href="mailto:s57apala@uni-bonn.de">s57apala@uni-bonn.de</a></p>
+      <p class="sf-links"><a href="https://github.com/aliberhanpalabiyik">GitHub</a><a href="https://x.com/aliberhann">X</a><a href="../cv.html">Curriculum vitae</a></p>
+    </div>
+    <div class="sf-colophon">
+      <p>Set in Newsreader and IBM Plex Sans. Built with <a href="https://quarto.org">Quarto</a>.</p>
+      <p>© 2026 Ali Berhan Palabıyık<span class="sf-rev" hidden=""> · Last revised <time></time></span></p>
+      <p class="sf-scheme" hidden=""><a href="#" role="button"><span class="to-dark">Dark paper</span><span class="to-light">Light paper</span></a></p>
+    </div>
+    <span class="qed" aria-hidden="true">∎</span>
+  </div>
+</footer>
+<script src="../scripts/site.js" defer=""></script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Toggle dark mode");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/aliberhanpalabiyik\.github\.io");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
