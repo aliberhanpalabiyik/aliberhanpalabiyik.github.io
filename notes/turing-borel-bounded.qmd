@@ -21,4 +21,4 @@ Boykin and Jackson asked whether every countable Borel equivalence relation is B
 
 Boykin and Jackson introduced Borel boundedness in *Borel boundedness and the lattice rounding property* (2007), proved that every hyperfinite Borel equivalence relation is Borel bounded, and asked whether every countable Borel equivalence relation is. Thomas obtained the conclusion for Turing equivalence under Martin's conjecture. The argument here replaces Martin's conjecture by Martin's Borel determinacy theorem, so the result is a theorem of $\mathsf{ZFC}$.
 
-[Manuscript of 13 December 2026.]{.meta}
+[Manuscript of 13 December 2026. Declaration of generative AI use: during the preparation of this work the author used GPT 6.2 Sol (OpenAI) and Claude Opus 5.5 (Anthropic) for assistance with the development of the construction and the proofs, and with drafting, checking and formatting the manuscript. These tools are not authors. The author reviewed and edited all content and takes full responsibility for the accuracy and correctness of this article.]{.meta}
