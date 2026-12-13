@@ -10,9 +10,9 @@ categories: [preprint]
 ::: {.entry}
 {{< include ../figures/_tree.md >}}
 
-[Download the PDF](../files/Isomorphism-E0.pdf?v=3) (14 pages)
+[Download the PDF](../files/Isomorphism-E0.pdf?v=4) (14 pages)
 
-[Revised manuscript of 12 December 2026, a draft for independent verification. Declaration of generative AI use: during the preparation of this work the author used GPT 6.2 Sol (OpenAI) and Claude Opus 5.5 (Anthropic) for assistance with the development of the construction and the proofs, and with drafting, checking and formatting the manuscript. These tools are not authors. The author reviewed and edited all content and takes full responsibility for the accuracy and correctness of this article.]{.meta}
+[Declaration of generative AI use: during the preparation of this work the author used GPT 6.2 Sol (OpenAI) and Claude Opus 5.5 (Anthropic) for assistance with the development of the construction and the proofs, and with drafting, checking and formatting the manuscript. These tools are not authors. The author reviewed and edited all content and takes full responsibility for the accuracy and correctness of this article.]{.meta}
 
 ## Abstract
 
@@ -24,3 +24,5 @@ Hjorth and Kechris asked the following question. Let $T$ be a first-order theory
 Hjorth and Kechris asked whether the isomorphism relation of a first-order theory can be essentially countable without being smooth. Marker records the question in *The Borel complexity of isomorphism for theories with many types* (2007), and Kechris lists it as Problem 4.27 in *The Theory of Countable Borel Equivalence Relations*. Since $E_0$ is countable and not smooth, the theory constructed here is such an example. As a corollary, its isomorphism relation lies strictly between equality on the reals and equality of countable sets of reals, which answers Problem 11.1 (contributed by Gao) of a recent problem list positively.
 
 The broader problem of which Borel equivalence relations occur as isomorphism relations of first-order theories remains open, and the construction says nothing about $E_\infty$. The theory is unstable, so the question of an $\omega$-stable example is also left open.
+
+[Revised manuscript of 12 December 2026, a draft for independent verification.]{.meta}
