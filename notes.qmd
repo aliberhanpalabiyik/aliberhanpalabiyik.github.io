@@ -4,12 +4,16 @@ listing:
   id: notes-list
   contents: notes
   sort: "date desc"
+  date-format: "D MMMM YYYY"
   type: table
-  categories: true
+  categories: false
   fields: [date, title, categories]
   sort-ui: false
   filter-ui: false
 ---
+
+::: {.entry}
+{{< include figures/_tree.md >}}
 
 Short articles, lecture notes, homework solutions and things I wrote for fun.
 
@@ -19,7 +23,4 @@ Nothing here yet. The first notes are on their way.
 
 ::: {#notes-list}
 :::
-
-{{< include figures/_cover.md >}}
-
-{{< include figures/_lens.md >}}
+:::

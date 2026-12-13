@@ -2,14 +2,16 @@
 title: "Research"
 ---
 
+::: {.entry}
+{{< include figures/_definable.md >}}
+
 ## Interests
 
 - **Model theory**, in particular its applications to algebra and (algebraic) geometry.
 - **Continuous logic** and the model theory of metric structures.
 - **Mathematical logic** more broadly.
 - **Automated reasoning and formalisation:** first-order theorem provers (E, Vampire), the TPTP format, checking proof objects, and Lean.
-
-![Tame and wild. The first three sets are definable in the real field: the heart curve $(x^2+y^2-1)^3 = x^2y^3$, the three-leaved rose $(x^2+y^2)^2 = x^3 - 3xy^2$, and a region cut out by two polynomial inequalities. The fourth, the graph of $\sin(1/x)$, crosses the axis infinitely often, so it is not definable in any o-minimal structure.](figures/definable.svg){.mathfig fig-alt="A heart-shaped curve, a three-leaved rose, a shaded region between a circle and a parabola, and the wildly oscillating graph of sine of one over x."}
+:::
 
 ## A map of first-order theories
 
@@ -17,7 +19,7 @@ Classification theory sorts first-order theories by the combinatorial patterns t
 
 ```{=html}
 <div id="theory-map"></div>
-<script src="scripts/theory-map.js" defer></script>
+<script src="/scripts/theory-map.js" defer></script>
 ```
 
 [The regions overlap exactly as the classes do: stable = NIP ∩ simple, and simple = NTP₂ ∩ NSOP₁. Inspired by Gabriel Conant's much more detailed map at [forkinganddividing.com](https://www.forkinganddividing.com).]{.meta}
@@ -32,10 +34,16 @@ Classification theory sorts first-order theories by the combinatorial patterns t
 | Winter 2025/26 | [Quantifier elimination and Hilbert spaces](talks.qmd#quantifier-elimination-and-hilbert-spaces) | Continuous logic |
 | Summer 2025 | [The wave equation and Fourier series](talks.qmd#the-wave-equation-and-fourier-series) | Fourier series |
 
+: {.index}
+
+::: {.entry}
+{{< include figures/_tree.md >}}
+
 ## Writing
 
 - [A complete first-order theory with isomorphism of Borel degree $E_0$](notes/isomorphism-e0.qmd) (preprint, 2026). A complete theory in a countable language whose isomorphism relation on countable models is Borel bireducible with eventual equality $E_0$. This gives an essentially countable, non-smooth example for a question of Hjorth and Kechris. [PDF](files/Isomorphism-E0.pdf?v=2) (14 pages)
 - [The space of smooth $D$-hyperbolic functions](notes/arnold-2002-3.qmd) (2026). A solution of Arnold's Problem 2002-3 on the components of the space of homogeneous functions with indefinite Hessian. [PDF](files/Arnold-2002-3.pdf)
+:::
 
 ## Current project
 

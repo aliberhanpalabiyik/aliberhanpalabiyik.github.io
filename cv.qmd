@@ -4,6 +4,8 @@ title: "Curriculum Vitae"
 
 [Last updated December 2026]{.meta}
 
+![](images/ali.jpg){.portrait fig-alt="Ali Berhan Palabıyık in front of a blackboard"}
+
 ## Education
 
 ::: {.cv-row}
@@ -52,5 +54,3 @@ title: "Curriculum Vitae"
 ## Languages
 
 Turkish (native) · English and German (C1) · learning French and Russian
-
-![The full binary tree. A countable theory is ω-stable exactly when its formulas cannot be split into a tree like this one.](figures/tree.svg){.mathfig fig-alt="A binary tree that branches seven times."}
