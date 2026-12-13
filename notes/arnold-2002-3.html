@@ -32,7 +32,6 @@ ul.task-list li input[type="checkbox"] {
 
 
 <script src="../site_libs/quarto-nav/quarto-nav.js"></script>
-<script src="../site_libs/quarto-nav/headroom.min.js"></script>
 <script src="../site_libs/clipboard/clipboard.min.js"></script>
 <script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
 <script src="../site_libs/quarto-search/fuse.min.js"></script>
@@ -44,22 +43,21 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-3db0d85202dc20f6f7bedf2fddbcccd3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-41cfdcc704b803dd3bd8f347d81a5763.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-3db0d85202dc20f6f7bedf2fddbcccd3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-61e02648c6402907efa29a8149087f68.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-2fd8613b184ece579d12a2c71da79934.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-61e02648c6402907efa29a8149087f68.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
-  "location": "navbar",
+  "location": "sidebar",
   "copy-button": false,
   "collapse-after": 3,
-  "panel-placement": "end",
-  "type": "overlay",
+  "panel-placement": "start",
+  "type": "textbox",
   "limit": 50,
   "keyboard-shortcut": [
     "f",
@@ -81,7 +79,9 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
-<style>html{ scroll-behavior: smooth; }</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<script>document.documentElement.classList.add('js');</script>
 
   <script>window.backupDefine = window.define; window.define = undefined;</script><script src="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.js"></script>
   <script>document.addEventListener("DOMContentLoaded", function () {
@@ -128,9 +128,12 @@ window.Quarto = {
 </script>
 
 <link rel="stylesheet" href="../styles/site.css">
+<meta property="og:title" content="The space of smooth D-hyperbolic functions – Ali Berhan Palabıyık">
+<meta property="og:description" content="For every degree D > 1, two smooth homogeneous functions with indefinite Hessian lie in the same component exactly when their cross indices agree.">
+<meta property="og:site_name" content="Ali Berhan Palabıyık">
 </head>
 
-<body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
+<body class="fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -303,81 +306,28 @@ window.Quarto = {
   </script>
 
 <div id="quarto-search-results"></div>
-  <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
-      <div class="navbar-container container-fluid">
-      <div class="navbar-brand-container mx-auto">
-    <a class="navbar-brand" href="../index.html">
-    <span class="navbar-title">Ali Berhan Palabıyık</span>
-    </a>
-  </div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
-  <span class="navbar-toggler-icon"></span>
-</button>
-          <div class="collapse navbar-collapse" id="navbarCollapse">
-            <ul class="navbar-nav navbar-nav-scroll me-auto">
-  <li class="nav-item">
-    <a class="nav-link" href="../index.html"> 
-<span class="menu-text">Home</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../research.html"> 
-<span class="menu-text">Research</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../projects.html"> 
-<span class="menu-text">Projects</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../talks.html"> 
-<span class="menu-text">Talks</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../blog.html"> 
-<span class="menu-text">Blog</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../notes.html"> 
-<span class="menu-text">Notes</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../cv.html"> 
-<span class="menu-text">CV</span></a>
-  </li>  
-</ul>
-            <ul class="navbar-nav navbar-nav-scroll ms-auto">
-  <li class="nav-item compact">
-    <a class="nav-link" href="https://github.com/aliberhanpalabiyik"> <i class="bi bi-github" role="img" aria-label="GitHub">
-</i> 
-<span class="menu-text"></span></a>
-  </li>  
-  <li class="nav-item compact">
-    <a class="nav-link" href="https://x.com/aliberhann"> <i class="bi bi-twitter-x" role="img" aria-label="X">
-</i> 
-<span class="menu-text"></span></a>
-  </li>  
-  <li class="nav-item compact">
-    <a class="nav-link" href="mailto:s57apala@uni-bonn.de"> <i class="bi bi-envelope" role="img" aria-label="Email">
-</i> 
-<span class="menu-text"></span></a>
-  </li>  
-</ul>
-          </div> <!-- /navcollapse -->
-            <div class="quarto-navbar-tools">
-  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
-</div>
-            <div id="quarto-search" class="" title="Search"></div>
-      </div> <!-- /container-fluid -->
-    </nav>
-</header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
 <!-- sidebar -->
 <!-- margin-sidebar -->
     
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
+<!-- The bar at the top of every page. Edit the semester line and the menu here. -->
+<header class="site-head">
+  <a class="sh-mark" href="../index.html">Ali Berhan <em>Palabıyık</em></a>
+  <span class="sh-where">Bonn · winter 2026/27</span>
+  <nav aria-label="Pages">
+    <a href="../index.html">Index</a>
+    <a href="../research.html">Research</a>
+    <a href="../projects.html">Projects</a>
+    <a href="../talks.html">Talks</a>
+    <a href="../notes.html">Notes</a>
+    <a href="../blog.html">Blog</a>
+    <a href="../cv.html"><span class="long">Curriculum vitae</span><span class="short" aria-hidden="true">CV</span></a>
+  </nav>
+</header>
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -401,7 +351,7 @@ window.Quarto = {
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">December 12, 2026</p>
+      <p class="date">12 December 2026</p>
     </div>
   </div>
   
@@ -415,13 +365,13 @@ window.Quarto = {
 
 <p><a href="../files/Arnold-2002-3.pdf">Download the PDF</a> (19 pages)</p>
 <section id="abstract" class="level2">
-<h2 class="anchored" data-anchor-id="abstract">Abstract</h2>
+<h2 data-anchor-id="abstract">Abstract</h2>
 <p>Arnold’s Problem 2002-3 concerns smooth functions <span class="math inline">r^D F(\theta)</span> on the punctured plane whose Hessian is indefinite everywhere, and asks whether the rotation index of the two null lines of the Hessian determines the connected component. Arnold showed that the index is constant on components and takes infinitely many values, so there are infinitely many components.</p>
 <p>The article proves the converse for smooth profiles: for every fixed real <span class="math inline">D &gt; 1</span>, two such functions lie in the same component if and only if their indices agree. There is exactly one component for each zero count <span class="math inline">2k</span>, <span class="math inline">k \ge 2</span>, with index <span class="math inline">1 - k/2</span>. The proof inverts the phase of <span class="math inline">F' + iDF</span>, which turns the hyperbolicity condition into an open convex set of data.</p>
 <p>All other real degrees are classified as well. For <span class="math inline">D &lt; 0</span> the index takes the values <span class="math inline">1</span> and <span class="math inline">1 + k/2</span>, <span class="math inline">k \ge 1</span>, and determines the component, except that the positive and negative zero-free profiles share index <span class="math inline">1</span>; the same holds for <span class="math inline">0 &lt; D &lt; 1</span>, where only zero-free profiles exist. Every sign-changing component retracts onto a circle of rotations, and every zero-free component is contractible.</p>
 </section>
 <section id="main-results" class="level2">
-<h2 class="anchored" data-anchor-id="main-results">Main results</h2>
+<h2 data-anchor-id="main-results">Main results</h2>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -471,6 +421,23 @@ window.Quarto = {
 </section>
 
 </main> <!-- /main -->
+<!-- The closing block at the foot of every page. -->
+<footer class="site-foot">
+  <div class="sf-in">
+    <div class="sf-contact">
+      <p class="sf-label">Correspondence</p>
+      <p class="sf-mail"><a href="mailto:s57apala@uni-bonn.de">s57apala@uni-bonn.de</a></p>
+      <p class="sf-links"><a href="https://github.com/aliberhanpalabiyik">GitHub</a><a href="https://x.com/aliberhann">X</a><a href="../cv.html">Curriculum vitae</a></p>
+    </div>
+    <div class="sf-colophon">
+      <p>Set in Newsreader and IBM Plex Sans. Built with <a href="https://quarto.org">Quarto</a>.</p>
+      <p>© 2026 Ali Berhan Palabıyık<span class="sf-rev" hidden=""> · Last revised <time></time></span></p>
+      <p class="sf-scheme" hidden=""><a href="#" role="button"><span class="to-dark">Dark paper</span><span class="to-light">Light paper</span></a></p>
+    </div>
+    <span class="qed" aria-hidden="true">∎</span>
+  </div>
+</footer>
+<script src="../scripts/site.js" defer=""></script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right
@@ -521,13 +488,6 @@ window.Quarto = {
       window.document.body.appendChild(container);
     }
     setColorSchemeToggle(hasAlternateSentinel())
-    const icon = "";
-    const anchorJS = new window.AnchorJS();
-    anchorJS.options = {
-      placement: 'right',
-      icon: icon
-    };
-    anchorJS.add('.anchored');
     const isCodeAnnotation = (el) => {
       for (const clz of el.classList) {
         if (clz.startsWith('code-annotation-')) {                     
@@ -996,22 +956,8 @@ window.Quarto = {
   window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
-<footer class="footer">
-  <div class="nav-footer">
-    <div class="nav-footer-left">
-<p>© 2026 Ali Berhan Palabıyık</p>
-</div>   
-    <div class="nav-footer-center">
-<p><span class="qed">∎</span></p>
-</div>
-    <div class="nav-footer-right">
-<p>Built with <a href="https://quarto.org">Quarto</a></p>
-</div>
-  </div>
-</footer>
 
 
 
 
-<script src="../site_libs/quarto-html/zenscroll-min.js"></script>
 </body></html>
