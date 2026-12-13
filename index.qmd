@@ -29,6 +29,7 @@ I am a fifth-semester mathematics student at the University of Bonn. My main int
      The plate name is the one in the matching file in figures/. Leave the first brackets empty for a line without a plate. -->
 
 - [Pl. I](#plate-hopf){.pl} [The Hopf fibration](#plate-hopf){.t} [For fun]{.m}
+- []{.pl} [Turing equivalence is not Borel bounded](notes/turing-borel-bounded.qmd){.t} [Preprint · 2026]{.m}
 - [Pl. II](#plate-tree){.pl} [A complete first-order theory with isomorphism of Borel degree $E_0$](notes/isomorphism-e0.qmd){.t} [Preprint · 2026]{.m}
 - []{.pl} [The space of smooth $D$-hyperbolic functions](notes/arnold-2002-3.qmd){.t} [Article · 2026]{.m}
 - [Pl. III](#plate-lens){.pl} [Whitehead torsion for CW complexes](talks.qmd#whitehead-torsion-for-cw-complexes){.t} [Talk · winter 2026/27]{.m}
