@@ -1,5 +1,5 @@
 ```{=html}
-<figure class="plate" id="plate-snake" data-plate="snake">
+<figure class="mfig" id="fig-snake" data-fig="snake">
 <div class="fig"><svg class="mathsvg" viewBox="0 0 760 340" role="img" aria-label="The snake lemma diagram: two exact rows joined by three vertical maps, with the connecting map drawn as a snake from the kernel of h to the cokernel of f.">
 <defs><marker id="ah-snake" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-ink" d="M0,0 L10,5 L0,10 z"/></marker><marker id="ahc-snake" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-acc" d="M0,0 L10,5 L0,10 z"/></marker></defs>
 <text x="240" y="50" text-anchor="middle"><tspan class="rm">ker </tspan>f</text>
@@ -40,6 +40,6 @@
 <text class="sm" x="572" y="160.0">h</text>
 <path class="acc" d="M602,44 C790,44 790,178.0 602,178.0 L198,178.0 C10,178.0 10,304 188,304" marker-end="url(#ahc-snake)"/>
 </svg></div>
-<figcaption><span class="pl">Pl. X</span><span class="ct">The snake lemma</span><span class="cp">A map between two exact rows gives an exact sequence running from the kernels to the cokernels, joined by the snake.</span></figcaption>
+<figcaption><span class="fn">Figure 10.</span> <span class="ct">The snake lemma.</span> <span class="cp">A map between two exact rows gives an exact sequence running from the kernels to the cokernels, joined by the snake.</span></figcaption>
 </figure>
 ```

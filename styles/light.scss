@@ -1,11 +1,10 @@
 /*-- scss:defaults --*/
-@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..600&display=swap');
-$font-family-sans-serif: "Newsreader", "Iowan Old Style", Georgia, serif;
-$headings-font-family: "Newsreader", "Iowan Old Style", Georgia, serif;
-$headings-font-weight: 400;
-$body-bg: #F8F6F0;
-$body-color: #22221F;
-$primary: #6B2637;
-$link-color: #22221F;
-$border-color: #d9d5ca;
-$font-size-root: 19px;
+$font-family-sans-serif: "Latin Modern", "KaTeX_Main", Georgia, serif;
+$headings-font-family: "Latin Modern", "KaTeX_Main", Georgia, serif;
+$headings-font-weight: 700;
+$body-bg: #FFFFFF;
+$body-color: #111111;
+$primary: #7A2332;
+$link-color: #7A2332;
+$border-color: #C9C9C9;
+$font-size-root: 19.5px;

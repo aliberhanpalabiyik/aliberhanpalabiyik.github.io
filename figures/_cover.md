@@ -1,5 +1,5 @@
 ```{=html}
-<figure class="plate" id="plate-cover" data-plate="cover">
+<figure class="mfig" id="fig-cover" data-fig="cover">
 <div class="fig"><svg class="mathsvg" viewBox="0 0 720 360" role="img" aria-label="An infinite four-valent tree mapping onto a figure eight made of two loops a and b.">
 <defs><marker id="ah-cover" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-ink" d="M0,0 L10,5 L0,10 z"/></marker></defs>
 <path class="acc" style="stroke-width:2.60" d="M190.0,180.0L274.0,180.0 M190.0,180.0L106.0,180.0"/>
@@ -23,6 +23,6 @@
 <circle class="node" cx="590" cy="180" r="4.5"/>
 <text class="sm" x="544" y="122" text-anchor="middle">a</text><text class="sm" x="636" y="122" text-anchor="middle">b</text>
 </svg></div>
-<figcaption><span class="pl">Pl. IV</span><span class="ct">The universal cover of a figure eight</span><span class="cp">An infinite tree with four edges at every vertex: the Cayley graph of the free group on two generators. Horizontal edges wrap around the loop <i>a</i>, vertical edges around the loop <i>b</i>.</span></figcaption>
+<figcaption><span class="fn">Figure 4.</span> <span class="ct">The universal cover of a figure eight.</span> <span class="cp">An infinite tree with four edges at every vertex: the Cayley graph of the free group on two generators. Horizontal edges wrap around the loop <i>a</i>, vertical edges around the loop <i>b</i>.</span></figcaption>
 </figure>
 ```

@@ -8,27 +8,29 @@ All pages are plain text files. Edit them directly on github.com (open the file,
 
 | To change | Edit this file |
 |---|---|
-| Home page text and the index of selected work | `index.qmd` |
+| Home page text and the list of selected work | `index.qmd` |
 | Research interests and talk list | `research.qmd` |
 | Projects | `projects.qmd` |
 | Talk abstracts | `talks.qmd` |
 | CV | `cv.qmd` |
 | Blog intro text | `blog.qmd` |
 | Notes intro text | `notes.qmd` |
-| The bar at the top: menu and the "Bonn · winter 2026/27" line | `_includes/header.html` |
-| The closing block: email, links, colophon | `_includes/footer.html` |
+| The menu at the top | `_includes/header.html` |
+| The line at the foot: email and links | `_includes/footer.html` |
 | Site title and description | `_quarto.yml` |
-| Colours and fonts | the first block of `styles/site.css` (and the matching lines in `styles/light.scss`, `styles/dark.scss`) |
-| The plates (numbered figures with captions) | one file each in `figures/` |
+| Colours | the first block of `styles/site.css` (and the matching lines in `styles/light.scss`, `styles/dark.scss`) |
+| The figures (drawing, number, title, caption) | one file each in `figures/` |
 | The Hopf fibration animation | `scripts/hopf.js` |
 | The map of first-order theories (regions, texts, examples) | `scripts/theory-map.js` |
 | The "page not found" page | `404.qmd` |
 
-## Plates
+The text is set in Latin Modern, the typeface of LaTeX, so that it matches the formulas. The font files are in `fonts/`.
 
-Every figure on the site is a plate: a drawing with a number, a title and a caption, kept in its own file in `figures/` (for example `figures/_lens.md`). The number, title and caption are the three `<span>`s at the bottom of that file.
+## Figures
 
-To show a plate beside some text, wrap the text in an entry and put the plate first:
+Every figure is kept in its own file in `figures/` (for example `figures/_lens.md`). Its number, title and caption are the three `<span>`s at the bottom of that file.
+
+To show a figure beside some text, wrap the text in an entry and put the figure first:
 
 ```
 ::: {.entry}
@@ -40,15 +42,15 @@ Text.
 :::
 ```
 
-On wide screens the plate sits in the right-hand column; on a phone it follows the text.
+On wide screens the figure sits in the right-hand margin; on a phone it follows the text.
 
-The home page index is a plain list in `index.qmd`. Each line has the form
+The list of selected work on the home page is a plain list in `index.qmd`. Each line has the form
 
 ```
-- [Pl. III](#plate-lens){.pl} [Title](link){.t} [Talk · winter 2026/27]{.m}
+- [Title](link){.t} [fig. 3](#fig-lens){.ref} [winter 2026/27]{.m}
 ```
 
-Pointing at a line shows its plate on the right. For a line without a plate, leave the first pair of brackets empty: `[]{.pl}`. A new plate also needs an `include` line in the list of plates at the bottom of `index.qmd`.
+Pointing at a line shows its figure on the right. For a line without a figure, leave the middle part out. A new figure also needs an `include` line in the list of figures at the bottom of `index.qmd`.
 
 Math works anywhere with LaTeX: `$\omega$-stable` inline, `$$ ... $$` for displayed formulas.
 
