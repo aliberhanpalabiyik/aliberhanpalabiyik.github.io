@@ -37,8 +37,9 @@ This semester (winter 2026/27) I am taking Measure Theory and Probability Theory
 Writing
 :::
 
+- [Turing equivalence is not Borel bounded](notes/turing-borel-bounded.qmd){.t} [preprint, 2026]{.m}
 - [A complete first-order theory with isomorphism of Borel degree $E_0$](notes/isomorphism-e0.qmd){.t} [fig. 2](#fig-tree){.ref} [preprint, 2026]{.m}
-- [The space of smooth $D$-hyperbolic functions](notes/arnold-2002-3.qmd){.t} [2026]{.m}
+- [The space of smooth $D$-hyperbolic functions](notes/arnold-2002-3.qmd){.t} [article, 2026]{.m}
 
 ::: {.kind}
 Talks

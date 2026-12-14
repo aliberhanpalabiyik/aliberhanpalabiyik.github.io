@@ -10,7 +10,11 @@ categories: [preprint]
 ::: {.entry}
 {{< include ../figures/_tree.md >}}
 
-[Download the PDF](../files/Isomorphism-E0.pdf?v=2) (14 pages)
+[Download the PDF](../files/Isomorphism-E0.pdf?v=5) (14 pages)
+
+[Lean 4 formalization on GitHub](https://github.com/aliberhanpalabiyik/essentially-countable-isomorphism-relations-of-first-order-theories). It proves the main theorem and the two corollaries of Section 10, and its README says what is formalized and what is not.
+
+[Declaration of generative AI use: during the preparation of this work the author used GPT 6.2 Sol (OpenAI) and Claude Opus 5.5 (Anthropic) for assistance with the development of the construction and the proofs, and with drafting, checking and formatting the manuscript. These tools are not authors. The author reviewed and edited all content and takes full responsibility for the accuracy and correctness of this article.]{.meta}
 
 ## Abstract
 
@@ -23,4 +27,4 @@ Hjorth and Kechris asked whether the isomorphism relation of a first-order theor
 
 The broader problem of which Borel equivalence relations occur as isomorphism relations of first-order theories remains open, and the construction says nothing about $E_\infty$. The theory is unstable, so the question of an $\omega$-stable example is also left open.
 
-[Revised manuscript of 12 December 2026, a draft for independent verification. Declaration of generative AI use: during the preparation of this work the author used GPT 6.2 Sol (OpenAI) and Claude Opus 5.5 (Anthropic) for assistance with the development of the construction and the proofs, and with drafting, checking and formatting the manuscript. These tools are not authors. The author reviewed and edited all content and takes full responsibility for the accuracy and correctness of this article.]{.meta}
+[Revised manuscript of 12 December 2026, a draft for independent verification.]{.meta}

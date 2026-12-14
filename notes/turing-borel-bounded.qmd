@@ -1,0 +1,26 @@
+---
+title: "Turing equivalence is not Borel bounded"
+author: "Ali Berhan Palabıyık"
+subtitle: "Preprint. Countable Borel equivalence relations, Borel boundedness and Borel determinacy"
+description: "A ZFC proof that Turing equivalence, and hence the universal countable Borel equivalence relation, is not Borel bounded, answering a question of Boykin and Jackson."
+date: 2026-12-13
+categories: [preprint]
+---
+
+::: {.entry}
+{{< include ../figures/_tree.md >}}
+
+[Download the PDF](../files/Turing-Borel-Bounded.pdf?v=2) (9 pages)
+
+[Declaration of generative AI use: during the preparation of this work the author used GPT 6.2 Sol (OpenAI) and Claude Opus 5.5 (Anthropic) for assistance with the development of the construction and the proofs, and with drafting, checking and formatting the manuscript. These tools are not authors. The author reviewed and edited all content and takes full responsibility for the accuracy and correctness of this article.]{.meta}
+
+## Abstract
+
+Boykin and Jackson asked whether every countable Borel equivalence relation is Borel bounded. We give a negative answer in $\mathsf{ZFC}$. We prove that every Borel homomorphism from Turing equivalence to eventual equality on Baire space is eventually bounded by a single function on a Turing cone. It follows that neither Turing equivalence nor the universal countable Borel equivalence relation $E_\infty$ is Borel bounded. The argument uses a Bernoulli shift, Borel determinacy and a simultaneous construction of two arrays of finite sets.
+:::
+
+## Scope
+
+Boykin and Jackson introduced Borel boundedness in *Borel boundedness and the lattice rounding property* (2007), proved that every hyperfinite Borel equivalence relation is Borel bounded, and asked whether every countable Borel equivalence relation is. Thomas obtained the conclusion for Turing equivalence under Martin's conjecture. The argument here replaces Martin's conjecture by Martin's Borel determinacy theorem, so the result is a theorem of $\mathsf{ZFC}$.
+
+[Manuscript of 13 December 2026.]{.meta}
