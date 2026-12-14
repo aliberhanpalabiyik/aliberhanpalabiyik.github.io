@@ -9,8 +9,8 @@ body-classes: home
 <h1 class="name">Ali Berhan Palabıyık</h1>
 ```
 
-:::::: {.cover}
-::::: {.left}
+:::::: {.entry}
+{{< include figures/_hopf.md >}}
 
 ::: {.who}
 BSc student in mathematics, University of Bonn\
@@ -24,73 +24,45 @@ At Bonn I have taken the logic sequence from Introduction to Mathematical Logic 
 
 This semester (winter 2026/27) I am taking Measure Theory and Probability Theory, along with two seminars: one on homotopy theory and one on the representation theory of quivers. I am also working on the Practical Project in Mathematical Logic on autoformalisation into first-order logic.
 :::
+::::::
+
+:::::: {.entry}
+{{< include figures/_snake.md >}}
 
 :::: {.idx}
 ```{=html}
 <h2 id="selected-work">Selected work</h2>
 ```
 
-<!-- One line per piece of work:  - [Title](link){.t} [fig. 3](#fig-name){.ref} [date]{.m}
-     The figure name is the one in the matching file in figures/. Leave the middle part out for a line without a figure. -->
+<!-- One line per piece of work:  - [Title](link){.t} [date]{.m} -->
 
 ::: {.kind}
 Writing
 :::
 
 - [Turing equivalence is not Borel bounded](notes/turing-borel-bounded.qmd){.t} [preprint, 2026]{.m}
-- [A complete first-order theory with isomorphism of Borel degree $E_0$](notes/isomorphism-e0.qmd){.t} [fig. 2](#fig-tree){.ref} [preprint, 2026]{.m}
+- [A complete first-order theory with isomorphism of Borel degree $E_0$](notes/isomorphism-e0.qmd){.t} [preprint, 2026]{.m}
 - [The space of smooth $D$-hyperbolic functions](notes/arnold-2002-3.qmd){.t} [article, 2026]{.m}
 
 ::: {.kind}
 Talks
 :::
 
-- [Coxeter functors and preprojective and preinjective representations](talks.qmd#coxeter-functors-and-preprojective-and-preinjective-representations){.t} [fig. 5](#fig-dynkin){.ref} [winter 2026/27]{.m}
-- [Finitely dominated spaces](talks.qmd#finitely-dominated-spaces){.t} [fig. 4](#fig-cover){.ref} [December 2026]{.m}
-- [Whitehead torsion for CW complexes](talks.qmd#whitehead-torsion-for-cw-complexes){.t} [fig. 3](#fig-lens){.ref} [winter 2026/27]{.m}
-- [Quantifier elimination and Hilbert spaces](talks.qmd#quantifier-elimination-and-hilbert-spaces){.t} [fig. 7](#fig-projection){.ref} [winter 2025/26]{.m}
-- [The wave equation and Fourier series](talks.qmd#the-wave-equation-and-fourier-series){.t} [fig. 8](#fig-string){.ref} [summer 2025]{.m}
+- [Coxeter functors and preprojective and preinjective representations](talks.qmd#coxeter-functors-and-preprojective-and-preinjective-representations){.t} [winter 2026/27]{.m}
+- [Finitely dominated spaces](talks.qmd#finitely-dominated-spaces){.t} [December 2026]{.m}
+- [Whitehead torsion for CW complexes](talks.qmd#whitehead-torsion-for-cw-complexes){.t} [winter 2026/27]{.m}
+- [Quantifier elimination and Hilbert spaces](talks.qmd#quantifier-elimination-and-hilbert-spaces){.t} [winter 2025/26]{.m}
+- [The wave equation and Fourier series](talks.qmd#the-wave-equation-and-fourier-series){.t} [summer 2025]{.m}
 
 ::: {.kind}
 Project
 :::
 
-- [Autoformalisation in first-order logic](projects.qmd){.t} [fig. 6](#fig-pipeline){.ref} [ongoing]{.m}
-
-::: {.kind}
-For fun
-:::
-
-- [The Hopf fibration](#fig-hopf){.t} [fig. 1](#fig-hopf){.ref}
+- [Autoformalisation in first-order logic](projects.qmd){.t} [ongoing]{.m}
 ::::
 
 ::: {.after-idx}
 Away from mathematics I play bass and piano. I read philosophy, Russian and French literature, and in Turkish Sait Faik Abasıyanık and Oğuz Atay.
 :::
 
-:::::
-
-::::: {.right}
-:::: {.stage}
-```{=html}
-<h2 class="figs-h" id="figures">Figures</h2>
-```
-
-{{< include figures/_hopf.md >}}
-
-{{< include figures/_tree.md >}}
-
-{{< include figures/_lens.md >}}
-
-{{< include figures/_cover.md >}}
-
-{{< include figures/_dynkin.md >}}
-
-{{< include figures/_pipeline.md >}}
-
-{{< include figures/_projection.md >}}
-
-{{< include figures/_string.md >}}
-::::
-:::::
 ::::::

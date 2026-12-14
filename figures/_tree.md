@@ -257,6 +257,6 @@
 <path d="M706.5,41.0 C706.5,27.0 703.8,28.0 703.8,14.0" stroke-width="0.79" stroke-opacity="0.46"/>
 <path d="M706.5,41.0 C706.5,27.0 709.2,28.0 709.2,14.0" stroke-width="0.79" stroke-opacity="0.46"/>
 </svg></div>
-<figcaption><span class="fn">Figure 2.</span> <span class="ct">The full binary tree.</span> <span class="cp">Its infinite branches form Cantor space, where eventual equality <i>E</i><sub>0</sub> lives. A countable theory is ω-stable exactly when its formulas cannot be split into a tree like this one.</span></figcaption>
+<figcaption><span class="fn">Figure 4.</span> <span class="ct">The full binary tree.</span> <span class="cp">Its infinite branches form Cantor space, where eventual equality <i>E</i><sub>0</sub> lives. A countable theory is ω-stable exactly when its formulas cannot be split into a tree like this one.</span></figcaption>
 </figure>
 ```

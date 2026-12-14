@@ -47,10 +47,10 @@ On wide screens the figure sits in the right-hand margin; on a phone it follows 
 The list of selected work on the home page is a plain list in `index.qmd`. Each line has the form
 
 ```
-- [Title](link){.t} [fig. 3](#fig-lens){.ref} [winter 2026/27]{.m}
+- [Title](link){.t} [winter 2026/27]{.m}
 ```
 
-Pointing at a line shows its figure on the right. For a line without a figure, leave the middle part out. A new figure also needs an `include` line in the list of figures at the bottom of `index.qmd`.
+The figures are numbered in the order of the pages: home, Research, Projects, Talks. A new figure takes the next free number.
 
 Math works anywhere with LaTeX: `$\omega$-stable` inline, `$$ ... $$` for displayed formulas.
 

@@ -23,6 +23,6 @@
 <circle class="node" cx="590" cy="180" r="4.5"/>
 <text class="sm" x="544" y="122" text-anchor="middle">a</text><text class="sm" x="636" y="122" text-anchor="middle">b</text>
 </svg></div>
-<figcaption><span class="fn">Figure 4.</span> <span class="ct">The universal cover of a figure eight.</span> <span class="cp">An infinite tree with four edges at every vertex: the Cayley graph of the free group on two generators. Horizontal edges wrap around the loop <i>a</i>, vertical edges around the loop <i>b</i>.</span></figcaption>
+<figcaption><span class="fn">Figure 7.</span> <span class="ct">The universal cover of a figure eight.</span> <span class="cp">An infinite tree with four edges at every vertex: the Cayley graph of the free group on two generators. Horizontal edges wrap around the loop <i>a</i>, vertical edges around the loop <i>b</i>.</span></figcaption>
 </figure>
 ```

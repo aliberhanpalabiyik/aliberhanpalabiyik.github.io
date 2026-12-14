@@ -72,6 +72,6 @@
 <circle class="node" cx="686" cy="130" r="5"/>
 <circle class="node" cx="566" cy="100" r="5"/>
 </svg></div>
-<figcaption><span class="fn">Figure 5.</span> <span class="ct">The Dynkin diagrams of types A, D and E.</span> <span class="cp">By Gabriel’s theorem, a connected quiver has only finitely many indecomposable representations exactly when its underlying graph is one of these.</span></figcaption>
+<figcaption><span class="fn">Figure 6.</span> <span class="ct">The Dynkin diagrams of types A, D and E.</span> <span class="cp">By Gabriel’s theorem, a connected quiver has only finitely many indecomposable representations exactly when its underlying graph is one of these.</span></figcaption>
 </figure>
 ```

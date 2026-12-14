@@ -12,6 +12,8 @@ categories: [preprint]
 
 [Download the PDF](../files/Turing-Borel-Bounded.pdf?v=2) (9 pages)
 
+[Lean 4 formalization on GitHub](https://github.com/aliberhanpalabiyik/Turing-equivalence-is-not-Borel-bounded).
+
 [Declaration of generative AI use: during the preparation of this work the author used GPT 6.2 Sol (OpenAI) and Claude Opus 5.5 (Anthropic) for assistance with the development of the construction and the proofs, and with drafting, checking and formatting the manuscript. These tools are not authors. The author reviewed and edited all content and takes full responsibility for the accuracy and correctness of this article.]{.meta}
 
 ## Abstract
