@@ -49,9 +49,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-61e02648c6402907efa29a8149087f68.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-2fd8613b184ece579d12a2c71da79934.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-61e02648c6402907efa29a8149087f68.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-98beaa6b7c4e0556c94bc7822c6722c8.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-c006e6d043b79366749b9b4cdb0dbd6a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-98beaa6b7c4e0556c94bc7822c6722c8.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -102,8 +102,7 @@ ul.task-list li input[type="checkbox"] {
     }
   });
   </script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="preload" href="./fonts/LM-regular.woff2" as="font" type="font/woff2" crossorigin="">
 <script>document.documentElement.classList.add('js');</script>
 
   <script>window.backupDefine = window.define; window.define = undefined;</script><script src="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.js"></script>
@@ -337,18 +336,16 @@ window.Quarto = {
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
-<!-- The bar at the top of every page. Edit the semester line and the menu here. -->
+<!-- The line at the top of every page. Edit the menu here. -->
 <header class="site-head">
-  <a class="sh-mark" href="./index.html">Ali Berhan <em>Palabıyık</em></a>
-  <span class="sh-where">Bonn · winter 2026/27</span>
+  <a class="sh-name" href="./index.html">Ali Berhan Palabıyık</a>
   <nav aria-label="Pages">
-    <a href="./index.html">Index</a>
     <a href="./research.html">Research</a>
     <a href="./projects.html">Projects</a>
     <a href="./talks.html">Talks</a>
     <a href="./notes.html">Notes</a>
     <a href="./blog.html">Blog</a>
-    <a href="./cv.html"><span class="long">Curriculum vitae</span><span class="short" aria-hidden="true">CV</span></a>
+    <a href="./cv.html">CV</a>
   </nav>
 </header>
 
@@ -372,7 +369,7 @@ window.Quarto = {
 
 
 <div class="entry">
-<figure class="plate figure" id="plate-snake" data-plate="snake">
+<figure class="mfig figure" id="fig-snake" data-fig="snake">
 <div class="fig"><svg class="mathsvg" viewbox="0 0 760 340" role="img" aria-label="The snake lemma diagram: two exact rows joined by three vertical maps, with the connecting map drawn as a snake from the kernel of h to the cokernel of f.">
 <defs><marker id="ah-snake" viewbox="0 0 10 10" refx="8.5" refy="5" markerwidth="7" markerheight="7" orient="auto-start-reverse"><path class="mk-ink" d="M0,0 L10,5 L0,10 z"></path></marker><marker id="ahc-snake" viewbox="0 0 10 10" refx="8.5" refy="5" markerwidth="7" markerheight="7" orient="auto-start-reverse"><path class="mk-acc" d="M0,0 L10,5 L0,10 z"></path></marker></defs>
 <text x="240" y="50" text-anchor="middle"><tspan class="rm">ker </tspan>f</text>
@@ -413,7 +410,7 @@ window.Quarto = {
 <text class="sm" x="572" y="160.0">h</text>
 <path class="acc" d="M602,44 C790,44 790,178.0 602,178.0 L198,178.0 C10,178.0 10,304 188,304" marker-end="url(#ahc-snake)"></path>
 </svg></div>
-<figcaption><span class="pl">Pl. X</span><span class="ct">The snake lemma</span><span class="cp">A map between two exact rows gives an exact sequence running from the kernels to the cokernels, joined by the snake.</span></figcaption>
+<figcaption><span class="fn">Figure 10.</span> <span class="ct">The snake lemma.</span> <span class="cp">A map between two exact rows gives an exact sequence running from the kernels to the cokernels, joined by the snake.</span></figcaption>
 </figure>
 <div class="empty-note">
 <p>Nothing here yet. The first post is on its way.</p>
@@ -430,20 +427,11 @@ window.Quarto = {
 
 
 </main> <!-- /main -->
-<!-- The closing block at the foot of every page. -->
+<!-- The line at the foot of every page. -->
 <footer class="site-foot">
   <div class="sf-in">
-    <div class="sf-contact">
-      <p class="sf-label">Correspondence</p>
-      <p class="sf-mail"><a href="mailto:s57apala@uni-bonn.de">s57apala@uni-bonn.de</a></p>
-      <p class="sf-links"><a href="https://github.com/aliberhanpalabiyik">GitHub</a><a href="https://x.com/aliberhann">X</a><a href="./cv.html">Curriculum vitae</a></p>
-    </div>
-    <div class="sf-colophon">
-      <p>Set in Newsreader and IBM Plex Sans. Built with <a href="https://quarto.org">Quarto</a>.</p>
-      <p>© 2026 Ali Berhan Palabıyık<span class="sf-rev" hidden=""> · Last revised <time></time></span></p>
-      <p class="sf-scheme" hidden=""><a href="#" role="button"><span class="to-dark">Dark paper</span><span class="to-light">Light paper</span></a></p>
-    </div>
-    <span class="qed" aria-hidden="true">∎</span>
+    <p><a href="mailto:s57apala@uni-bonn.de">s57apala@uni-bonn.de</a>, <a href="https://github.com/aliberhanpalabiyik">GitHub</a>, <a href="https://x.com/aliberhann">X</a></p>
+    <p class="sf-right"><span class="sf-rev" hidden="">Last updated <time></time></span><a class="sf-scheme" href="#" role="button" hidden=""><span class="to-dark">Dark mode</span><span class="to-light">Light mode</span></a><span class="qed" aria-hidden="true">∎</span></p>
   </div>
 </footer>
 <script src="./scripts/site.js" defer=""></script>

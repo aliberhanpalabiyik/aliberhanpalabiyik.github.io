@@ -47,9 +47,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-61e02648c6402907efa29a8149087f68.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-2fd8613b184ece579d12a2c71da79934.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-61e02648c6402907efa29a8149087f68.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-98beaa6b7c4e0556c94bc7822c6722c8.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-c006e6d043b79366749b9b4cdb0dbd6a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-98beaa6b7c4e0556c94bc7822c6722c8.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -77,8 +77,7 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="preload" href="./fonts/LM-regular.woff2" as="font" type="font/woff2" crossorigin="">
 <script>document.documentElement.classList.add('js');</script>
 
 
@@ -268,18 +267,16 @@ ul.task-list li input[type="checkbox"] {
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
-<!-- The bar at the top of every page. Edit the semester line and the menu here. -->
+<!-- The line at the top of every page. Edit the menu here. -->
 <header class="site-head">
-  <a class="sh-mark" href="./index.html">Ali Berhan <em>Palabıyık</em></a>
-  <span class="sh-where">Bonn · winter 2026/27</span>
+  <a class="sh-name" href="./index.html">Ali Berhan Palabıyık</a>
   <nav aria-label="Pages">
-    <a href="./index.html">Index</a>
     <a href="./research.html">Research</a>
     <a href="./projects.html">Projects</a>
     <a href="./talks.html">Talks</a>
     <a href="./notes.html">Notes</a>
     <a href="./blog.html">Blog</a>
-    <a href="./cv.html"><span class="long">Curriculum vitae</span><span class="short" aria-hidden="true">CV</span></a>
+    <a href="./cv.html">CV</a>
   </nav>
 </header>
 
@@ -303,13 +300,13 @@ ul.task-list li input[type="checkbox"] {
 
 
 <div class="entry">
-<figure class="plate figure" id="plate-pipeline" data-plate="pipeline">
+<figure class="mfig figure" id="fig-pipeline" data-fig="pipeline">
 <div class="fig"><svg class="mathsvg pipe" viewbox="0 0 360 430" role="img" aria-label="Pipeline: mathematical text, then TPTP formalisation, then the provers E and Vampire, then a proof object, then a trusted checker. An arrow loops back from the provers to the TPTP file."><defs><marker id="ah-pipe" viewbox="0 0 10 10" refx="8.5" refy="5" markerwidth="7" markerheight="7" orient="auto-start-reverse"><path class="mk-ink" d="M0,0 L10,5 L0,10 z"></path></marker><marker id="ahc-pipe" viewbox="0 0 10 10" refx="8.5" refy="5" markerwidth="7" markerheight="7" orient="auto-start-reverse"><path class="mk-acc" d="M0,0 L10,5 L0,10 z"></path></marker></defs><text class="rm" x="150" y="47" text-anchor="middle">Mathematical text</text><path class="ink" d="M150,64 L150,104" marker-end="url(#ah-pipe)"></path><text class="rm" x="150" y="133" text-anchor="middle">TPTP file</text><path class="ink" d="M150,150 L150,190" marker-end="url(#ah-pipe)"></path><text class="rm" x="150" y="219" text-anchor="middle">E / Vampire</text><path class="ink" d="M150,236 L150,276" marker-end="url(#ah-pipe)"></path><text class="rm" x="150" y="305" text-anchor="middle">Proof object</text><path class="ink" d="M150,322 L150,362" marker-end="url(#ah-pipe)"></path><text class="rm" x="150" y="391" text-anchor="middle">Trusted checker</text><path class="acc" d="M214,212 C300,212 300,126 208,126" marker-end="url(#ahc-pipe)"></path><text class="sm" x="290" y="175.0" style="fill:var(--accent)">repair</text></svg></div>
-<figcaption><span class="pl">Pl. VI</span><span class="ct">From text to checked proof</span><span class="cp">An AI writes the formalisation and repairs it using the provers’ error messages.</span></figcaption>
+<figcaption><span class="fn">Figure 6.</span> <span class="ct">From text to checked proof.</span> <span class="cp">An AI writes the formalisation and repairs it using the provers’ error messages.</span></figcaption>
 </figure>
 <section id="autoformalisation-in-first-order-logic" class="level3">
 <h3 data-anchor-id="autoformalisation-in-first-order-logic">Autoformalisation in first-order logic</h3>
-<p><span class="meta">Practical Project in Mathematical Logic · Prof.&nbsp;Peter Koepke · University of Bonn · winter 2026/27, ongoing</span></p>
+<p><span class="meta">Practical Project in Mathematical Logic, Prof.&nbsp;Peter Koepke, University of Bonn, winter 2026/27, ongoing</span></p>
 <p>Lean-based autoformalisation has changed parts of mathematics. This project studies the same idea in the simpler setting of first-order logic. Mathematical texts are autoformalised into <a href="https://www.tptp.org">TPTP</a>, proved with the automated provers E and Vampire, and the resulting proof objects are checked by a trusted re-checker.</p>
 <p>I am helping to build an interactive proof system in which an AI writes formalisations and repairs them in an error-correction loop. Two trust questions guide the work:</p>
 <ol type="1">
@@ -322,20 +319,11 @@ ul.task-list li input[type="checkbox"] {
 
 
 </main> <!-- /main -->
-<!-- The closing block at the foot of every page. -->
+<!-- The line at the foot of every page. -->
 <footer class="site-foot">
   <div class="sf-in">
-    <div class="sf-contact">
-      <p class="sf-label">Correspondence</p>
-      <p class="sf-mail"><a href="mailto:s57apala@uni-bonn.de">s57apala@uni-bonn.de</a></p>
-      <p class="sf-links"><a href="https://github.com/aliberhanpalabiyik">GitHub</a><a href="https://x.com/aliberhann">X</a><a href="./cv.html">Curriculum vitae</a></p>
-    </div>
-    <div class="sf-colophon">
-      <p>Set in Newsreader and IBM Plex Sans. Built with <a href="https://quarto.org">Quarto</a>.</p>
-      <p>© 2026 Ali Berhan Palabıyık<span class="sf-rev" hidden=""> · Last revised <time></time></span></p>
-      <p class="sf-scheme" hidden=""><a href="#" role="button"><span class="to-dark">Dark paper</span><span class="to-light">Light paper</span></a></p>
-    </div>
-    <span class="qed" aria-hidden="true">∎</span>
+    <p><a href="mailto:s57apala@uni-bonn.de">s57apala@uni-bonn.de</a>, <a href="https://github.com/aliberhanpalabiyik">GitHub</a>, <a href="https://x.com/aliberhann">X</a></p>
+    <p class="sf-right"><span class="sf-rev" hidden="">Last updated <time></time></span><a class="sf-scheme" href="#" role="button" hidden=""><span class="to-dark">Dark mode</span><span class="to-light">Light mode</span></a><span class="qed" aria-hidden="true">∎</span></p>
   </div>
 </footer>
 <script src="./scripts/site.js" defer=""></script>

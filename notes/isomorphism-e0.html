@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-61e02648c6402907efa29a8149087f68.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-2fd8613b184ece579d12a2c71da79934.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-61e02648c6402907efa29a8149087f68.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-98beaa6b7c4e0556c94bc7822c6722c8.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-c006e6d043b79366749b9b4cdb0dbd6a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-98beaa6b7c4e0556c94bc7822c6722c8.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -80,8 +80,7 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="preload" href="../fonts/LM-regular.woff2" as="font" type="font/woff2" crossorigin="">
 <script>document.documentElement.classList.add('js');</script>
 
   <script>window.backupDefine = window.define; window.define = undefined;</script><script src="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.js"></script>
@@ -315,18 +314,16 @@ window.Quarto = {
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
-<!-- The bar at the top of every page. Edit the semester line and the menu here. -->
+<!-- The line at the top of every page. Edit the menu here. -->
 <header class="site-head">
-  <a class="sh-mark" href="../index.html">Ali Berhan <em>Palabıyık</em></a>
-  <span class="sh-where">Bonn · winter 2026/27</span>
+  <a class="sh-name" href="../index.html">Ali Berhan Palabıyık</a>
   <nav aria-label="Pages">
-    <a href="../index.html">Index</a>
     <a href="../research.html">Research</a>
     <a href="../projects.html">Projects</a>
     <a href="../talks.html">Talks</a>
     <a href="../notes.html">Notes</a>
     <a href="../blog.html">Blog</a>
-    <a href="../cv.html"><span class="long">Curriculum vitae</span><span class="short" aria-hidden="true">CV</span></a>
+    <a href="../cv.html">CV</a>
   </nav>
 </header>
 
@@ -371,7 +368,7 @@ window.Quarto = {
 
 
 <div class="entry">
-<figure class="plate figure" id="plate-tree" data-plate="tree">
+<figure class="mfig figure" id="fig-tree" data-fig="tree">
 <div class="fig"><svg class="mathsvg" role="img" aria-label="A binary tree that branches seven times." viewbox="0 0 720 215" fill="none" stroke-linecap="round" style="stroke:var(--accent)">
 <circle cx="360.0" cy="203" r="3.2" stroke="none" style="fill:var(--accent)"></circle>
 <path d="M360.0,203.0 C360.0,189.0 184.0,190.0 184.0,176.0" stroke-width="2.60" stroke-opacity="1.00"></path>
@@ -629,7 +626,7 @@ window.Quarto = {
 <path d="M706.5,41.0 C706.5,27.0 703.8,28.0 703.8,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
 <path d="M706.5,41.0 C706.5,27.0 709.2,28.0 709.2,14.0" stroke-width="0.79" stroke-opacity="0.46"></path>
 </svg></div>
-<figcaption><span class="pl">Pl. II</span><span class="ct">The full binary tree</span><span class="cp">Its infinite branches form Cantor space, where eventual equality <i>E</i><sub>0</sub> lives. A countable theory is ω-stable exactly when its formulas cannot be split into a tree like this one.</span></figcaption>
+<figcaption><span class="fn">Figure 2.</span> <span class="ct">The full binary tree.</span> <span class="cp">Its infinite branches form Cantor space, where eventual equality <i>E</i><sub>0</sub> lives. A countable theory is ω-stable exactly when its formulas cannot be split into a tree like this one.</span></figcaption>
 </figure>
 <p><a href="../files/Isomorphism-E0.pdf?v=5">Download the PDF</a> (14 pages)</p>
 <p><a href="https://github.com/aliberhanpalabiyik/essentially-countable-isomorphism-relations-of-first-order-theories">Lean 4 formalization on GitHub</a>. It proves the main theorem and the two corollaries of Section 10, and its README says what is formalized and what is not.</p>
@@ -649,20 +646,11 @@ window.Quarto = {
 </section>
 
 </main> <!-- /main -->
-<!-- The closing block at the foot of every page. -->
+<!-- The line at the foot of every page. -->
 <footer class="site-foot">
   <div class="sf-in">
-    <div class="sf-contact">
-      <p class="sf-label">Correspondence</p>
-      <p class="sf-mail"><a href="mailto:s57apala@uni-bonn.de">s57apala@uni-bonn.de</a></p>
-      <p class="sf-links"><a href="https://github.com/aliberhanpalabiyik">GitHub</a><a href="https://x.com/aliberhann">X</a><a href="../cv.html">Curriculum vitae</a></p>
-    </div>
-    <div class="sf-colophon">
-      <p>Set in Newsreader and IBM Plex Sans. Built with <a href="https://quarto.org">Quarto</a>.</p>
-      <p>© 2026 Ali Berhan Palabıyık<span class="sf-rev" hidden=""> · Last revised <time></time></span></p>
-      <p class="sf-scheme" hidden=""><a href="#" role="button"><span class="to-dark">Dark paper</span><span class="to-light">Light paper</span></a></p>
-    </div>
-    <span class="qed" aria-hidden="true">∎</span>
+    <p><a href="mailto:s57apala@uni-bonn.de">s57apala@uni-bonn.de</a>, <a href="https://github.com/aliberhanpalabiyik">GitHub</a>, <a href="https://x.com/aliberhann">X</a></p>
+    <p class="sf-right"><span class="sf-rev" hidden="">Last updated <time></time></span><a class="sf-scheme" href="#" role="button" hidden=""><span class="to-dark">Dark mode</span><span class="to-light">Light mode</span></a><span class="qed" aria-hidden="true">∎</span></p>
   </div>
 </footer>
 <script src="../scripts/site.js" defer=""></script>

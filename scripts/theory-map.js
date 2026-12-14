@@ -33,22 +33,22 @@
   };
   // example theories: [x, y, text]
   const EXAMPLES = [
-    [34, 72, 'ω-free PAC fields · generic bilinear forms'],
-    [34, 232, 'random graph · pseudofinite fields · ACFA'],
+    [34, 72, 'ω-free PAC fields, generic bilinear forms'],
+    [34, 232, 'random graph, pseudofinite fields, ACFA'],
     [390, 232, 'ultraproducts of ' + Qp],
-    [390, 372, Qp + ' · ACVF · Presburger arithmetic'],
-    [108, 348, 'separably closed fields · free groups'],
+    [390, 372, Qp + ', ACVF, Presburger arithmetic'],
+    [108, 348, 'separably closed fields, free groups'],
     [170, 416, '(ℤ, +)'],
     [146, 460, 'DCF₀'],
-    [74, 526, 'ACF · vector spaces · infinite sets'],
-    [402, 526, 'RCF · (ℚ, <)']
+    [74, 526, 'ACF, vector spaces, infinite sets'],
+    [402, 526, 'RCF, (ℚ, <)']
   ];
   const DEFAULT = ['A map of first-order theories', 'Point at a region, or tap it, to see what it means and which tiles belong to it. Darker tiles lie in more classes.'];
   const OUTSIDE = ['Everything else', 'Peano arithmetic and ZFC can encode every one of these combinatorial patterns, so they lie outside every region.'];
 
   let svg = '<svg viewBox="0 0 800 600" role="img" aria-label="A map of classes of first-order theories: stable, simple, NIP, NTP2 and NSOP1, with example theories in each region.">';
   svg += '<rect class="tm-universe" data-key="outside" x="' + X[0] + '" y="' + Y[0] + '" width="' + (X[3] - X[0]) + '" height="' + (Y[3] - Y[0]) + '" rx="10"/>';
-  svg += '<text class="tm-ex" x="766" y="48" text-anchor="end">Peano arithmetic · ZFC</text>';
+  svg += '<text class="tm-ex" x="766" y="48" text-anchor="end">Peano arithmetic, ZFC</text>';
   for (const id in TILES) {
     const t = TILES[id];
     svg += '<rect class="tm-tile tm-s' + t[4] + '" data-tile="' + id + '" data-key="' + t[5] + '" tabindex="0" x="' + (t[0] + 2) + '" y="' + (t[1] + 2) + '" width="' + (t[2] - t[0] - 4) + '" height="' + (t[3] - t[1] - 4) + '" rx="8"/>';
