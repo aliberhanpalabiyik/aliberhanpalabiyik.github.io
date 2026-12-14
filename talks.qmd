@@ -7,7 +7,7 @@ title: "Talks"
 
 ### Coxeter functors and preprojective and preinjective representations
 
-[Seminar on the representation theory of quivers (Prof. Jan Schröer) · University of Bonn · winter 2026/27]{.meta}
+[Seminar on the representation theory of quivers (Prof. Jan Schröer), University of Bonn, winter 2026/27]{.meta}
 
 Coxeter functors, the properties of preprojective and preinjective representations, and examples.
 :::
@@ -17,7 +17,7 @@ Coxeter functors, the properties of preprojective and preinjective representatio
 
 ### Finitely dominated spaces
 
-[Homotopy theory seminar (Prof. Stefan Schwede) · University of Bonn · 1 December 2026]{.meta}
+[Homotopy theory seminar (Prof. Stefan Schwede), University of Bonn, 1 December 2026]{.meta}
 
 The talk introduces finitely dominated spaces, gives examples and proves a classification theorem for connected spaces.
 :::
@@ -27,7 +27,7 @@ The talk introduces finitely dominated spaces, gives examples and proves a class
 
 ### Whitehead torsion for CW complexes
 
-[Homotopy theory seminar (Prof. Stefan Schwede) · University of Bonn · winter 2026/27]{.meta}
+[Homotopy theory seminar (Prof. Stefan Schwede), University of Bonn, winter 2026/27]{.meta}
 
 The talk covers the basic properties of Whitehead torsion and defines it for homotopy equivalences of finite connected CW complexes. It then proves that such a homotopy equivalence is simple if and only if its Whitehead torsion vanishes.
 :::
@@ -37,7 +37,7 @@ The talk covers the basic properties of Whitehead torsion and defines it for hom
 
 ### Quantifier elimination and Hilbert spaces
 
-[Continuous logic seminar (Tingxiang Zou) · University of Bonn · winter 2025/26]{.meta}
+[Continuous logic seminar (Tingxiang Zou), University of Bonn, winter 2025/26]{.meta}
 
 Quantifier elimination in continuous logic, and Hilbert spaces as continuous $L$-structures. The talk proves that the theory of infinite-dimensional Hilbert spaces has quantifier elimination, describes definable closure in it, and shows that it is $\omega$-stable.
 :::
@@ -47,7 +47,7 @@ Quantifier elimination in continuous logic, and Hilbert spaces as continuous $L$
 
 ### The wave equation and Fourier series
 
-[Seminar on Fourier series · University of Bonn · summer 2025]{.meta}
+[Seminar on Fourier series, University of Bonn, summer 2025]{.meta}
 
 The opening talk of the seminar. It derives the wave equation and solves it in two ways, with travelling waves and as a superposition of standing waves. This leads to the question of when a function can be written as $f(x) = \sum_{m=1}^{\infty} A_m \sin(mx)$. The talk ends by showing that both approaches agree for a plucked string.
 :::

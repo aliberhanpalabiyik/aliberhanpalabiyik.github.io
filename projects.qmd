@@ -7,7 +7,7 @@ title: "Projects"
 
 ### Autoformalisation in first-order logic
 
-[Practical Project in Mathematical Logic · Prof. Peter Koepke · University of Bonn · winter 2026/27, ongoing]{.meta}
+[Practical Project in Mathematical Logic, Prof. Peter Koepke, University of Bonn, winter 2026/27, ongoing]{.meta}
 
 Lean-based autoformalisation has changed parts of mathematics. This project studies the same idea in the simpler setting of first-order logic. Mathematical texts are autoformalised into [TPTP](https://www.tptp.org), proved with the automated provers E and Vampire, and the resulting proof objects are checked by a trusted re-checker.
 

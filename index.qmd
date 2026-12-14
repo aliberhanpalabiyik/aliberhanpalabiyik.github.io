@@ -6,61 +6,73 @@ body-classes: home
 ---
 
 ```{=html}
-<h1 class="wordmark">Ali Berhan <em>Palabıyık</em></h1>
+<h1 class="name">Ali Berhan Palabıyık</h1>
 ```
 
 :::::: {.cover}
 ::::: {.left}
 
-```{=html}
-<p class="role">Mathematics student, University of Bonn</p>
-```
+::: {.who}
+BSc student in mathematics, University of Bonn\
+[s57apala@uni-bonn.de](mailto:s57apala@uni-bonn.de)
+:::
 
 ::: {.intro}
 I am a fifth-semester mathematics student at the University of Bonn. My main interests are model theory and mathematical logic. Recently I have also been working on automated theorem proving and formalisation.
-:::
-
-:::: {.idx}
-```{=html}
-<h2 id="selected-work">Selected work, with plates</h2>
-```
-
-<!-- One line per piece of work: [Pl. number](#plate-name){.pl} [Title](link){.t} [Kind · date]{.m}
-     The plate name is the one in the matching file in figures/. Leave the first brackets empty for a line without a plate. -->
-
-- [Pl. I](#plate-hopf){.pl} [The Hopf fibration](#plate-hopf){.t} [For fun]{.m}
-- [Pl. II](#plate-tree){.pl} [A complete first-order theory with isomorphism of Borel degree $E_0$](notes/isomorphism-e0.qmd){.t} [Preprint · 2026]{.m}
-- []{.pl} [The space of smooth $D$-hyperbolic functions](notes/arnold-2002-3.qmd){.t} [Article · 2026]{.m}
-- [Pl. III](#plate-lens){.pl} [Whitehead torsion for CW complexes](talks.qmd#whitehead-torsion-for-cw-complexes){.t} [Talk · winter 2026/27]{.m}
-- [Pl. IV](#plate-cover){.pl} [Finitely dominated spaces](talks.qmd#finitely-dominated-spaces){.t} [Talk · December 2026]{.m}
-- [Pl. V](#plate-dynkin){.pl} [Coxeter functors and preprojective and preinjective representations](talks.qmd#coxeter-functors-and-preprojective-and-preinjective-representations){.t} [Talk · winter 2026/27]{.m}
-- [Pl. VI](#plate-pipeline){.pl} [Autoformalisation in first-order logic](projects.qmd){.t} [Project · ongoing]{.m}
-- [Pl. VII](#plate-projection){.pl} [Quantifier elimination and Hilbert spaces](talks.qmd#quantifier-elimination-and-hilbert-spaces){.t} [Talk · winter 2025/26]{.m}
-- [Pl. VIII](#plate-string){.pl} [The wave equation and Fourier series](talks.qmd#the-wave-equation-and-fourier-series){.t} [Talk · summer 2025]{.m}
-::::
-
-:::: {.more}
-```{=html}
-<h2 id="studies">Studies</h2>
-```
 
 At Bonn I have taken the logic sequence from Introduction to Mathematical Logic through Mathematical Logic. I have given seminar talks on continuous logic and on homotopy theory. I am currently working on a practical project on AI-assisted formalisation in first-order logic with Prof. Peter Koepke. I plan to continue towards a master's degree and a PhD in logic.
 
 This semester (winter 2026/27) I am taking Measure Theory and Probability Theory, along with two seminars: one on homotopy theory and one on the representation theory of quivers. I am also working on the Practical Project in Mathematical Logic on autoformalisation into first-order logic.
+:::
 
+:::: {.idx}
 ```{=html}
-<h2 id="otherwise">Otherwise</h2>
+<h2 id="selected-work">Selected work</h2>
 ```
 
-Away from mathematics I play bass and piano. I read philosophy, Russian and French literature, and in Turkish Sait Faik Abasıyanık and Oğuz Atay.
+<!-- One line per piece of work:  - [Title](link){.t} [fig. 3](#fig-name){.ref} [date]{.m}
+     The figure name is the one in the matching file in figures/. Leave the middle part out for a line without a figure. -->
+
+::: {.kind}
+Writing
+:::
+
+- [A complete first-order theory with isomorphism of Borel degree $E_0$](notes/isomorphism-e0.qmd){.t} [fig. 2](#fig-tree){.ref} [preprint, 2026]{.m}
+- [The space of smooth $D$-hyperbolic functions](notes/arnold-2002-3.qmd){.t} [2026]{.m}
+
+::: {.kind}
+Talks
+:::
+
+- [Coxeter functors and preprojective and preinjective representations](talks.qmd#coxeter-functors-and-preprojective-and-preinjective-representations){.t} [fig. 5](#fig-dynkin){.ref} [winter 2026/27]{.m}
+- [Finitely dominated spaces](talks.qmd#finitely-dominated-spaces){.t} [fig. 4](#fig-cover){.ref} [December 2026]{.m}
+- [Whitehead torsion for CW complexes](talks.qmd#whitehead-torsion-for-cw-complexes){.t} [fig. 3](#fig-lens){.ref} [winter 2026/27]{.m}
+- [Quantifier elimination and Hilbert spaces](talks.qmd#quantifier-elimination-and-hilbert-spaces){.t} [fig. 7](#fig-projection){.ref} [winter 2025/26]{.m}
+- [The wave equation and Fourier series](talks.qmd#the-wave-equation-and-fourier-series){.t} [fig. 8](#fig-string){.ref} [summer 2025]{.m}
+
+::: {.kind}
+Project
+:::
+
+- [Autoformalisation in first-order logic](projects.qmd){.t} [fig. 6](#fig-pipeline){.ref} [ongoing]{.m}
+
+::: {.kind}
+For fun
+:::
+
+- [The Hopf fibration](#fig-hopf){.t} [fig. 1](#fig-hopf){.ref}
 ::::
+
+::: {.after-idx}
+Away from mathematics I play bass and piano. I read philosophy, Russian and French literature, and in Turkish Sait Faik Abasıyanık and Oğuz Atay.
+:::
 
 :::::
 
 ::::: {.right}
 :::: {.stage}
 ```{=html}
-<h2 class="plates-h" id="plates">Plates</h2>
+<h2 class="figs-h" id="figures">Figures</h2>
 ```
 
 {{< include figures/_hopf.md >}}

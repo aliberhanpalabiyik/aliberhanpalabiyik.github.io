@@ -4,6 +4,7 @@ project:
   resources:
     - files/
     - scripts/
+    - fonts/
 
 website:
   title: "Ali Berhan Palabıyık"
