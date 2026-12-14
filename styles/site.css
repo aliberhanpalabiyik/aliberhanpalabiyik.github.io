@@ -117,12 +117,8 @@ figure.mfig { margin: 0; }
 
 /* ---------- Home ---------- */
 
-body.home main.content { display: grid; grid-template-columns: 54fr 46fr; column-gap: var(--gap); align-items: start; width: auto; }
-body.home .site-head { grid-column: 1 / 3; grid-row: 1; width: auto; }
-body.home main > h1.name, body.home #title-block-header { grid-column: 1; grid-row: 2; margin: 46px 0 0; }
-.cover { display: contents; }
-.cover .left { grid-column: 1; grid-row: 3; padding-right: calc(var(--gap) / 2); }
-.cover .right { grid-column: 2; grid-row: 2 / span 2; align-self: stretch; padding: 46px 0 0 calc(var(--gap) * 1.5); }
+body.home main > h1.name, body.home #title-block-header { margin: 46px 0 0; }
+h1.name + .entry { margin-top: 0; }
 .who { margin: .35rem 0 1.5rem; }
 
 .idx { margin-top: 0; }
@@ -130,22 +126,10 @@ body.home main > h1.name, body.home #title-block-header { grid-column: 1; grid-r
 .idx ul { list-style: none; margin: 0; padding: 0; }
 .idx li { display: flow-root; margin: 0; padding: .1em 0; }
 .idx li .t { color: var(--ink); }
-.idx li .ref { font-size: .86rem; white-space: nowrap; margin-left: .15em; }
 .idx li .m { float: right; margin-left: 1.2em; white-space: nowrap; }
-.idx li.on .t, .idx li:hover .t, .idx li:focus-within .t { color: var(--accent); text-decoration: none; }
+.idx li a.t:hover, .idx li a.t:focus-visible { color: var(--accent); }
 .idx .kind p { margin: 0; }
 .after-idx { margin-top: 1.8rem; }
-
-.figs-h { display: none; }
-.stage figure.mfig ~ figure.mfig { margin-top: 48px; }
-.stage .fig { height: 380px; }
-.stage .fig svg { max-height: 100%; }
-.stage .fig canvas { width: 380px; max-width: 100%; }
-@media (min-width: 1040px) {
-  .js .stage { position: sticky; top: 20px; }
-  .js .stage figure.mfig { display: none; margin-top: 0; }
-  .js .stage figure.mfig.on { display: block; }
-}
 
 /* ---------- Tables, set the way LaTeX sets them (booktabs) ---------- */
 
@@ -223,7 +207,8 @@ svg.mathsvg { overflow: visible; }
 .sf-in { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 24px; border-top: 1px solid var(--ink); padding-top: 9px; font-size: .9rem; }
 .sf-in p { margin: 0; }
 .sf-in a { color: var(--ink); }
-.sf-right { display: flex; align-items: baseline; gap: 1.1em; margin-left: auto; }
+.sf-right { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 1.1em; margin-left: auto; }
+.sf-right > * { white-space: nowrap; }
 body.quarto-dark .to-dark, body:not(.quarto-dark) .to-light { display: none; }
 .qed { font-size: 1rem; line-height: 1; }
 
@@ -232,26 +217,15 @@ body.quarto-dark .to-dark, body:not(.quarto-dark) .to-light { display: none; }
 @media (max-width: 1039px) {
   :root, body { --pad: 36px; }
   main.content, .site-head, .entry, #theory-map { width: auto; }
-  main.content > :not(.site-head):not(.cover):not(.entry), .entry > *, .cover .left > * { max-width: 34rem; }
+  main.content > :not(.site-head):not(.entry), .entry > * { max-width: 34rem; }
   .entry { display: flex; flex-direction: column; }
   .entry > * { width: 100%; padding-right: 0; }
   .entry > figure.mfig { order: 2; margin-top: 1.4rem; padding: 0; }
   .entry > :last-child { margin-bottom: revert; }
   #theory-map { max-width: none !important; }
-  body.home main.content { display: flex; }
-  body.home main > h1.name, body.home #title-block-header { order: 1; margin: 40px 0 0; }
+  body.home main > h1.name, body.home #title-block-header { margin: 40px 0 0; }
   body.home .sh-name { display: none; }
   body.home .site-head nav { margin-left: 0; }
-  .cover .left, .cover .right, .stage { display: contents; }
-  .cover .left > *, .stage > * { width: 100%; }
-  .who { order: 2; } .intro { order: 3; }
-  .idx { order: 5; } .after-idx { order: 6; }
-  #fig-hopf { order: 7; margin-top: .4rem; }
-  #quarto-content #quarto-document-content .figs-h { order: 6; display: block; margin: 2.6rem 0 0; }
-  .stage figure.mfig { order: 8; max-width: 34rem; }
-  .stage figure.mfig ~ figure.mfig { margin-top: 40px; }
-  .stage .fig { height: auto; }
-  .stage .fig canvas { width: min(100%, 380px); }
   p:has(> img.portrait) { height: auto; margin: 0 0 .4rem; }
   img.portrait { position: static; display: block; width: 140px; }
 }
