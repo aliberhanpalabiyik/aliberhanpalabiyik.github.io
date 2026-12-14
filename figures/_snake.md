@@ -40,6 +40,6 @@
 <text class="sm" x="572" y="160.0">h</text>
 <path class="acc" d="M602,44 C790,44 790,178.0 602,178.0 L198,178.0 C10,178.0 10,304 188,304" marker-end="url(#ahc-snake)"/>
 </svg></div>
-<figcaption><span class="fn">Figure 10.</span> <span class="ct">The snake lemma.</span> <span class="cp">A map between two exact rows gives an exact sequence running from the kernels to the cokernels, joined by the snake.</span></figcaption>
+<figcaption><span class="fn">Figure 2.</span> <span class="ct">The snake lemma.</span> <span class="cp">A map between two exact rows gives an exact sequence running from the kernels to the cokernels, joined by the snake.</span></figcaption>
 </figure>
 ```

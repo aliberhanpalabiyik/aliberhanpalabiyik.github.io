@@ -95,6 +95,6 @@
 <text class="rm cap" x="535" y="302" text-anchor="middle">upper face over 0–1 ↦ lower face over 2–3</text>
 <text class="rm arrow" x="360" y="130" text-anchor="middle">≃</text>
 </svg></div>
-<figcaption><span class="fn">Figure 3.</span> <span class="ct">Two lens spaces.</span> <span class="cp">A fundamental domain for the lens spaces <i>L</i>(7, 1) and <i>L</i>(7, 2): a solid lens whose rim is cut into seven arcs. Reflect the upper cap in the plane of the rim, turn it by one seventh (left) or two sevenths (right) of a full turn, and glue it to the lower cap. The shaded faces marked <i>F</i> are one pair that gets glued. The two spaces are homotopy equivalent, but no homotopy equivalence between them is simple, so they are not homeomorphic. Whitehead torsion is what tells them apart.</span></figcaption>
+<figcaption><span class="fn">Figure 8.</span> <span class="ct">Two lens spaces.</span> <span class="cp">A fundamental domain for the lens spaces <i>L</i>(7, 1) and <i>L</i>(7, 2): a solid lens whose rim is cut into seven arcs. Reflect the upper cap in the plane of the rim, turn it by one seventh (left) or two sevenths (right) of a full turn, and glue it to the lower cap. The shaded faces marked <i>F</i> are one pair that gets glued. The two spaces are homotopy equivalent, but no homotopy equivalence between them is simple, so they are not homeomorphic. Whitehead torsion is what tells them apart.</span></figcaption>
 </figure>
 ```

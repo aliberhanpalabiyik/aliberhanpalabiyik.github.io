@@ -21,28 +21,4 @@
     scheme.addEventListener('click', function (e) { e.preventDefault(); window.quartoToggleColorScheme(); });
   }
 
-  // 3. Home page: pointing at (or tabbing to) a line of the list shows its figure.
-  var stage = document.querySelector('.stage');
-  if (!stage) return;
-  var figs = stage.querySelectorAll('figure.mfig');
-  var rows = document.querySelectorAll('.idx li');
-  var wide = window.matchMedia('(min-width: 1040px)');
-  function show(key) {
-    figs.forEach(function (f) { f.classList.toggle('on', f.dataset.fig === key); });
-    rows.forEach(function (li) { li.classList.toggle('on', li.dataset.fig === key); });
-  }
-  rows.forEach(function (li) {
-    var ref = li.querySelector('a.ref');
-    if (!ref) return;
-    var key = ref.hash.replace('#fig-', '');
-    li.dataset.fig = key;
-    if (wide.matches) ref.tabIndex = -1;   // one tab stop per line on wide screens
-    li.addEventListener('mouseenter', function () { show(key); });
-    li.addEventListener('focusin', function () { show(key); });
-    li.querySelectorAll('a').forEach(function (a) {
-      if (a.hash !== '#fig-' + key || a.pathname !== location.pathname) return;
-      a.addEventListener('click', function (e) { if (wide.matches) { e.preventDefault(); show(key); } });
-    });
-  });
-  show('hopf');
 })();
