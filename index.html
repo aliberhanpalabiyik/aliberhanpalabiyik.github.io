@@ -80,49 +80,6 @@ ul.task-list li input[type="checkbox"] {
 <link rel="preload" href="./fonts/LM-regular.woff2" as="font" type="font/woff2" crossorigin="">
 <script>document.documentElement.classList.add('js');</script>
 
-  <script>window.backupDefine = window.define; window.define = undefined;</script><script src="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.js"></script>
-  <script>document.addEventListener("DOMContentLoaded", function () {
- var mathElements = document.getElementsByClassName("math");
- var macros = [];
- for (var i = 0; i < mathElements.length; i++) {
-  var texText = mathElements[i].firstChild;
-  if (mathElements[i].tagName == "SPAN") {
-   katex.render(texText.data, mathElements[i], {
-    displayMode: mathElements[i].classList.contains('display'),
-    throwOnError: false,
-    macros: macros,
-    fleqn: false
-   });
-}}});
-  </script>
-  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.css">
-
-<script type="text/javascript">
-const typesetMath = (el) => {
-  if (window.MathJax) {
-    // MathJax Typeset
-    window.MathJax.typeset([el]);
-  } else if (window.katex) {
-    // KaTeX Render
-    var mathElements = el.getElementsByClassName("math");
-    var macros = [];
-    for (var i = 0; i < mathElements.length; i++) {
-      var texText = mathElements[i].firstChild;
-      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
-        window.katex.render(texText.data, mathElements[i], {
-          displayMode: mathElements[i].classList.contains('display'),
-          throwOnError: false,
-          macros: macros,
-          fleqn: false
-        });
-      }
-    }
-  }
-}
-window.Quarto = {
-  typesetMath
-};
-</script>
 
 <link rel="stylesheet" href="styles/site.css">
 <meta property="og:title" content="Ali Berhan Palabıyık">
@@ -339,84 +296,7 @@ window.Quarto = {
 </div>
 <div class="intro">
 <p>I am a fifth-semester mathematics student at the University of Bonn. My main interests are model theory and mathematical logic. Recently I have also been working on automated theorem proving and formalisation.</p>
-<p>At Bonn I have taken the logic sequence from Introduction to Mathematical Logic through Mathematical Logic. I have given seminar talks on continuous logic and on homotopy theory. I am currently working on a practical project on AI-assisted formalisation in first-order logic with Prof.&nbsp;Peter Koepke. I plan to continue towards a master’s degree and a PhD in logic.</p>
-<p>This semester (winter 2026/27) I am taking Measure Theory and Probability Theory, along with two seminars: one on homotopy theory and one on the representation theory of quivers. I am also working on the Practical Project in Mathematical Logic on autoformalisation into first-order logic.</p>
-</div>
-</div>
-<div class="entry">
-<figure class="mfig figure" id="fig-snake" data-fig="snake">
-<div class="fig"><svg class="mathsvg" viewbox="0 0 760 340" role="img" aria-label="The snake lemma diagram: two exact rows joined by three vertical maps, with the connecting map drawn as a snake from the kernel of h to the cokernel of f.">
-<defs><marker id="ah-snake" viewbox="0 0 10 10" refx="8.5" refy="5" markerwidth="7" markerheight="7" orient="auto-start-reverse"><path class="mk-ink" d="M0,0 L10,5 L0,10 z"></path></marker><marker id="ahc-snake" viewbox="0 0 10 10" refx="8.5" refy="5" markerwidth="7" markerheight="7" orient="auto-start-reverse"><path class="mk-acc" d="M0,0 L10,5 L0,10 z"></path></marker></defs>
-<text x="240" y="50" text-anchor="middle"><tspan class="rm">ker </tspan>f</text>
-<line class="ink" x1="280" y1="44" x2="358" y2="44" marker-end="url(#ah-snake)"></line>
-<line class="ink" x1="240" y1="60" x2="240" y2="106" marker-end="url(#ah-snake)"></line>
-<text x="400" y="50" text-anchor="middle"><tspan class="rm">ker </tspan>g</text>
-<line class="ink" x1="440" y1="44" x2="518" y2="44" marker-end="url(#ah-snake)"></line>
-<line class="ink" x1="400" y1="60" x2="400" y2="106" marker-end="url(#ah-snake)"></line>
-<text x="560" y="50" text-anchor="middle"><tspan class="rm">ker </tspan>h</text>
-<line class="ink" x1="560" y1="60" x2="560" y2="106" marker-end="url(#ah-snake)"></line>
-<text x="240" y="130" text-anchor="middle">A</text>
-<line class="ink" x1="260" y1="124" x2="378" y2="124" marker-end="url(#ah-snake)"></line>
-<line class="ink" x1="240" y1="140" x2="240" y2="206" marker-end="url(#ah-snake)"></line>
-<text x="400" y="130" text-anchor="middle">B</text>
-<line class="ink" x1="420" y1="124" x2="538" y2="124" marker-end="url(#ah-snake)"></line>
-<line class="ink" x1="400" y1="140" x2="400" y2="206" marker-end="url(#ah-snake)"></line>
-<text x="560" y="130" text-anchor="middle">C</text>
-<line class="ink" x1="560" y1="140" x2="560" y2="206" marker-end="url(#ah-snake)"></line>
-<text x="240" y="230" text-anchor="middle">A′</text>
-<line class="ink" x1="262" y1="224" x2="376" y2="224" marker-end="url(#ah-snake)"></line>
-<line class="ink" x1="240" y1="240" x2="240" y2="286" marker-end="url(#ah-snake)"></line>
-<text x="400" y="230" text-anchor="middle">B′</text>
-<line class="ink" x1="422" y1="224" x2="536" y2="224" marker-end="url(#ah-snake)"></line>
-<line class="ink" x1="400" y1="240" x2="400" y2="286" marker-end="url(#ah-snake)"></line>
-<text x="560" y="230" text-anchor="middle">C′</text>
-<line class="ink" x1="560" y1="240" x2="560" y2="286" marker-end="url(#ah-snake)"></line>
-<text x="240" y="310" text-anchor="middle"><tspan class="rm">coker </tspan>f</text>
-<line class="ink" x1="290" y1="304" x2="348" y2="304" marker-end="url(#ah-snake)"></line>
-<text x="400" y="310" text-anchor="middle"><tspan class="rm">coker </tspan>g</text>
-<line class="ink" x1="450" y1="304" x2="508" y2="304" marker-end="url(#ah-snake)"></line>
-<text x="560" y="310" text-anchor="middle"><tspan class="rm">coker </tspan>h</text>
-<text x="650" y="130" text-anchor="middle"><tspan class="rm">0</tspan></text>
-<line class="ink" x1="580" y1="124" x2="636" y2="124" marker-end="url(#ah-snake)"></line>
-<text x="150" y="230" text-anchor="middle"><tspan class="rm">0</tspan></text>
-<line class="ink" x1="164" y1="224" x2="216" y2="224" marker-end="url(#ah-snake)"></line>
-<text class="sm" x="252" y="160.0">f</text>
-<text class="sm" x="412" y="160.0">g</text>
-<text class="sm" x="572" y="160.0">h</text>
-<path class="acc" d="M602,44 C790,44 790,178.0 602,178.0 L198,178.0 C10,178.0 10,304 188,304" marker-end="url(#ahc-snake)"></path>
-</svg></div>
-<figcaption><span class="fn">Figure 2.</span> <span class="ct">The snake lemma.</span> <span class="cp">A map between two exact rows gives an exact sequence running from the kernels to the cokernels, joined by the snake.</span></figcaption>
-</figure>
-<div class="idx">
-<h2 id="selected-work">Selected work</h2>
-<!-- One line per piece of work:  - [Title](link){.t} [date]{.m} -->
-<div class="kind">
-<p>Writing</p>
-</div>
-<ul>
-<li><a href="./notes/turing-borel-bounded.html" class="t">Turing equivalence is not Borel bounded</a> <span class="m">preprint, 2026</span></li>
-<li><a href="./notes/isomorphism-e0.html" class="t">A complete first-order theory with isomorphism of Borel degree <span class="math inline">E_0</span></a> <span class="m">preprint, 2026</span></li>
-<li><a href="./notes/arnold-2002-3.html" class="t">The space of smooth <span class="math inline">D</span>-hyperbolic functions</a> <span class="m">article, 2026</span></li>
-</ul>
-<div class="kind">
-<p>Talks</p>
-</div>
-<ul>
-<li><a href="./talks.html#coxeter-functors-and-preprojective-and-preinjective-representations" class="t">Coxeter functors and preprojective and preinjective representations</a> <span class="m">winter 2026/27</span></li>
-<li><a href="./talks.html#finitely-dominated-spaces" class="t">Finitely dominated spaces</a> <span class="m">December 2026</span></li>
-<li><a href="./talks.html#whitehead-torsion-for-cw-complexes" class="t">Whitehead torsion for CW complexes</a> <span class="m">winter 2026/27</span></li>
-<li><a href="./talks.html#quantifier-elimination-and-hilbert-spaces" class="t">Quantifier elimination and Hilbert spaces</a> <span class="m">winter 2025/26</span></li>
-<li><a href="./talks.html#the-wave-equation-and-fourier-series" class="t">The wave equation and Fourier series</a> <span class="m">summer 2025</span></li>
-</ul>
-<div class="kind">
-<p>Project</p>
-</div>
-<ul>
-<li><a href="./projects.html" class="t">Autoformalisation in first-order logic</a> <span class="m">ongoing</span></li>
-</ul>
-</div>
-<div class="after-idx">
-<p>Away from mathematics I play bass and piano. I read philosophy, Russian and French literature, and in Turkish Sait Faik Abasıyanık and Oğuz Atay.</p>
+<p>I am currently working on a practical project on AI-assisted formalisation in first-order logic with Prof.&nbsp;Peter Koepke. I plan to continue towards a master’s degree and a PhD in logic.</p>
 </div>
 </div>
 
