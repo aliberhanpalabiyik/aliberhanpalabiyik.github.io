@@ -20,49 +20,6 @@ BSc student in mathematics, University of Bonn\
 ::: {.intro}
 I am a fifth-semester mathematics student at the University of Bonn. My main interests are model theory and mathematical logic. Recently I have also been working on automated theorem proving and formalisation.
 
-At Bonn I have taken the logic sequence from Introduction to Mathematical Logic through Mathematical Logic. I have given seminar talks on continuous logic and on homotopy theory. I am currently working on a practical project on AI-assisted formalisation in first-order logic with Prof. Peter Koepke. I plan to continue towards a master's degree and a PhD in logic.
-
-This semester (winter 2026/27) I am taking Measure Theory and Probability Theory, along with two seminars: one on homotopy theory and one on the representation theory of quivers. I am also working on the Practical Project in Mathematical Logic on autoformalisation into first-order logic.
+I am currently working on a practical project on AI-assisted formalisation in first-order logic with Prof. Peter Koepke. I plan to continue towards a master’s degree and a PhD in logic.
 :::
-::::::
-
-:::::: {.entry}
-{{< include figures/_snake.md >}}
-
-:::: {.idx}
-```{=html}
-<h2 id="selected-work">Selected work</h2>
-```
-
-<!-- One line per piece of work:  - [Title](link){.t} [date]{.m} -->
-
-::: {.kind}
-Writing
-:::
-
-- [Turing equivalence is not Borel bounded](notes/turing-borel-bounded.qmd){.t} [preprint, 2026]{.m}
-- [A complete first-order theory with isomorphism of Borel degree $E_0$](notes/isomorphism-e0.qmd){.t} [preprint, 2026]{.m}
-- [The space of smooth $D$-hyperbolic functions](notes/arnold-2002-3.qmd){.t} [article, 2026]{.m}
-
-::: {.kind}
-Talks
-:::
-
-- [Coxeter functors and preprojective and preinjective representations](talks.qmd#coxeter-functors-and-preprojective-and-preinjective-representations){.t} [winter 2026/27]{.m}
-- [Finitely dominated spaces](talks.qmd#finitely-dominated-spaces){.t} [December 2026]{.m}
-- [Whitehead torsion for CW complexes](talks.qmd#whitehead-torsion-for-cw-complexes){.t} [winter 2026/27]{.m}
-- [Quantifier elimination and Hilbert spaces](talks.qmd#quantifier-elimination-and-hilbert-spaces){.t} [winter 2025/26]{.m}
-- [The wave equation and Fourier series](talks.qmd#the-wave-equation-and-fourier-series){.t} [summer 2025]{.m}
-
-::: {.kind}
-Project
-:::
-
-- [Autoformalisation in first-order logic](projects.qmd){.t} [ongoing]{.m}
-::::
-
-::: {.after-idx}
-Away from mathematics I play bass and piano. I read philosophy, Russian and French literature, and in Turkish Sait Faik Abasıyanık and Oğuz Atay.
-:::
-
 ::::::
