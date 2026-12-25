@@ -8,6 +8,11 @@ listing:
     - "!notes/isomorphism-e0.qmd"
     - "!notes/turing-borel-bounded.qmd"
     - "!notes/_*.qmd"
+    - "!notes/snake-lemma.qmd"
+    - title: "The snake lemma (PDF)"
+      date: 2026-12-25
+      categories: [for fun]
+      path: "files/snake-lemma.pdf"
   sort: "date desc"
   date-format: "D MMMM YYYY"
   type: table
