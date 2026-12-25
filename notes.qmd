@@ -9,6 +9,10 @@ listing:
     - "!notes/turing-borel-bounded.qmd"
     - "!notes/_*.qmd"
     - "!notes/snake-lemma.qmd"
+    - title: "A Function That Increases Everywhere but Has Derivative Zero Almost Everywhere (PDF)"
+      date: 2026-12-25
+      categories: [for fun]
+      path: "files/increasing-function.pdf"
     - title: "Can you differentiate a coin toss? (PDF)"
       date: 2026-12-25
       categories: [for fun]
