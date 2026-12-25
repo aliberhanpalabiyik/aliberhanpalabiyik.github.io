@@ -109,7 +109,14 @@
     "href": "notes.html",
     "title": "Notes",
     "section": "",
-    "text": "Ali Berhan Palabıyık\n  \n    Research\n    Projects\n    Talks\n    Notes\n    Blog\n    CV\n  \n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nFigure 4. The full binary tree. Its infinite branches form Cantor space, where eventual equality E0 lives. A countable theory is ω-stable exactly when its formulas cannot be split into a tree like this one.\n\nShort articles, lecture notes, homework solutions and things I wrote for fun.\n\nNothing here yet. The first notes are on their way.\n\n\n\n\n\n\n\nDate\n\n\n\nTitle\n\n\n\nCategories\n\n\n\n\n\n\n\n\n13 December 2026\n\n\nTuring equivalence is not Borel bounded\n\n\npreprint\n\n\n\n\n\n\n12 December 2026\n\n\nThe space of smooth D-hyperbolic functions\n\n\narticle\n\n\n\n\n\n\n12 December 2026\n\n\nA complete first-order theory with isomorphism of Borel degree E0\n\n\npreprint\n\n\n\n\n\n\nNo matching items"
+    "text": "Ali Berhan Palabıyık\n  \n    Research\n    Projects\n    Talks\n    Notes\n    Blog\n    CV\nLecture notes, homework solutions, and mathematical ideas I’ve explored for fun."
+  },
+  {
+    "objectID": "notes.html#a-map-of-first-order-theories",
+    "href": "notes.html#a-map-of-first-order-theories",
+    "title": "Notes",
+    "section": "A map of first-order theories",
+    "text": "A map of first-order theories\nClassification theory sorts first-order theories by the combinatorial patterns their formulas can or cannot encode. This map shows some of the main dividing lines, with a few theories in each region.\n\n\nThe regions overlap exactly as the classes do: stable = NIP ∩ simple, and simple = NTP₂ ∩ NSOP₁. Inspired by Gabriel Conant’s much more detailed map at forkinganddividing.com."
   },
   {
     "objectID": "talks.html",
@@ -152,20 +159,6 @@
     "title": "Research",
     "section": "Interests",
     "text": "Interests\n\nModel theory, in particular its applications to algebra and (algebraic) geometry.\nContinuous logic and the model theory of metric structures.\nMathematical logic more broadly.\nAutomated reasoning and formalisation: first-order theorem provers (E, Vampire), the TPTP format, checking proof objects, and Lean."
-  },
-  {
-    "objectID": "research.html#a-map-of-first-order-theories",
-    "href": "research.html#a-map-of-first-order-theories",
-    "title": "Research",
-    "section": "A map of first-order theories",
-    "text": "A map of first-order theories\nClassification theory sorts first-order theories by the combinatorial patterns their formulas can or cannot encode. This map shows some of the main dividing lines, with a few theories in each region.\n\n\nThe regions overlap exactly as the classes do: stable = NIP ∩ simple, and simple = NTP₂ ∩ NSOP₁. Inspired by Gabriel Conant’s much more detailed map at forkinganddividing.com."
-  },
-  {
-    "objectID": "research.html#seminar-talks",
-    "href": "research.html#seminar-talks",
-    "title": "Research",
-    "section": "Seminar talks",
-    "text": "Seminar talks\n\n\n\nSemester\nTalk\nSeminar\n\n\n\n\nWinter 2026/27\nCoxeter functors and preprojective and preinjective representations\nRepresentation theory of quivers\n\n\nWinter 2026/27\nFinitely dominated spaces\nHomotopy theory\n\n\nWinter 2026/27\nWhitehead torsion for CW complexes\nHomotopy theory\n\n\nWinter 2025/26\nQuantifier elimination and Hilbert spaces\nContinuous logic\n\n\nSummer 2025\nThe wave equation and Fourier series\nFourier series\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nFigure 4. The full binary tree. Its infinite branches form Cantor space, where eventual equality E0 lives. A countable theory is ω-stable exactly when its formulas cannot be split into a tree like this one.\n\n\nWriting\n\nTuring equivalence is not Borel bounded (preprint, 2026). A \\mathsf{ZFC} proof that every Borel homomorphism from Turing equivalence to eventual equality on Baire space is eventually bounded on a Turing cone. Hence neither Turing equivalence nor any weakly universal countable Borel equivalence relation is Borel bounded, which answers a question of Boykin and Jackson. PDF (11 pages) · Lean formalization on GitHub (v1.1)\nA complete first-order theory with isomorphism of Borel degree E_0 (preprint, 2026). A complete theory in a countable language whose isomorphism relation on countable models is Borel bireducible with eventual equality E_0. This gives an essentially countable, non-smooth example for a question of Hjorth and Kechris. PDF (20 pages) · Lean formalization on GitHub (v1.4.1)\nTwo rotations of the sphere and pseudofiniteness (preprint, 2026). Two rotations of the unit sphere give a compact metric structure that is not pseudofinite when both functions must be nonexpansive. PDF (4 pages) · Lean formalization on GitHub\nAn automorphism group that is not topometrically normal (preprint, 2026). A countably infinite complete metric space with only two nonzero distances has a full isometry group that fails topometric normality. PDF (4 pages) · Lean formalization on GitHub\nThe space of smooth D-hyperbolic functions (2026). A solution of Arnold’s Problem 2002-3 on the components of the space of homogeneous functions with indefinite Hessian. PDF"
   },
   {
     "objectID": "research.html#writing",

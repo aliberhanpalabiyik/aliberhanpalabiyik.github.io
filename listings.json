@@ -5,10 +5,6 @@
   },
   {
     "listing": "/notes.html",
-    "items": [
-      "/notes/turing-borel-bounded.html",
-      "/notes/arnold-2002-3.html",
-      "/notes/isomorphism-e0.html"
-    ]
+    "items": []
   }
 ]
