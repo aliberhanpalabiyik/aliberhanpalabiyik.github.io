@@ -13,29 +13,6 @@ title: "Research"
 - **Automated reasoning and formalisation:** first-order theorem provers (E, Vampire), the TPTP format, checking proof objects, and Lean.
 :::
 
-## A map of first-order theories
-
-Classification theory sorts first-order theories by the combinatorial patterns their formulas can or cannot encode. This map shows some of the main dividing lines, with a few theories in each region.
-
-```{=html}
-<div id="theory-map"></div>
-<script src="/scripts/theory-map.js" defer></script>
-```
-
-[The regions overlap exactly as the classes do: stable = NIP ∩ simple, and simple = NTP₂ ∩ NSOP₁. Inspired by Gabriel Conant's much more detailed map at [forkinganddividing.com](https://www.forkinganddividing.com).]{.meta}
-
-## Seminar talks
-
-| Semester | Talk | Seminar |
-|---|---|---|
-| Winter 2026/27 | [Coxeter functors and preprojective and preinjective representations](talks.qmd#coxeter-functors-and-preprojective-and-preinjective-representations) | Representation theory of quivers |
-| Winter 2026/27 | [Finitely dominated spaces](talks.qmd#finitely-dominated-spaces) | Homotopy theory |
-| Winter 2026/27 | [Whitehead torsion for CW complexes](talks.qmd#whitehead-torsion-for-cw-complexes) | Homotopy theory |
-| Winter 2025/26 | [Quantifier elimination and Hilbert spaces](talks.qmd#quantifier-elimination-and-hilbert-spaces) | Continuous logic |
-| Summer 2025 | [The wave equation and Fourier series](talks.qmd#the-wave-equation-and-fourier-series) | Fourier series |
-
-: {.index}
-
 ::: {.entry}
 {{< include figures/_tree.md >}}
 

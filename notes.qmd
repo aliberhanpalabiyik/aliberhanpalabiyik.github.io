@@ -2,7 +2,12 @@
 title: "Notes"
 listing:
   id: notes-list
-  contents: notes
+  contents:
+    - "notes/*.qmd"
+    - "!notes/arnold-2002-3.qmd"
+    - "!notes/isomorphism-e0.qmd"
+    - "!notes/turing-borel-bounded.qmd"
+    - "!notes/_*.qmd"
   sort: "date desc"
   date-format: "D MMMM YYYY"
   type: table
@@ -12,15 +17,18 @@ listing:
   filter-ui: false
 ---
 
-::: {.entry}
-{{< include figures/_tree.md >}}
-
-Short articles, lecture notes, homework solutions and things I wrote for fun.
-
-::: {.empty-note}
-Nothing here yet. The first notes are on their way.
-:::
+Lecture notes, homework solutions, and mathematical ideas I’ve explored for fun.
 
 ::: {#notes-list}
 :::
-:::
+
+## A map of first-order theories
+
+Classification theory sorts first-order theories by the combinatorial patterns their formulas can or cannot encode. This map shows some of the main dividing lines, with a few theories in each region.
+
+```{=html}
+<div id="theory-map"></div>
+<script src="/scripts/theory-map.js" defer></script>
+```
+
+[The regions overlap exactly as the classes do: stable = NIP ∩ simple, and simple = NTP₂ ∩ NSOP₁. Inspired by Gabriel Conant's much more detailed map at [forkinganddividing.com](https://www.forkinganddividing.com).]{.meta}
