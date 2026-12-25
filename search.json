@@ -1,10 +1,108 @@
 [
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Ali Berhan Palabıyık",
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
     "section": "",
-    "text": "Ali Berhan Palabıyık\n  \n    Research\n    Projects\n    Talks\n    Notes\n    Blog\n    CV\n  \n\n\n\n\n\nAli Berhan Palabıyık\n\n\n\nFigure 1. The Hopf fibration. Over every point of the 2-sphere sits a circle in the 3-sphere, and any two of these circles are linked. The picture shows the circles over three lines of latitude, projected stereographically into ordinary space, where they sweep out nested tori. Drag to rotate.\n\n\n\nBSc student in mathematics, University of Bonn\ns57apala@uni-bonn.de\n\n\nI am a fifth-semester mathematics student at the University of Bonn. My main interests are model theory and mathematical logic. Recently I have also been working on automated theorem proving and formalisation.\nI am currently working on a practical project on AI-assisted formalisation in first-order logic with Prof. Peter Koepke. I plan to continue towards a master’s degree and a PhD in logic."
+    "text": "Ali Berhan Palabıyık\n  \n    Research\n    Projects\n    Talks\n    Notes\n    Blog\n    CV"
+  },
+  {
+    "objectID": "research.html#interests",
+    "href": "research.html#interests",
+    "title": "Research",
+    "section": "Interests",
+    "text": "Interests\n\nModel theory, in particular its applications to algebra and (algebraic) geometry.\nContinuous logic and the model theory of metric structures.\nMathematical logic more broadly.\nAutomated reasoning and formalisation: first-order theorem provers (E, Vampire), the TPTP format, checking proof objects, and Lean."
+  },
+  {
+    "objectID": "research.html#writing",
+    "href": "research.html#writing",
+    "title": "Research",
+    "section": "Writing",
+    "text": "Writing\n\nTuring equivalence is not Borel bounded (preprint, 2026). A \\mathsf{ZFC} proof that every Borel homomorphism from Turing equivalence to eventual equality on Baire space is eventually bounded on a Turing cone. Hence neither Turing equivalence nor any weakly universal countable Borel equivalence relation is Borel bounded, which answers a question of Boykin and Jackson. PDF (11 pages) · Lean formalization on GitHub (v1.1)\nA complete first-order theory with isomorphism of Borel degree E_0 (preprint, 2026). A complete theory in a countable language whose isomorphism relation on countable models is Borel bireducible with eventual equality E_0. This gives an essentially countable, non-smooth example for a question of Hjorth and Kechris. PDF (20 pages) · Lean formalization on GitHub (v1.4.1)\nTwo rotations of the sphere and pseudofiniteness (preprint, 2026). Two rotations of the unit sphere give a compact metric structure that is not pseudofinite when both functions must be nonexpansive. PDF (4 pages) · Lean formalization on GitHub\nAn automorphism group that is not topometrically normal (preprint, 2026). A countably infinite complete metric space with only two nonzero distances has a full isometry group that fails topometric normality. PDF (4 pages) · Lean formalization on GitHub\nThe space of smooth D-hyperbolic functions (2026). A solution of Arnold’s Problem 2002-3 on the components of the space of homogeneous functions with indefinite Hessian. PDF"
+  },
+  {
+    "objectID": "research.html#current-project",
+    "href": "research.html#current-project",
+    "title": "Research",
+    "section": "Current project",
+    "text": "Current project\nAutoformalisation in first-order logic, a practical project with Prof. Peter Koepke."
+  },
+  {
+    "objectID": "talks.html",
+    "href": "talks.html",
+    "title": "Talks",
+    "section": "",
+    "text": "Ali Berhan Palabıyık\n  \n    Research\n    Projects\n    Talks\n    Notes\n    Blog\n    CV\n  \n\n\n\n\n\n\n\n\n\nAn\n\n\n\n\n\n\n\n\n\n\n\nDn\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nE6\n\n\n\n\n\n\n\n\n\n\n\nE7\n\n\n\n\n\n\n\n\n\n\n\n\n\nE8\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nFigure 6. The Dynkin diagrams of types A, D and E. By Gabriel’s theorem, a connected quiver has only finitely many indecomposable representations exactly when its underlying graph is one of these.\n\n\nCoxeter functors and preprojective and preinjective representations\nSeminar on the representation theory of quivers (Prof. Jan Schröer), University of Bonn, winter 2026/27\nCoxeter functors, the properties of preprojective and preinjective representations, and examples.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\np\n\n\n\n\nab\n\nFigure 7. The universal cover of a figure eight. An infinite tree with four edges at every vertex: the Cayley graph of the free group on two generators. Horizontal edges wrap around the loop a, vertical edges around the loop b.\n\n\nFinitely dominated spaces\nHomotopy theory seminar (Prof. Stefan Schwede), University of Bonn, 1 December 2026\nThe talk introduces finitely dominated spaces, gives examples and proves a classification theorem for connected spaces.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n0\n\n1\n\n2\n\n3\n\n4\n\n5\n\n6\nF\nF\nL(7, 1)\nupper face over 0–1 ↦ lower face over 1–2\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n0\n\n1\n\n2\n\n3\n\n4\n\n5\n\n6\nF\nF\nL(7, 2)\nupper face over 0–1 ↦ lower face over 2–3\n≃\n\nFigure 8. Two lens spaces. A fundamental domain for the lens spaces L(7, 1) and L(7, 2): a solid lens whose rim is cut into seven arcs. Reflect the upper cap in the plane of the rim, turn it by one seventh (left) or two sevenths (right) of a full turn, and glue it to the lower cap. The shaded faces marked F are one pair that gets glued. The two spaces are homotopy equivalent, but no homotopy equivalence between them is simple, so they are not homeomorphic. Whitehead torsion is what tells them apart.\n\n\nWhitehead torsion for CW complexes\nHomotopy theory seminar (Prof. Stefan Schwede), University of Bonn, winter 2026/27\nThe talk covers the basic properties of Whitehead torsion and defines it for homotopy equivalences of finite connected CW complexes. It then proves that such a homotopy equivalence is simple if and only if its Whitehead torsion vanishes.\n\n\n\n\nvPA(v)v − PA(v)A0\nFigure 9. A vector and its projection. In an infinite-dimensional Hilbert space, the type of a vector v over a closed subspace A is determined by its projection onto A and the length of what is left over. This is what quantifier elimination says.\n\n\nQuantifier elimination and Hilbert spaces\nContinuous logic seminar (Tingxiang Zou), University of Bonn, winter 2025/26\nQuantifier elimination in continuous logic, and Hilbert spaces as continuous L-structures. The talk proves that the theory of infinite-dimensional Hilbert spaces has quantifier elimination, describes definable closure in it, and shows that it is \\omega-stable.\n\n\n\n\n0π\nFigure 10. A plucked string. The string at the moment it is released, and its approximations by one, two and three standing waves.\n\n\nThe wave equation and Fourier series\nSeminar on Fourier series, University of Bonn, summer 2025\nThe opening talk of the seminar. It derives the wave equation and solves it in two ways, with travelling waves and as a superposition of standing waves. This leads to the question of when a function can be written as f(x) = \\sum_{m=1}^{\\infty} A_m \\sin(mx). The talk ends by showing that both approaches agree for a plucked string."
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Ali Berhan Palabıyık\n  \n    Research\n    Projects\n    Talks\n    Notes\n    Blog\n    CV\n  \n\n\n\n\n\n\n\nMathematical textTPTP fileE / VampireProof objectTrusted checkerrepair\nFigure 5. From text to checked proof. An AI writes the formalisation and repairs it using the provers’ error messages.\n\n\nAutoformalisation in first-order logic\nPractical Project in Mathematical Logic, Prof. Peter Koepke, University of Bonn, winter 2026/27, ongoing\nLean-based autoformalisation has changed parts of mathematics. This project studies the same idea in the simpler setting of first-order logic. Mathematical texts are autoformalised into TPTP, proved with the automated provers E and Vampire, and the resulting proof objects are checked by a trusted re-checker.\nI am helping to build an interactive proof system in which an AI writes formalisations and repairs them in an error-correction loop. Two trust questions guide the work:\n\nHow can a human check that axioms and definitions are right, for example through automatic paraphrases of formulas or pictures of proof graphs?\nAre the generated proofs correct, and could HOL Light or Lean re-check them?"
+  },
+  {
+    "objectID": "notes/isomorphism-e0.html",
+    "href": "notes/isomorphism-e0.html",
+    "title": "A complete first-order theory with isomorphism of Borel degree E0",
+    "section": "",
+    "text": "Ali Berhan Palabıyık\n  \n    Research\n    Projects\n    Talks\n    Notes\n    Blog\n    CV"
+  },
+  {
+    "objectID": "notes/isomorphism-e0.html#abstract",
+    "href": "notes/isomorphism-e0.html#abstract",
+    "title": "A complete first-order theory with isomorphism of Borel degree E0",
+    "section": "Abstract",
+    "text": "Abstract\nHjorth and Kechris asked the following question. Let T be a first-order theory in a countable language and let \\cong_T be the isomorphism relation on its countable models. If \\cong_T is essentially countable, must it be smooth? We answer this question in the negative. We construct a small complete first-order theory in a countable one-sorted language whose isomorphism relation on countable models is Borel bireducible with eventual equality E_0 on Cantor space. By the Glimm–Effros dichotomy this is the least Borel degree that a counterexample can have. The reduction from eventual equality is continuous. The construction uses two families of binary splittings indexed by a common dense order. When a distinguished sequence of levels is cofinal, a choice of base point determines a binary sequence up to finite changes. When the levels have an upper bound, a back-and-forth argument classifies the models by smooth data alone. A separate analysis of finite reducts proves completeness of the axioms and counts the finite types over the empty set."
+  },
+  {
+    "objectID": "notes/isomorphism-e0.html#scope",
+    "href": "notes/isomorphism-e0.html#scope",
+    "title": "A complete first-order theory with isomorphism of Borel degree E0",
+    "section": "Scope",
+    "text": "Scope\nHjorth and Kechris asked whether the isomorphism relation of a first-order theory can be essentially countable without being smooth. Marker records the question in The Borel complexity of isomorphism for theories with many types (2007), and Kechris lists it as Problem 4.27 in The Theory of Countable Borel Equivalence Relations. Since E_0 is countable and not smooth, the theory constructed here is such an example. As a corollary, its isomorphism relation lies strictly between equality on the reals and equality of countable sets of reals, which answers Problem 11.1 (contributed by Gao) of a recent problem list positively.\nThe broader problem of which Borel equivalence relations occur as isomorphism relations of first-order theories remains open, and the construction says nothing about E_\\infty. The theory is unstable, so the question of an \\omega-stable example is also left open.\nRevised manuscript of 12 December 2026, a draft for independent verification."
+  },
+  {
+    "objectID": "notes/arnold-2002-3.html",
+    "href": "notes/arnold-2002-3.html",
+    "title": "The space of smooth D-hyperbolic functions",
+    "section": "",
+    "text": "Ali Berhan Palabıyık\n  \n    Research\n    Projects\n    Talks\n    Notes\n    Blog\n    CV\nDownload the PDF (19 pages)"
+  },
+  {
+    "objectID": "notes/arnold-2002-3.html#abstract",
+    "href": "notes/arnold-2002-3.html#abstract",
+    "title": "The space of smooth D-hyperbolic functions",
+    "section": "Abstract",
+    "text": "Abstract\nArnold’s Problem 2002-3 concerns smooth functions r^D F(\\theta) on the punctured plane whose Hessian is indefinite everywhere, and asks whether the rotation index of the two null lines of the Hessian determines the connected component. Arnold showed that the index is constant on components and takes infinitely many values, so there are infinitely many components.\nThe article proves the converse for smooth profiles: for every fixed real D &gt; 1, two such functions lie in the same component if and only if their indices agree. There is exactly one component for each zero count 2k, k \\ge 2, with index 1 - k/2. The proof inverts the phase of F' + iDF, which turns the hyperbolicity condition into an open convex set of data.\nAll other real degrees are classified as well. For D &lt; 0 the index takes the values 1 and 1 + k/2, k \\ge 1, and determines the component, except that the positive and negative zero-free profiles share index 1; the same holds for 0 &lt; D &lt; 1, where only zero-free profiles exist. Every sign-changing component retracts onto a circle of rotations, and every zero-free component is contractible."
+  },
+  {
+    "objectID": "notes/arnold-2002-3.html#main-results",
+    "href": "notes/arnold-2002-3.html#main-results",
+    "title": "The space of smooth D-hyperbolic functions",
+    "section": "Main results",
+    "text": "Main results\n\n\n\nDegree\nComponents\nCross index\nHomotopy type\n\n\n\n\nD &gt; 1\none for each k \\ge 2 (2k zeros)\n1 - k/2\ncircle\n\n\nD = 0 or D = 1\nempty\n\n\n\n\n0 &lt; D &lt; 1\npositive and negative (no zeros)\n1\npoint\n\n\nD &lt; 0, no zeros\npositive and negative\n1\npoint\n\n\nD &lt; 0, 2k zeros\none for each k \\ge 1\n1 + k/2\ncircle\n\n\n\nThe article also shows that prescribed zeros with alternating signs are realizable for D &gt; 1 exactly when every gap between consecutive zeros is shorter than \\pi, and always for D &lt; 0.\nAI use: ChatGPT helped develop the arguments and prepare the manuscript, and Claude checked the proofs independently, symbolically and numerically."
+  },
+  {
+    "objectID": "notes/turing-borel-bounded.html",
+    "href": "notes/turing-borel-bounded.html",
+    "title": "Turing equivalence is not Borel bounded",
+    "section": "",
+    "text": "Ali Berhan Palabıyık\n  \n    Research\n    Projects\n    Talks\n    Notes\n    Blog\n    CV"
+  },
+  {
+    "objectID": "notes/turing-borel-bounded.html#abstract",
+    "href": "notes/turing-borel-bounded.html#abstract",
+    "title": "Turing equivalence is not Borel bounded",
+    "section": "Abstract",
+    "text": "Abstract\nBoykin and Jackson asked whether every countable Borel equivalence relation is Borel bounded. We give a negative answer in \\mathsf{ZFC}. Every Borel homomorphism from Turing equivalence to eventual equality on Baire space admits a single eventual upper bound on a Turing cone. We deduce that Turing equivalence is not Borel bounded and that no weakly universal countable Borel equivalence relation is Borel bounded. The proof combines a Bernoulli shift, Borel determinacy and a simultaneous construction of two arrays of finite sets."
+  },
+  {
+    "objectID": "notes/turing-borel-bounded.html#scope",
+    "href": "notes/turing-borel-bounded.html#scope",
+    "title": "Turing equivalence is not Borel bounded",
+    "section": "Scope",
+    "text": "Scope\nBoykin and Jackson introduced Borel boundedness in Borel boundedness and the lattice rounding property (2007), proved that every hyperfinite Borel equivalence relation is Borel bounded, and asked whether every countable Borel equivalence relation is. Thomas obtained the conclusion for Turing equivalence under Martin’s conjecture. The argument here replaces Martin’s conjecture by Martin’s Borel determinacy theorem, so the result is a theorem of \\mathsf{ZFC}.\nManuscript of 13 December 2026, revised 15 December 2026."
   },
   {
     "objectID": "cv.html",
@@ -63,55 +161,6 @@
     "text": "Ali Berhan Palabıyık\n  \n    Research\n    Projects\n    Talks\n    Notes\n    Blog\n    CV\n  \n\n\n\n\n\n\n\n\n\nker f\n\n\nker g\n\n\nker h\n\nA\n\n\nB\n\n\nC\n\nA′\n\n\nB′\n\n\nC′\n\ncoker f\n\ncoker g\n\ncoker h\n0\n\n0\n\nf\ng\nh\n\n\nFigure 2. The snake lemma. A map between two exact rows gives an exact sequence running from the kernels to the cokernels, joined by the snake.\n\n\nNothing here yet. The first post is on its way.\n\n\n\n\n\nNo matching items"
   },
   {
-    "objectID": "notes/isomorphism-e0.html",
-    "href": "notes/isomorphism-e0.html",
-    "title": "A complete first-order theory with isomorphism of Borel degree E0",
-    "section": "",
-    "text": "Ali Berhan Palabıyık\n  \n    Research\n    Projects\n    Talks\n    Notes\n    Blog\n    CV"
-  },
-  {
-    "objectID": "notes/isomorphism-e0.html#abstract",
-    "href": "notes/isomorphism-e0.html#abstract",
-    "title": "A complete first-order theory with isomorphism of Borel degree E0",
-    "section": "Abstract",
-    "text": "Abstract\nHjorth and Kechris asked the following question. Let T be a first-order theory in a countable language and let \\cong_T be the isomorphism relation on its countable models. If \\cong_T is essentially countable, must it be smooth? We answer this question in the negative. We construct a small complete first-order theory in a countable one-sorted language whose isomorphism relation on countable models is Borel bireducible with eventual equality E_0 on Cantor space. By the Glimm–Effros dichotomy this is the least Borel degree that a counterexample can have. The reduction from eventual equality is continuous. The construction uses two families of binary splittings indexed by a common dense order. When a distinguished sequence of levels is cofinal, a choice of base point determines a binary sequence up to finite changes. When the levels have an upper bound, a back-and-forth argument classifies the models by smooth data alone. A separate analysis of finite reducts proves completeness of the axioms and counts the finite types over the empty set."
-  },
-  {
-    "objectID": "notes/isomorphism-e0.html#scope",
-    "href": "notes/isomorphism-e0.html#scope",
-    "title": "A complete first-order theory with isomorphism of Borel degree E0",
-    "section": "Scope",
-    "text": "Scope\nHjorth and Kechris asked whether the isomorphism relation of a first-order theory can be essentially countable without being smooth. Marker records the question in The Borel complexity of isomorphism for theories with many types (2007), and Kechris lists it as Problem 4.27 in The Theory of Countable Borel Equivalence Relations. Since E_0 is countable and not smooth, the theory constructed here is such an example. As a corollary, its isomorphism relation lies strictly between equality on the reals and equality of countable sets of reals, which answers Problem 11.1 (contributed by Gao) of a recent problem list positively.\nThe broader problem of which Borel equivalence relations occur as isomorphism relations of first-order theories remains open, and the construction says nothing about E_\\infty. The theory is unstable, so the question of an \\omega-stable example is also left open.\nRevised manuscript of 12 December 2026, a draft for independent verification."
-  },
-  {
-    "objectID": "notes/turing-borel-bounded.html",
-    "href": "notes/turing-borel-bounded.html",
-    "title": "Turing equivalence is not Borel bounded",
-    "section": "",
-    "text": "Ali Berhan Palabıyık\n  \n    Research\n    Projects\n    Talks\n    Notes\n    Blog\n    CV"
-  },
-  {
-    "objectID": "notes/turing-borel-bounded.html#abstract",
-    "href": "notes/turing-borel-bounded.html#abstract",
-    "title": "Turing equivalence is not Borel bounded",
-    "section": "Abstract",
-    "text": "Abstract\nBoykin and Jackson asked whether every countable Borel equivalence relation is Borel bounded. We give a negative answer in \\mathsf{ZFC}. Every Borel homomorphism from Turing equivalence to eventual equality on Baire space admits a single eventual upper bound on a Turing cone. We deduce that Turing equivalence is not Borel bounded and that no weakly universal countable Borel equivalence relation is Borel bounded. The proof combines a Bernoulli shift, Borel determinacy and a simultaneous construction of two arrays of finite sets."
-  },
-  {
-    "objectID": "notes/turing-borel-bounded.html#scope",
-    "href": "notes/turing-borel-bounded.html#scope",
-    "title": "Turing equivalence is not Borel bounded",
-    "section": "Scope",
-    "text": "Scope\nBoykin and Jackson introduced Borel boundedness in Borel boundedness and the lattice rounding property (2007), proved that every hyperfinite Borel equivalence relation is Borel bounded, and asked whether every countable Borel equivalence relation is. Thomas obtained the conclusion for Turing equivalence under Martin’s conjecture. The argument here replaces Martin’s conjecture by Martin’s Borel determinacy theorem, so the result is a theorem of \\mathsf{ZFC}.\nManuscript of 13 December 2026, revised 15 December 2026."
-  },
-  {
-    "objectID": "talks.html",
-    "href": "talks.html",
-    "title": "Talks",
-    "section": "",
-    "text": "Ali Berhan Palabıyık\n  \n    Research\n    Projects\n    Talks\n    Notes\n    Blog\n    CV\n  \n\n\n\n\n\n\n\n\n\nAn\n\n\n\n\n\n\n\n\n\n\n\nDn\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nE6\n\n\n\n\n\n\n\n\n\n\n\nE7\n\n\n\n\n\n\n\n\n\n\n\n\n\nE8\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nFigure 6. The Dynkin diagrams of types A, D and E. By Gabriel’s theorem, a connected quiver has only finitely many indecomposable representations exactly when its underlying graph is one of these.\n\n\nCoxeter functors and preprojective and preinjective representations\nSeminar on the representation theory of quivers (Prof. Jan Schröer), University of Bonn, winter 2026/27\nCoxeter functors, the properties of preprojective and preinjective representations, and examples.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\np\n\n\n\n\nab\n\nFigure 7. The universal cover of a figure eight. An infinite tree with four edges at every vertex: the Cayley graph of the free group on two generators. Horizontal edges wrap around the loop a, vertical edges around the loop b.\n\n\nFinitely dominated spaces\nHomotopy theory seminar (Prof. Stefan Schwede), University of Bonn, 1 December 2026\nThe talk introduces finitely dominated spaces, gives examples and proves a classification theorem for connected spaces.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n0\n\n1\n\n2\n\n3\n\n4\n\n5\n\n6\nF\nF\nL(7, 1)\nupper face over 0–1 ↦ lower face over 1–2\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n0\n\n1\n\n2\n\n3\n\n4\n\n5\n\n6\nF\nF\nL(7, 2)\nupper face over 0–1 ↦ lower face over 2–3\n≃\n\nFigure 8. Two lens spaces. A fundamental domain for the lens spaces L(7, 1) and L(7, 2): a solid lens whose rim is cut into seven arcs. Reflect the upper cap in the plane of the rim, turn it by one seventh (left) or two sevenths (right) of a full turn, and glue it to the lower cap. The shaded faces marked F are one pair that gets glued. The two spaces are homotopy equivalent, but no homotopy equivalence between them is simple, so they are not homeomorphic. Whitehead torsion is what tells them apart.\n\n\nWhitehead torsion for CW complexes\nHomotopy theory seminar (Prof. Stefan Schwede), University of Bonn, winter 2026/27\nThe talk covers the basic properties of Whitehead torsion and defines it for homotopy equivalences of finite connected CW complexes. It then proves that such a homotopy equivalence is simple if and only if its Whitehead torsion vanishes.\n\n\n\n\nvPA(v)v − PA(v)A0\nFigure 9. A vector and its projection. In an infinite-dimensional Hilbert space, the type of a vector v over a closed subspace A is determined by its projection onto A and the length of what is left over. This is what quantifier elimination says.\n\n\nQuantifier elimination and Hilbert spaces\nContinuous logic seminar (Tingxiang Zou), University of Bonn, winter 2025/26\nQuantifier elimination in continuous logic, and Hilbert spaces as continuous L-structures. The talk proves that the theory of infinite-dimensional Hilbert spaces has quantifier elimination, describes definable closure in it, and shows that it is \\omega-stable.\n\n\n\n\n0π\nFigure 10. A plucked string. The string at the moment it is released, and its approximations by one, two and three standing waves.\n\n\nThe wave equation and Fourier series\nSeminar on Fourier series, University of Bonn, summer 2025\nThe opening talk of the seminar. It derives the wave equation and solves it in two ways, with travelling waves and as a superposition of standing waves. This leads to the question of when a function can be written as f(x) = \\sum_{m=1}^{\\infty} A_m \\sin(mx). The talk ends by showing that both approaches agree for a plucked string."
-  },
-  {
     "objectID": "notes.html",
     "href": "notes.html",
     "title": "Notes",
@@ -126,59 +175,10 @@
     "text": "A map of first-order theories\nClassification theory sorts first-order theories by the combinatorial patterns their formulas can or cannot encode. This map shows some of the main dividing lines, with a few theories in each region.\n\n\nThe regions overlap exactly as the classes do: stable = NIP ∩ simple, and simple = NTP₂ ∩ NSOP₁. Inspired by Gabriel Conant’s much more detailed map at forkinganddividing.com."
   },
   {
-    "objectID": "notes/arnold-2002-3.html",
-    "href": "notes/arnold-2002-3.html",
-    "title": "The space of smooth D-hyperbolic functions",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Ali Berhan Palabıyık",
     "section": "",
-    "text": "Ali Berhan Palabıyık\n  \n    Research\n    Projects\n    Talks\n    Notes\n    Blog\n    CV\nDownload the PDF (19 pages)"
-  },
-  {
-    "objectID": "notes/arnold-2002-3.html#abstract",
-    "href": "notes/arnold-2002-3.html#abstract",
-    "title": "The space of smooth D-hyperbolic functions",
-    "section": "Abstract",
-    "text": "Abstract\nArnold’s Problem 2002-3 concerns smooth functions r^D F(\\theta) on the punctured plane whose Hessian is indefinite everywhere, and asks whether the rotation index of the two null lines of the Hessian determines the connected component. Arnold showed that the index is constant on components and takes infinitely many values, so there are infinitely many components.\nThe article proves the converse for smooth profiles: for every fixed real D &gt; 1, two such functions lie in the same component if and only if their indices agree. There is exactly one component for each zero count 2k, k \\ge 2, with index 1 - k/2. The proof inverts the phase of F' + iDF, which turns the hyperbolicity condition into an open convex set of data.\nAll other real degrees are classified as well. For D &lt; 0 the index takes the values 1 and 1 + k/2, k \\ge 1, and determines the component, except that the positive and negative zero-free profiles share index 1; the same holds for 0 &lt; D &lt; 1, where only zero-free profiles exist. Every sign-changing component retracts onto a circle of rotations, and every zero-free component is contractible."
-  },
-  {
-    "objectID": "notes/arnold-2002-3.html#main-results",
-    "href": "notes/arnold-2002-3.html#main-results",
-    "title": "The space of smooth D-hyperbolic functions",
-    "section": "Main results",
-    "text": "Main results\n\n\n\nDegree\nComponents\nCross index\nHomotopy type\n\n\n\n\nD &gt; 1\none for each k \\ge 2 (2k zeros)\n1 - k/2\ncircle\n\n\nD = 0 or D = 1\nempty\n\n\n\n\n0 &lt; D &lt; 1\npositive and negative (no zeros)\n1\npoint\n\n\nD &lt; 0, no zeros\npositive and negative\n1\npoint\n\n\nD &lt; 0, 2k zeros\none for each k \\ge 1\n1 + k/2\ncircle\n\n\n\nThe article also shows that prescribed zeros with alternating signs are realizable for D &gt; 1 exactly when every gap between consecutive zeros is shorter than \\pi, and always for D &lt; 0.\nAI use: ChatGPT helped develop the arguments and prepare the manuscript, and Claude checked the proofs independently, symbolically and numerically."
-  },
-  {
-    "objectID": "research.html",
-    "href": "research.html",
-    "title": "Research",
-    "section": "",
-    "text": "Ali Berhan Palabıyık\n  \n    Research\n    Projects\n    Talks\n    Notes\n    Blog\n    CV"
-  },
-  {
-    "objectID": "research.html#interests",
-    "href": "research.html#interests",
-    "title": "Research",
-    "section": "Interests",
-    "text": "Interests\n\nModel theory, in particular its applications to algebra and (algebraic) geometry.\nContinuous logic and the model theory of metric structures.\nMathematical logic more broadly.\nAutomated reasoning and formalisation: first-order theorem provers (E, Vampire), the TPTP format, checking proof objects, and Lean."
-  },
-  {
-    "objectID": "research.html#writing",
-    "href": "research.html#writing",
-    "title": "Research",
-    "section": "Writing",
-    "text": "Writing\n\nTuring equivalence is not Borel bounded (preprint, 2026). A \\mathsf{ZFC} proof that every Borel homomorphism from Turing equivalence to eventual equality on Baire space is eventually bounded on a Turing cone. Hence neither Turing equivalence nor any weakly universal countable Borel equivalence relation is Borel bounded, which answers a question of Boykin and Jackson. PDF (11 pages) · Lean formalization on GitHub (v1.1)\nA complete first-order theory with isomorphism of Borel degree E_0 (preprint, 2026). A complete theory in a countable language whose isomorphism relation on countable models is Borel bireducible with eventual equality E_0. This gives an essentially countable, non-smooth example for a question of Hjorth and Kechris. PDF (20 pages) · Lean formalization on GitHub (v1.4.1)\nTwo rotations of the sphere and pseudofiniteness (preprint, 2026). Two rotations of the unit sphere give a compact metric structure that is not pseudofinite when both functions must be nonexpansive. PDF (4 pages) · Lean formalization on GitHub\nAn automorphism group that is not topometrically normal (preprint, 2026). A countably infinite complete metric space with only two nonzero distances has a full isometry group that fails topometric normality. PDF (4 pages) · Lean formalization on GitHub\nThe space of smooth D-hyperbolic functions (2026). A solution of Arnold’s Problem 2002-3 on the components of the space of homogeneous functions with indefinite Hessian. PDF"
-  },
-  {
-    "objectID": "research.html#current-project",
-    "href": "research.html#current-project",
-    "title": "Research",
-    "section": "Current project",
-    "text": "Current project\nAutoformalisation in first-order logic, a practical project with Prof. Peter Koepke."
-  },
-  {
-    "objectID": "projects.html",
-    "href": "projects.html",
-    "title": "Projects",
-    "section": "",
-    "text": "Ali Berhan Palabıyık\n  \n    Research\n    Projects\n    Talks\n    Notes\n    Blog\n    CV\n  \n\n\n\n\n\n\n\nMathematical textTPTP fileE / VampireProof objectTrusted checkerrepair\nFigure 5. From text to checked proof. An AI writes the formalisation and repairs it using the provers’ error messages.\n\n\nAutoformalisation in first-order logic\nPractical Project in Mathematical Logic, Prof. Peter Koepke, University of Bonn, winter 2026/27, ongoing\nLean-based autoformalisation has changed parts of mathematics. This project studies the same idea in the simpler setting of first-order logic. Mathematical texts are autoformalised into TPTP, proved with the automated provers E and Vampire, and the resulting proof objects are checked by a trusted re-checker.\nI am helping to build an interactive proof system in which an AI writes formalisations and repairs them in an error-correction loop. Two trust questions guide the work:\n\nHow can a human check that axioms and definitions are right, for example through automatic paraphrases of formulas or pictures of proof graphs?\nAre the generated proofs correct, and could HOL Light or Lean re-check them?"
+    "text": "Ali Berhan Palabıyık\n  \n    Research\n    Projects\n    Talks\n    Notes\n    Blog\n    CV\n  \n\n\n\n\n\nAli Berhan Palabıyık\n\n\n\nFigure 1. The Hopf fibration. Over every point of the 2-sphere sits a circle in the 3-sphere, and any two of these circles are linked. The picture shows the circles over three lines of latitude, projected stereographically into ordinary space, where they sweep out nested tori. Drag to rotate.\n\n\n\nBSc student in mathematics, University of Bonn\ns57apala@uni-bonn.de\n\n\nI am a fifth-semester mathematics student at the University of Bonn. My main interests are model theory and mathematical logic. Recently I have also been working on automated theorem proving and formalisation.\nI am currently working on a practical project on AI-assisted formalisation in first-order logic with Prof. Peter Koepke. I plan to continue towards a master’s degree and a PhD in logic."
   }
 ]
