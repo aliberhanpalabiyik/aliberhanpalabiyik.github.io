@@ -89,9 +89,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-date','listing-title','listing-categories',{ data: ['index'] },{ data: ['categories'] }],
+      valueNames: ['listing-date','listing-title','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-title-sort'] }],
       
-      searchColumns: [],
+      searchColumns: ["listing-date","listing-title","listing-author"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -370,15 +370,39 @@ window.Quarto = {
 
 <p>Lecture notes, homework solutions, and mathematical ideas I’ve explored for fun.</p>
 <div id="listing-notes-list" class="quarto-listing quarto-listing-container-table">
-<table class="quarto-listing-table table caption-top">
+<table class="quarto-listing-table table">
 <thead>
-<tr class="header">
-<th data-quarto-table-cell-role="th">Date</th>
-<th data-quarto-table-cell-role="th">Title</th>
-<th data-quarto-table-cell-role="th">Categories</th>
+<tr>
+
+<th>
+Date
+</th>
+
+<th>
+Title
+</th>
+
+<th>
+Categories
+</th>
+
 </tr>
 </thead>
 <tbody class="list">
+
+<tr data-index="0" data-categories="Zm9yJTIwZnVu" data-listing-date-sort="1798156800000" data-listing-file-modified-sort="1798213972868" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="133" data-listing-word-count-sort="26443" data-listing-title-sort="The snake lemma" data-listing-filename-sort="snake-lemma.qmd">
+<td>
+<span class="listing-date">25 December 2026</span>
+</td>
+<td>
+<a href="./notes/snake-lemma.html" class="title listing-title">The snake lemma</a>
+</td>
+<td>
+<span class="listing-categories">for fun</span>
+</td>
+
+</tr>
+
 </tbody>
 </table>
 <div class="listing-no-matching d-none">No matching items</div>

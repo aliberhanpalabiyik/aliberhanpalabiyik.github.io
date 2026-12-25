@@ -5,6 +5,8 @@
   },
   {
     "listing": "/notes.html",
-    "items": []
+    "items": [
+      "/notes/snake-lemma.html"
+    ]
   }
 ]
